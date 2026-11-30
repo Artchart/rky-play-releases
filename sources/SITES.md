@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-11-29 17:04 UTC by the Mirror sources job · 703 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-11-30 08:42 UTC by the Mirror sources job · 703 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -43,7 +43,7 @@ Updated 2026-11-29 17:04 UTC by the Mirror sources job · 703 sites in the tabs.
 - ⭐ **Internet Archive**: [archive.org](https://archive.org/details/moviesandfilms) · Classics / Public Domain · *Classic, Silent Films*
 - ⭐ **LE MOVIE**: [lemovie.site](https://lemovie.site/) · Dedicated-Server · *720p, Dual Audio, Pop up + Redirect Free*
 - ⭐ **MeowTV**: [meowtv.ru](https://meowtv.ru/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Ad-Toggle*
-- ⭐ **moanatv.**: [lfmx.app](https://lfmx.app/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
+- ⭐ **moanatv.**: [moanatv.live](https://moanatv.live/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Movy**: [movy.sx](https://www.movy.sx/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **NEPU**: [nepu.io](https://nepu.io/) · Dedicated-Server · *4K*
 - ⭐ **Nico Nico**: [nicovideo.jp](https://www.nicovideo.jp/) · Video Streaming
@@ -64,7 +64,7 @@ Updated 2026-11-29 17:04 UTC by the Mirror sources job · 703 sites in the tabs.
 - ⭐ **Video Search CSE**: [cse.google.com](https://cse.google.com/cse?cx=006516753008110874046:6v9mqdaai6q#gsc.tab=0) · Video Streaming · *Multi-Site Video Search*
 - ⭐ **Vivarium**: [vivarium.st](https://vivarium.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **VK**: [vkvideo.ru](https://vkvideo.ru/) · Video Streaming
-- ⭐ **Vumeto**: [vumeto.live](https://vumeto.live/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle*
+- ⭐ **Vumeto**: [vumeto.live](https://vumeto.live/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Way2Movies**: [way2movies.vip](https://way2movies.vip/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **WCO**: [wco.tv](https://www.wco.tv/) · Cartoon Streaming · *TV, Movies, Anime*
 - ⭐ **YouTube**: [youtube.com](https://www.youtube.com/) · Video Streaming
@@ -138,7 +138,7 @@ Updated 2026-11-29 17:04 UTC by the Mirror sources job · 703 sites in the tabs.
 - **Fusion Movies**: [www4.fusionmovies.to](https://www4.fusionmovies.to/) · Dedicated-Server · *480p*
 - **GreyBox**: [greyboxtv.duckdns.org](https://greyboxtv.duckdns.org) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
 - **HDToday**: [hdtoday.com.tr](https://hdtoday.com.tr/) · Multi-Server · *38 Sources, Pop up + Redirect Free*
-- **Heartive**: [heartiveplaystv.pages.dev](https://heartiveplaystv.pages.dev/) · Multi-Server · *12 Sources, Popup + Redirect Free*
+- **Heartive**: [heartivewatch.pages.dev](https://heartivewatch.pages.dev/) · Multi-Server · *12 Sources, Popup + Redirect Free*
 - **Historic Films**: [historicfilms.com](https://www.historicfilms.com/) · Classics / Public Domain · *Historic, Preserved Films*
 - **HiveX**: [hivex.stream](https://hivex.stream/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - **HollyMovieHD**: [hollymoviehd.cc](https://hollymoviehd.cc/) · Dedicated-Server · *1080p*
@@ -284,7 +284,7 @@ Updated 2026-11-29 17:04 UTC by the Mirror sources job · 703 sites in the tabs.
 - ⭐ **GoPlay**: [goplay.su](https://goplay.su/) · Drama Streaming · *TV, Movies*
 - ⭐ **LE MOVIE**: [lemovie.site](https://lemovie.site/) · Dedicated-Server · *720p, Dual Audio, Pop up + Redirect Free*
 - ⭐ **MeowTV**: [meowtv.ru](https://meowtv.ru/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Ad-Toggle*
-- ⭐ **moanatv.**: [lfmx.app](https://lfmx.app/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
+- ⭐ **moanatv.**: [moanatv.live](https://moanatv.live/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Movy**: [movy.sx](https://www.movy.sx/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **NEPU**: [nepu.io](https://nepu.io/) · Dedicated-Server · *4K*
 - ⭐ **NOXX**: [noxx.gg](https://noxx.gg/) · TV Streaming · *TV, 3rd Party Hosts*
@@ -300,7 +300,7 @@ Updated 2026-11-29 17:04 UTC by the Mirror sources job · 703 sites in the tabs.
 - ⭐ **SweetFox**: [sweetfox.st](https://sweetfox.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Tubi**: [tubitv.com](https://tubitv.com) · Free w/ Ads · *Movies, TV, 720p*
 - ⭐ **Vivarium**: [vivarium.st](https://vivarium.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
-- ⭐ **Vumeto**: [vumeto.live](https://vumeto.live/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle*
+- ⭐ **Vumeto**: [vumeto.live](https://vumeto.live/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Way2Movies**: [way2movies.vip](https://way2movies.vip/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **WCO**: [wco.tv](https://www.wco.tv/) · Cartoon Streaming · *TV, Movies, Anime*
 - ⭐ **ZetMoon**: [zetmoon.live](https://zetmoon.live/) · Multi-Server · *39 Sources, Popup + Redirect Free*
@@ -368,7 +368,7 @@ Updated 2026-11-29 17:04 UTC by the Mirror sources job · 703 sites in the tabs.
 - **GreyBox**: [greyboxtv.duckdns.org](https://greyboxtv.duckdns.org) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
 - **HDclump**: [hdclump.com](https://hdclump.com/) · TV Streaming · *Documentaries, Cooking, Gardening*
 - **HDToday**: [hdtoday.com.tr](https://hdtoday.com.tr/) · Multi-Server · *38 Sources, Pop up + Redirect Free*
-- **Heartive**: [heartiveplaystv.pages.dev](https://heartiveplaystv.pages.dev/) · Multi-Server · *12 Sources, Popup + Redirect Free*
+- **Heartive**: [heartivewatch.pages.dev](https://heartivewatch.pages.dev/) · Multi-Server · *12 Sources, Popup + Redirect Free*
 - **HISTORY**: [play.history.com](https://play.history.com/) · TV Streaming · *Full History, A+E Episodes*
 - **HiveX**: [hivex.stream](https://hivex.stream/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - **HollyMovieHD**: [hollymoviehd.cc](https://hollymoviehd.cc/) · Dedicated-Server · *1080p*
@@ -627,8 +627,8 @@ Updated 2026-11-29 17:04 UTC by the Mirror sources job · 703 sites in the tabs.
 - **RacingLap**: [racinglap.net](https://racinglap.net/) · Live Sports · *Motorsports*
 - **Reedstreams**: [reedstreams.to](https://reedstreams.to/) · Live Sports · *Stream Aggregator*
 - **ReplayZone**: [replay-exc.pages.dev](https://replay-exc.pages.dev/) · Sports Replays · *Sports Replays*
-- **Rerace**: [rerace.net](https://www.rerace.net/sports/) · Live Sports
-- **Rerace**: [rerace.net](https://www.rerace.net/) · Sports Replays · *Motorsports Replays*
+- **Rerace**: [rerace.lol](https://www.rerace.lol/sports/) · Live Sports
+- **Rerace**: [rerace.lol](https://www.rerace.lol/) · Sports Replays · *Motorsports Replays*
 - **Rive**: [rivestream.app](https://www.rivestream.app/iptv) · Live TV · *TV, Sports*
 - **RoxieStreams**: [roxiestreams.su](https://roxiestreams.su/) · Live Sports
 - **Rugby24**: [rugby24.net](https://rugby24.net/) · Sports Replays · *Rugby Replays*
