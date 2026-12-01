@@ -430,7 +430,7 @@
   "movie": "/#watch/movie/{tmdb}",
   "tv": "/#title/tv/{tmdb}",
   "episode": "/#watch/tv/{tmdb}?s={season}&e={episode}",
-  "stable": true
+  "cloudflare": true
  },
  "vivarium.st": {
   "movie": "/m/{tmdb}",
@@ -670,7 +670,8 @@
  "popcornmovies.st": {
   "movie": "/watch/movie/{tmdb}",
   "tv": "/tv/{tmdb}",
-  "episode": "/watch/tv/{tmdb}?s={season}&e={episode}"
+  "episode": "/watch/tv/{tmdb}?s={season}&e={episode}",
+  "cloudflare": true
  },
  "svstream.cc": {
   "movie": "/#/m/{tmdb}",
