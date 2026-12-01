@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-11-30 08:42 UTC by the Mirror sources job · 703 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-01 02:36 UTC by the Mirror sources job · 703 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -43,7 +43,7 @@ Updated 2026-11-30 08:42 UTC by the Mirror sources job · 703 sites in the tabs.
 - ⭐ **Internet Archive**: [archive.org](https://archive.org/details/moviesandfilms) · Classics / Public Domain · *Classic, Silent Films*
 - ⭐ **LE MOVIE**: [lemovie.site](https://lemovie.site/) · Dedicated-Server · *720p, Dual Audio, Pop up + Redirect Free*
 - ⭐ **MeowTV**: [meowtv.ru](https://meowtv.ru/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Ad-Toggle*
-- ⭐ **moanatv.**: [moanatv.live](https://moanatv.live/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
+- ⭐ **moanatv.**: [lfmx.app](https://lfmx.app/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Movy**: [movy.sx](https://www.movy.sx/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **NEPU**: [nepu.io](https://nepu.io/) · Dedicated-Server · *4K*
 - ⭐ **Nico Nico**: [nicovideo.jp](https://www.nicovideo.jp/) · Video Streaming
@@ -284,7 +284,7 @@ Updated 2026-11-30 08:42 UTC by the Mirror sources job · 703 sites in the tabs.
 - ⭐ **GoPlay**: [goplay.su](https://goplay.su/) · Drama Streaming · *TV, Movies*
 - ⭐ **LE MOVIE**: [lemovie.site](https://lemovie.site/) · Dedicated-Server · *720p, Dual Audio, Pop up + Redirect Free*
 - ⭐ **MeowTV**: [meowtv.ru](https://meowtv.ru/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Ad-Toggle*
-- ⭐ **moanatv.**: [moanatv.live](https://moanatv.live/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
+- ⭐ **moanatv.**: [lfmx.app](https://lfmx.app/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Movy**: [movy.sx](https://www.movy.sx/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **NEPU**: [nepu.io](https://nepu.io/) · Dedicated-Server · *4K*
 - ⭐ **NOXX**: [noxx.gg](https://noxx.gg/) · TV Streaming · *TV, 3rd Party Hosts*

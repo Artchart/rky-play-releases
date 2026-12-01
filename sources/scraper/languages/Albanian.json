@@ -43,7 +43,7 @@
     "tmdb": "346490",
     "rating": "6.0",
     "votes": 22,
-    "pop": 0.4
+    "pop": 0.6
    },
    {
     "id": "tt11379572",
@@ -54,7 +54,7 @@
     "tmdb": "820705",
     "rating": "6.4",
     "votes": 16,
-    "pop": 0.7
+    "pop": 0.8
    },
    {
     "id": "tt0295730",
@@ -76,7 +76,7 @@
     "tmdb": "71733",
     "rating": "6.4",
     "votes": 15,
-    "pop": 0.4
+    "pop": 0.3
    },
    {
     "id": "tt13269604",
@@ -87,7 +87,7 @@
     "tmdb": "876914",
     "rating": "7.5",
     "votes": 14,
-    "pop": 0.5
+    "pop": 0.6
    },
    {
     "id": "tt6665464",
@@ -131,7 +131,7 @@
     "tmdb": "1022641",
     "rating": "5.5",
     "votes": 11,
-    "pop": 0.6
+    "pop": 0.7
    },
    {
     "id": "tt1815586",
@@ -142,7 +142,7 @@
     "tmdb": "169904",
     "rating": "5.3",
     "votes": 11,
-    "pop": 0.2
+    "pop": 0.1
    },
    {
     "id": "tt0472839",
@@ -153,7 +153,7 @@
     "tmdb": "64420",
     "rating": "5.3",
     "votes": 11,
-    "pop": 0.4
+    "pop": 0.3
    },
    {
     "id": "tt0954926",
@@ -175,7 +175,7 @@
     "tmdb": "440429",
     "rating": "5.3",
     "votes": 9,
-    "pop": 0.2
+    "pop": 0.1
    },
    {
     "id": "tt13886890",
@@ -186,7 +186,7 @@
     "tmdb": "778653",
     "rating": "7.0",
     "votes": 8,
-    "pop": 0.5
+    "pop": 0.3
    },
    {
     "id": "tt10102350",
@@ -219,7 +219,7 @@
     "tmdb": "440008",
     "rating": "6.8",
     "votes": 8,
-    "pop": 0.5
+    "pop": 0.4
    },
    {
     "id": "tt0093720",
@@ -230,7 +230,7 @@
     "tmdb": "276123",
     "rating": "7.1",
     "votes": 8,
-    "pop": 0.7
+    "pop": 0.6
    },
    {
     "id": "tt2814514",
@@ -252,7 +252,7 @@
     "tmdb": "266712",
     "rating": "7.6",
     "votes": 7,
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt0063792",
@@ -263,7 +263,7 @@
     "tmdb": "221997",
     "rating": "5.4",
     "votes": 7,
-    "pop": 0.6
+    "pop": 0.7
    },
    {
     "id": "tt12390218",
@@ -310,7 +310,7 @@
     "tmdb": "518177",
     "rating": "7.2",
     "votes": 6,
-    "pop": 0.4
+    "pop": 0.3
    },
    {
     "id": "tt1517148",
@@ -332,7 +332,7 @@
     "tmdb": "1472825",
     "rating": "8.0",
     "votes": 5,
-    "pop": 0.7
+    "pop": 0.5
    },
    {
     "id": "tt7557258",
@@ -431,7 +431,7 @@
     "tmdb": "262673",
     "rating": "9.2",
     "votes": 5,
-    "pop": 0.2
+    "pop": 0.1
    },
    {
     "id": "tt0347448",
@@ -442,7 +442,7 @@
     "tmdb": "673716",
     "rating": "4.6",
     "votes": 4,
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt7522778",
@@ -464,7 +464,7 @@
     "tmdb": "501970",
     "rating": "6.0",
     "votes": 4,
-    "pop": 0.4
+    "pop": 0.3
    },
    {
     "id": "tt7060750",
@@ -486,7 +486,7 @@
     "tmdb": "439258",
     "rating": "4.2",
     "votes": 4,
-    "pop": 0.4
+    "pop": 0.3
    },
    {
     "id": "tt2988978",
@@ -508,7 +508,7 @@
     "tmdb": "391277",
     "rating": "9.0",
     "votes": 4,
-    "pop": 0.2
+    "pop": 0.1
    },
    {
     "id": "tt0170178",
@@ -541,7 +541,7 @@
     "tmdb": "194197",
     "rating": "6.9",
     "votes": 4,
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt31044328",
@@ -563,6 +563,17 @@
     "tmdb": "877744",
     "rating": "6.0",
     "votes": 3,
+    "pop": 0.6
+   },
+   {
+    "id": "tt10166880",
+    "type": "movie",
+    "name": "Vera Dreams of the Sea",
+    "year": "2025",
+    "poster": "https://image.tmdb.org/t/p/w342/9SsxBMi5vmvtyRBGplQo8IdrlxM.jpg",
+    "tmdb": "854569",
+    "rating": "6.7",
+    "votes": 3,
     "pop": 0.7
    },
    {
@@ -574,7 +585,7 @@
     "tmdb": "842369",
     "rating": "6.7",
     "votes": 3,
-    "pop": 0.2,
+    "pop": 0.1,
     "tags": [
      "documentary"
     ]
@@ -621,7 +632,7 @@
     "tmdb": "594782",
     "rating": "8.3",
     "votes": 3,
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt0347007",
@@ -665,7 +676,7 @@
     "tmdb": "506033",
     "rating": "7.0",
     "votes": 3,
-    "pop": 0.2,
+    "pop": 0.1,
     "tags": [
      "animation"
     ]
@@ -740,7 +751,7 @@
     "tmdb": "440006",
     "rating": "8.7",
     "votes": 3,
-    "pop": 0.3
+    "pop": 0.2
    },
    {
     "id": "tt4957492",
@@ -798,7 +809,7 @@
     "tmdb": "179202",
     "rating": "6.8",
     "votes": 3,
-    "pop": 0.4
+    "pop": 0.5
    },
    {
     "id": "tt0346838",
@@ -820,7 +831,7 @@
     "tmdb": "1383879",
     "rating": "6.0",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.3
    },
    {
     "id": "tt28507877",
@@ -893,7 +904,7 @@
     "tmdb": "892428",
     "rating": "1.0",
     "votes": 2,
-    "pop": 0.1
+    "pop": 0.2
    },
    {
     "id": "tt21210306",
@@ -915,7 +926,7 @@
     "tmdb": "846837",
     "rating": "7.5",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt0298180",
@@ -959,7 +970,7 @@
     "tmdb": "743463",
     "rating": "4.5",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt0298133",
@@ -995,7 +1006,7 @@
     "tmdb": "700369",
     "rating": "7.5",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.2
    },
    {
     "id": "tt0309103",
@@ -1039,7 +1050,7 @@
     "tmdb": "658039",
     "rating": "1.0",
     "votes": 2,
-    "pop": 0.1
+    "pop": 0.3
    },
    {
     "id": "tt11272332",
@@ -1050,7 +1061,7 @@
     "tmdb": "652060",
     "rating": "4.0",
     "votes": 2,
-    "pop": 0,
+    "pop": 0.1,
     "tags": [
      "animation"
     ]
@@ -1075,7 +1086,7 @@
     "tmdb": "559463",
     "rating": "7.5",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.1
    },
    {
     "id": "tt6214668",
@@ -1086,7 +1097,7 @@
     "tmdb": "547458",
     "rating": "8.0",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.1
    },
    {
     "id": "tt0172392",
@@ -1122,21 +1133,19 @@
     "tmdb": "505742",
     "rating": "6.5",
     "votes": 2,
-    "pop": 0.4
-   },
-   {
-    "id": "tt0273628",
-    "type": "movie",
-    "name": "The White Traces",
-    "year": "1980",
-    "poster": "https://image.tmdb.org/t/p/w342/aXT9qbOv1QbNIqsQkO5uPjLoUqW.jpg",
-    "tmdb": "504102",
-    "rating": "8.2",
-    "votes": 2,
     "pop": 0.3
    }
   ],
   "new": [
+   {
+    "id": "tt42481694",
+    "type": "movie",
+    "name": "She Who Remains",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w342/mT8vqRXD1tRXl3tFut57o19xAQj.jpg",
+    "tmdb": "1692164",
+    "pop": 0.2
+   },
    {
     "id": "tt39089238",
     "type": "movie",
@@ -1167,15 +1176,6 @@
     "pop": 0.6
    },
    {
-    "id": "tt42481694",
-    "type": "movie",
-    "name": "She Who Remains",
-    "year": "2026",
-    "poster": "https://image.tmdb.org/t/p/w342/mT8vqRXD1tRXl3tFut57o19xAQj.jpg",
-    "tmdb": "1692164",
-    "pop": 0.2
-   },
-   {
     "id": "tt28711818",
     "type": "movie",
     "name": "The Beauty of the Donkey",
@@ -1196,7 +1196,7 @@
     "tmdb": "1472825",
     "rating": "8.0",
     "votes": 5,
-    "pop": 0.7
+    "pop": 0.5
    },
    {
     "id": "tt39373760",
@@ -1214,7 +1214,7 @@
     "year": "2025",
     "poster": "https://image.tmdb.org/t/p/w342/pnZTpbIU9NcDN5QNnbsHMmXEP4q.jpg",
     "tmdb": "1462786",
-    "pop": 0.4
+    "pop": 0.5
    }
   ]
  },
@@ -1251,7 +1251,7 @@
     "tmdb": "107439",
     "rating": "5.5",
     "votes": 2,
-    "pop": 1.6
+    "pop": 1.9
    },
    {
     "id": "tt3696722",
@@ -1262,7 +1262,7 @@
     "tmdb": "220440",
     "rating": "10.0",
     "votes": 1,
-    "pop": 0.6
+    "pop": 0.5
    },
    {
     "id": "tt14670606",
@@ -1273,7 +1273,7 @@
     "tmdb": "131326",
     "rating": "10.0",
     "votes": 1,
-    "pop": 1.4
+    "pop": 1.3
    },
    {
     "id": "tt0439070",
@@ -1284,7 +1284,7 @@
     "tmdb": "115038",
     "rating": "8.0",
     "votes": 1,
-    "pop": 2.4
+    "pop": 2
    },
    {
     "id": "tt6064768",
@@ -1306,7 +1306,7 @@
     "tmdb": "107591",
     "rating": "10.0",
     "votes": 1,
-    "pop": 1.3
+    "pop": 1.1
    },
    {
     "id": "tt4179860",
@@ -1328,7 +1328,7 @@
     "tmdb": "33103",
     "rating": "10.0",
     "votes": 1,
-    "pop": 0.2
+    "pop": 0.1
    },
    {
     "id": "tt33582693",
