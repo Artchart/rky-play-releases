@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-02 00:39 UTC by the Mirror sources job · 699 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-02 11:00 UTC by the Mirror sources job · 699 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -56,6 +56,7 @@ Updated 2026-12-02 00:39 UTC by the Mirror sources job · 699 sites in the tabs.
 - ⭐ **Primeshows**: [primeshows.org](https://www.primeshows.org/) · Multi-Server · *9 Sources, Ad-Toggle*
 - ⭐ **Reelix**: [reelix.ac](https://reelix.ac/) · Stream Aggregators · *4K, External Subs, Ad-Toggle*
 - ⭐ **ShuttleTV**: [shuttletv.pk](https://shuttletv.pk/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
+- ⭐ **Sleepy**: [sleepy.lat](https://sleepy.lat/) · Stream Aggregators · *4K, External Subs, Pop up + Redirect Free*
 - ⭐ **Spacedom**: [spacedom.live](https://spacedom.live/) · Stream Aggregators · *4K, Dual Audio, Popup + Redirect Free*
 - ⭐ **SweetFox**: [sweetfox.st](https://sweetfox.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **The Library of Congress**: [loc.gov](https://www.loc.gov/film-and-videos/) · Film Archives · *Movies, Short Films*
@@ -214,7 +215,6 @@ Updated 2026-12-02 00:39 UTC by the Mirror sources job · 699 sites in the tabs.
 - **Screenscape**: [screenscape.me](https://screenscape.me/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **Shout! TV**: [shout-tv.com](https://shout-tv.com/) · Free w/ Ads · *Movies, TV, US + CA Only, Auto-Next*
 - **ShowBox**: [showbox.media](https://www.showbox.media/) · Dedicated-Server · *4K, Dual Audio, External Subs, Popup + Redirect Free, Use*
-- **Sleepy**: [sleepy.lat](https://sleepy.lat/) · Stream Aggregators · *4K, External Subs, Pop up + Redirect Free*
 - **Sling**: [watch.sling.com](https://watch.sling.com/) · Free w/ Ads · *Movies, TV, Live News, US Only*
 - **Smashystream**: [smashystream.xyz](https://smashystream.xyz/) · Stream Aggregators · *1080p, External Subs*
 - **Stellar**: [stellar.rip](https://stellar.rip/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
@@ -295,6 +295,7 @@ Updated 2026-12-02 00:39 UTC by the Mirror sources job · 699 sites in the tabs.
 - ⭐ **Primeshows**: [primeshows.org](https://www.primeshows.org/) · Multi-Server · *9 Sources, Ad-Toggle*
 - ⭐ **Reelix**: [reelix.ac](https://reelix.ac/) · Stream Aggregators · *4K, External Subs, Ad-Toggle*
 - ⭐ **ShuttleTV**: [shuttletv.pk](https://shuttletv.pk/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
+- ⭐ **Sleepy**: [sleepy.lat](https://sleepy.lat/) · Stream Aggregators · *4K, External Subs, Pop up + Redirect Free*
 - ⭐ **Spacedom**: [spacedom.live](https://spacedom.live/) · Stream Aggregators · *4K, Dual Audio, Popup + Redirect Free*
 - ⭐ **SweetFox**: [sweetfox.st](https://sweetfox.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Tubi**: [tubitv.com](https://tubitv.com) · Free w/ Ads · *Movies, TV, 720p*
@@ -430,7 +431,6 @@ Updated 2026-12-02 00:39 UTC by the Mirror sources job · 699 sites in the tabs.
 - **SFBTV**: [diva.sfsu.edu](https://diva.sfsu.edu/collections/sfbatv) · TV Streaming · *San Francisco TV Archive*
 - **Shout! TV**: [shout-tv.com](https://shout-tv.com/) · Free w/ Ads · *Movies, TV, US + CA Only, Auto-Next*
 - **ShowBox**: [showbox.media](https://www.showbox.media/) · Dedicated-Server · *4K, Dual Audio, External Subs, Popup + Redirect Free, Use*
-- **Sleepy**: [sleepy.lat](https://sleepy.lat/) · Stream Aggregators · *4K, External Subs, Pop up + Redirect Free*
 - **Sling**: [watch.sling.com](https://watch.sling.com/) · Free w/ Ads · *Movies, TV, Live News, US Only*
 - **Smashystream**: [smashystream.xyz](https://smashystream.xyz/) · Stream Aggregators · *1080p, External Subs*
 - **Stellar**: [stellar.rip](https://stellar.rip/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
@@ -573,7 +573,7 @@ Updated 2026-12-02 00:39 UTC by the Mirror sources job · 699 sites in the tabs.
 - **AuraSports**: [aurasports.cfd](https://aurasports.cfd/) · Live Sports
 - **Baked.live**: [baked.live](https://baked.live/) · Live Sports · *MMA, Wrestling*
 - **BasketballReplays**: [basketballreplays.net](https://basketballreplays.net/) · Sports Replays · *Basketball Replays*
-- **BINTV**: [bintv.cc](https://www.bintv.cc/) · Live Sports
+- **BINTV**: [bintv.app](https://www.bintv.app) · Live Sports
 - **Cinevid**: [cinevid.sbs](https://cinevid.sbs/channels) · Live TV · *TV, Sports*
 - **Cinevid**: [cinevid.sbs](https://cinevid.sbs/events) · Live Sports
 - **Classic Sports Fanatic**: [youtube.com](https://www.youtube.com/@classicsportsfanatic7183/playlists) · Sports Replays · *Full Classic Sports Replays*
