@@ -93,7 +93,7 @@
  "kdesa.stream": {
   "movie": "/media/tmdb-movie-{tmdb}"
  },
- "atlantic.st": {
+ "atlantic.bz": {
   "episode": "/watch/{tmdb}/{season}/{episode}",
   "movie": "/watch/{tmdb}",
   "tv": "/title/tv/{tmdb}",

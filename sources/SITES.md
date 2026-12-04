@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-03 15:08 UTC by the Mirror sources job · 708 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-04 13:28 UTC by the Mirror sources job · 708 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,16 +11,7 @@ Updated 2026-12-03 15:08 UTC by the Mirror sources job · 708 sites in the tabs.
 
 ## New since the last copy
 
-- Anime Balkan
-- animesrbija
-- Daoban
-- GledaiTV
-- gledajcrtace
-- GuruXsports
-- RTS Planeta
-- Shrooms
-- SubZero
-- VylaTube
+- None
 
 ## Movies (244)
 
@@ -33,7 +24,7 @@ Updated 2026-12-03 15:08 UTC by the Mirror sources job · 708 sites in the tabs.
 - ⭐ **Atlantic**: [atlantic.bz](https://atlantic.bz/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Basement**: [basement.rest](https://basement.rest/) · P-Stream Forks · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **BiliBili**: [bilibili.com](https://www.bilibili.com/) · Video Streaming
-- ⭐ **BingeBang**: [bingebang.sx](https://bingebang.sx/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
+- ⭐ **BingeBang**: [bingebang.sx](https://bingebang.sx/) · Stream Aggregators · *4K, External Subs, Ad-Toggle*
 - ⭐ **Bingr**: [bingr.one](https://bingr.one/)
 - ⭐ **Catflix**: [catflix.mov](https://catflix.mov/) · Stream Aggregators · *4K, External Subs, Ad-Toggle*
 - ⭐ **Chillflix**: [chillflix.lol](https://chillflix.lol/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -235,7 +226,7 @@ Updated 2026-12-03 15:08 UTC by the Mirror sources job · 708 sites in the tabs.
 - **StreamingUnity**: [streamingunity.day](https://streamingunity.day/) · Dedicated-Server · *720p, Dual Audio, Popup + Redirect Free*
 - **StreamWatch**: [streamwatch.online](https://streamwatch.online/) · P-Stream Forks · *1080p, External Subs*
 - **SubSL**: [subsl.top](https://subsl.top/) · Dedicated-Server · *1080p*
-- **SubZero**: [subzero.pw](https://subzero.pw/) · Stream Aggregators · *4K, Dual Audio, Popup + Redirect Free*
+- **SubZero**: [subzero.pw](https://subzero.pw/home) · Stream Aggregators · *4K, Dual Audio, Popup + Redirect Free*
 - **SvStream**: [svstream.cc](https://svstream.cc/) · Stream Aggregators · *4K, External Subs, Ad-Toggle*
 - **TaroFlix**: [taroflix.net](https://taroflix.net/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle*
 - **TexasArchive**: [texasarchive.org](https://texasarchive.org/) · Film Archives · *Texas Film Archive*
@@ -280,7 +271,7 @@ Updated 2026-12-03 15:08 UTC by the Mirror sources job · 708 sites in the tabs.
 - ⭐ **Atlantic**: [atlantic.bz](https://atlantic.bz/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Basement**: [basement.rest](https://basement.rest/) · P-Stream Forks · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Best Series**: [bstsrs.in](https://bstsrs.in/) · TV Streaming · *TV, 3rd Party Hosts*
-- ⭐ **BingeBang**: [bingebang.sx](https://bingebang.sx/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
+- ⭐ **BingeBang**: [bingebang.sx](https://bingebang.sx/) · Stream Aggregators · *4K, External Subs, Ad-Toggle*
 - ⭐ **Bingr**: [bingr.one](https://bingr.one/)
 - ⭐ **Catflix**: [catflix.mov](https://catflix.mov/) · Stream Aggregators · *4K, External Subs, Ad-Toggle*
 - ⭐ **Chillflix**: [chillflix.lol](https://chillflix.lol/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -454,7 +445,7 @@ Updated 2026-12-03 15:08 UTC by the Mirror sources job · 708 sites in the tabs.
 - **StreamingUnity**: [streamingunity.day](https://streamingunity.day/) · Dedicated-Server · *720p, Dual Audio, Popup + Redirect Free*
 - **StreamWatch**: [streamwatch.online](https://streamwatch.online/) · P-Stream Forks · *1080p, External Subs*
 - **SubSL**: [subsl.top](https://subsl.top/) · Dedicated-Server · *1080p*
-- **SubZero**: [subzero.pw](https://subzero.pw/) · Stream Aggregators · *4K, Dual Audio, Popup + Redirect Free*
+- **SubZero**: [subzero.pw](https://subzero.pw/home) · Stream Aggregators · *4K, Dual Audio, Popup + Redirect Free*
 - **SuperCartoons**: [supercartoons.net](https://www.supercartoons.net/) · Cartoon Streaming · *Classic, TV*
 - **SvStream**: [svstream.cc](https://svstream.cc/) · Stream Aggregators · *4K, External Subs, Ad-Toggle*
 - **TaroFlix**: [taroflix.net](https://taroflix.net/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle*
