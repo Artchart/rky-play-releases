@@ -10,7 +10,7 @@
     "tmdb": "146891",
     "rating": "6.6",
     "votes": 16,
-    "pop": 0.3
+    "pop": 0.2
    },
    {
     "id": "tt12167458",
@@ -21,7 +21,7 @@
     "tmdb": "345927",
     "rating": "6.9",
     "votes": 9,
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt21632552",
@@ -32,7 +32,7 @@
     "tmdb": "998364",
     "rating": "7.8",
     "votes": 8,
-    "pop": 0.5,
+    "pop": 0.4,
     "tags": [
      "documentary"
     ]
@@ -46,7 +46,7 @@
     "tmdb": "276682",
     "rating": "4.3",
     "votes": 6,
-    "pop": 0.2
+    "pop": 0.1
    },
    {
     "id": "tt17069276",
@@ -57,7 +57,7 @@
     "tmdb": "927011",
     "rating": "7.0",
     "votes": 5,
-    "pop": 0.4
+    "pop": 0.5
    },
    {
     "id": "tt2658170",
@@ -93,7 +93,18 @@
     "tmdb": "730674",
     "rating": "7.0",
     "votes": 3,
-    "pop": 0.3
+    "pop": 0.2
+   },
+   {
+    "id": "tt6964056",
+    "type": "movie",
+    "name": "Friends",
+    "year": "2012",
+    "poster": "https://image.tmdb.org/t/p/w342/gQNbuWKr5BduDtHbPhFgP14S0M8.jpg",
+    "tmdb": "1137007",
+    "rating": "6.0",
+    "votes": 1,
+    "pop": 0
    },
    {
     "id": "tt3148070",
@@ -104,7 +115,7 @@
     "tmdb": "705108",
     "rating": "6.0",
     "votes": 1,
-    "pop": 0
+    "pop": 0.1
    },
    {
     "id": "tt8870382",
@@ -115,7 +126,7 @@
     "tmdb": "566626",
     "rating": "6.0",
     "votes": 1,
-    "pop": 0.3,
+    "pop": 0.2,
     "tags": [
      "documentary"
     ]
@@ -140,7 +151,7 @@
     "tmdb": "388600",
     "rating": "1.0",
     "votes": 1,
-    "pop": 0.1
+    "pop": 0.3
    },
    {
     "id": "tt7337440",
@@ -167,7 +178,7 @@
     "year": "2015",
     "poster": "",
     "tmdb": "1310518",
-    "pop": 0,
+    "pop": 0.1,
     "tags": [
      "documentary"
     ]
@@ -188,15 +199,6 @@
     "year": "2018",
     "poster": "https://image.tmdb.org/t/p/w342/80EzCa1mDQBYIZkCD2R4pCNPWu2.jpg",
     "tmdb": "1152488",
-    "pop": 0
-   },
-   {
-    "id": "tt6964056",
-    "type": "movie",
-    "name": "Friends",
-    "year": "2012",
-    "poster": "https://image.tmdb.org/t/p/w342/gQNbuWKr5BduDtHbPhFgP14S0M8.jpg",
-    "tmdb": "1137007",
     "pop": 0
    },
    {

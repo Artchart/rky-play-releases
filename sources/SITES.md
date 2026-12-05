@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-05 08:02 UTC by the Mirror sources job · 708 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-05 20:42 UTC by the Mirror sources job · 709 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,7 +11,7 @@ Updated 2026-12-05 08:02 UTC by the Mirror sources job · 708 sites in the tabs.
 
 ## New since the last copy
 
-- Bikiniflix
+- HinataTV
 
 ## Movies (245)
 
@@ -477,7 +477,7 @@ Updated 2026-12-05 08:02 UTC by the Mirror sources job · 708 sites in the tabs.
 - **Zenox**: [zenox.lol](https://zenox.lol/) · Stream Aggregators · *4K, Dual Audio, External Subs, Popup + Redirect Free*
 - **Zoryva X**: [zoryva.me](https://zoryva.me/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 
-## Anime (73)
+## Anime (74)
 
 - ⭐ **Ani.pm**: [anipm.pk](https://anipm.pk/) · Anime Streaming · *Sub, Dub*
 - ⭐ **Anidap**: [anidap.lol](https://anidap.lol) · Anime Streaming · *Sub, Dub, Auto-Next*
@@ -525,6 +525,7 @@ Updated 2026-12-05 08:02 UTC by the Mirror sources job · 708 sites in the tabs.
 - **DonghuaStream**: [donghuastream.org](https://donghuastream.org/) · Anime Streaming · *Donghua, Sub*
 - **Enma**: [enma.lol](https://www.enma.lol/) · Anime Streaming · *Sub, Dub*
 - **EverythingMoe**: [everythingmoe.com](https://everythingmoe.com/) · Anime Streaming · *Anime Site Index*
+- **HinataTV**: [hinatatv.site](https://hinatatv.site/) · Anime Streaming · *Sub, Auto-Next*
 - **Itasha**: [itasha.live](https://itasha.live/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **JustAnime**: [justanime.to](https://justanime.to/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **JustIndex**: [justindex.cc](https://justindex.cc/) · Anime Streaming · *Anime Site Index*
