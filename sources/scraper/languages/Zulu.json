@@ -10,7 +10,7 @@
     "tmdb": "1129956",
     "rating": "5.7",
     "votes": 33,
-    "pop": 1.3
+    "pop": 1.4
    },
    {
     "id": "tt0419279",
@@ -32,7 +32,7 @@
     "tmdb": "1371540",
     "rating": "7.4",
     "votes": 29,
-    "pop": 1.3
+    "pop": 1.2
    },
    {
     "id": "tt34961246",
@@ -43,7 +43,7 @@
     "tmdb": "1403775",
     "rating": "7.7",
     "votes": 21,
-    "pop": 1
+    "pop": 1.1
    },
    {
     "id": "tt35520292",
@@ -54,7 +54,7 @@
     "tmdb": "1425200",
     "rating": "6.5",
     "votes": 17,
-    "pop": 0.9
+    "pop": 1.1
    },
    {
     "id": "tt11273976",
@@ -65,7 +65,7 @@
     "tmdb": "667639",
     "rating": "7.0",
     "votes": 15,
-    "pop": 0.1
+    "pop": 0.2
    },
    {
     "id": "tt8047262",
@@ -87,7 +87,7 @@
     "tmdb": "1147049",
     "rating": "6.7",
     "votes": 12,
-    "pop": 1.1
+    "pop": 0.9
    },
    {
     "id": "tt34619564",
@@ -109,7 +109,7 @@
     "tmdb": "926180",
     "rating": "5.9",
     "votes": 10,
-    "pop": 0.6
+    "pop": 0.5
    },
    {
     "id": "tt0095587",
@@ -120,7 +120,7 @@
     "tmdb": "122161",
     "rating": "7.0",
     "votes": 8,
-    "pop": 0.4
+    "pop": 0.5
    },
    {
     "id": "tt3921136",
@@ -153,7 +153,7 @@
     "tmdb": "475998",
     "rating": "7.2",
     "votes": 5,
-    "pop": 0.5
+    "pop": 0.4
    },
    {
     "id": "tt21437200",
@@ -175,7 +175,7 @@
     "tmdb": "537974",
     "rating": "7.7",
     "votes": 3,
-    "pop": 0.3
+    "pop": 0.2
    },
    {
     "id": "tt5845140",
@@ -197,7 +197,7 @@
     "tmdb": "323255",
     "rating": "6.7",
     "votes": 3,
-    "pop": 0.3
+    "pop": 0.2
    },
    {
     "id": "tt32365822",
@@ -219,7 +219,7 @@
     "tmdb": "527469",
     "rating": "6.0",
     "votes": 2,
-    "pop": 0.2,
+    "pop": 0.3,
     "tags": [
      "documentary"
     ]
@@ -244,7 +244,7 @@
     "tmdb": "135243",
     "rating": "6.5",
     "votes": 2,
-    "pop": 0.9
+    "pop": 0.8
    },
    {
     "id": "tt30758926",
@@ -294,7 +294,7 @@
     "tmdb": "1142889",
     "rating": "7.0",
     "votes": 1,
-    "pop": 0.2
+    "pop": 0.1
    },
    {
     "id": "tt16711382",
@@ -305,7 +305,7 @@
     "tmdb": "920669",
     "rating": "4.0",
     "votes": 1,
-    "pop": 0.5
+    "pop": 0.6
    },
    {
     "id": "tt21441028",
@@ -316,7 +316,7 @@
     "tmdb": "853336",
     "rating": "2.0",
     "votes": 1,
-    "pop": 0.2,
+    "pop": 0.5,
     "tags": [
      "animation"
     ]
@@ -333,6 +333,17 @@
     "pop": 0.1
    },
    {
+    "id": "tt2164280",
+    "type": "movie",
+    "name": "Bona manzi",
+    "year": "1984",
+    "poster": "https://image.tmdb.org/t/p/w342/oREKXJop8ntartDVtkDVZFGu7Aq.jpg",
+    "tmdb": "486850",
+    "rating": "7.0",
+    "votes": 1,
+    "pop": 0.1
+   },
+   {
     "id": "tt0404324",
     "type": "movie",
     "name": "End of Dialogue",
@@ -341,7 +352,7 @@
     "tmdb": "440422",
     "rating": "10.0",
     "votes": 1,
-    "pop": 0.5,
+    "pop": 0.4,
     "tags": [
      "documentary"
     ]
@@ -373,7 +384,7 @@
     "year": "2014",
     "poster": "https://image.tmdb.org/t/p/w342/zt4R1I3MuxNRexGXPBM7B8J9P3G.jpg",
     "tmdb": "1750561",
-    "pop": 0.2,
+    "pop": 0.1,
     "tags": [
      "documentary"
     ]
@@ -385,7 +396,7 @@
     "year": "2025",
     "poster": "https://image.tmdb.org/t/p/w342/9Vw4QJpEjBdcbNdrEs5n9qwDghR.jpg",
     "tmdb": "1734356",
-    "pop": 0.4
+    "pop": 0.8
    },
    {
     "id": "tt35696900",
@@ -412,7 +423,7 @@
     "year": "2025",
     "poster": "https://image.tmdb.org/t/p/w342/rYBZi9eZz5lp6Y9tJ0Rj21P1GTS.jpg",
     "tmdb": "1571283",
-    "pop": 0.2
+    "pop": 0.4
    },
    {
     "id": "tt35671521",
@@ -451,7 +462,7 @@
     "year": "2025",
     "poster": "",
     "tmdb": "1481682",
-    "pop": 0.1
+    "pop": 0.2
    },
    {
     "id": "tt34734557",
@@ -460,7 +471,7 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/iSviM0JDgnMW6c4SSqtyVPWDKDW.jpg",
     "tmdb": "1466164",
-    "pop": 0.4
+    "pop": 0.5
    },
    {
     "id": "tt32324004",
@@ -496,7 +507,7 @@
     "year": "1978",
     "poster": "",
     "tmdb": "1185143",
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt1690528",
@@ -523,7 +534,7 @@
     "year": "1975",
     "poster": "",
     "tmdb": "1169409",
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt10449568",
@@ -532,7 +543,7 @@
     "year": "2023",
     "poster": "https://image.tmdb.org/t/p/w342/vaHfhzuWtTAUDJT2acIj38r8oEN.jpg",
     "tmdb": "1150821",
-    "pop": 0.4
+    "pop": 0.5
    },
    {
     "id": "tt2164316",
@@ -550,7 +561,7 @@
     "year": "1980",
     "poster": "",
     "tmdb": "1140302",
-    "pop": 0.3
+    "pop": 0.1
    },
    {
     "id": "tt1692979",
@@ -568,7 +579,7 @@
     "year": "2023",
     "poster": "https://image.tmdb.org/t/p/w342/upnx54o2P0BGLhO7KJ8Tr674Cdb.jpg",
     "tmdb": "1110650",
-    "pop": 0
+    "pop": 0.1
    },
    {
     "id": "tt4126114",
@@ -577,7 +588,7 @@
     "year": "2015",
     "poster": "https://image.tmdb.org/t/p/w342/7savvyE98MbMy8J5FMRuCvkT8si.jpg",
     "tmdb": "1110022",
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt27589548",
@@ -586,7 +597,7 @@
     "year": "2022",
     "poster": "https://image.tmdb.org/t/p/w342/uLNLYl9VvsygyrQaZ1M8bIFUaAL.jpg",
     "tmdb": "1027692",
-    "pop": 0.7,
+    "pop": 0.9,
     "tags": [
      "documentary"
     ]
@@ -598,7 +609,7 @@
     "year": "2022",
     "poster": "https://image.tmdb.org/t/p/w342/4b68Sr96vEmXO7WiJthlESXe3ji.jpg",
     "tmdb": "1027458",
-    "pop": 0.4
+    "pop": 0.3
    },
    {
     "id": "tt1432936",
@@ -607,7 +618,7 @@
     "year": "2009",
     "poster": "",
     "tmdb": "975430",
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt19632834",
@@ -616,7 +627,7 @@
     "year": "2022",
     "poster": "https://image.tmdb.org/t/p/w342/nUYOslWDHMMza2voYFZZDFjREe6.jpg",
     "tmdb": "964927",
-    "pop": 0.4
+    "pop": 0.3
    },
    {
     "id": "tt21970288",
@@ -625,7 +636,7 @@
     "year": "1980",
     "poster": "https://image.tmdb.org/t/p/w342/zrDzKM3hs035iI6MoQ6OpQpg0dk.jpg",
     "tmdb": "940360",
-    "pop": 0.1
+    "pop": 0
    },
    {
     "id": "tt4728560",
@@ -652,7 +663,7 @@
     "year": "1980",
     "poster": "https://image.tmdb.org/t/p/w342/1VBYdrHdoLtnG8ducuaijRU2g2L.jpg",
     "tmdb": "939505",
-    "pop": 0.1
+    "pop": 0.3
    },
    {
     "id": "tt4316326",
@@ -661,7 +672,7 @@
     "year": "1986",
     "poster": "https://image.tmdb.org/t/p/w342/w94x4eExH2NdEmP2HECEkFZQli4.jpg",
     "tmdb": "939180",
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt42665893",
@@ -679,7 +690,7 @@
     "year": "1981",
     "poster": "https://image.tmdb.org/t/p/w342/l4Fwob7ym1UqkVSXWEMPsE8Iy3d.jpg",
     "tmdb": "939174",
-    "pop": 0.4
+    "pop": 0.3
    },
    {
     "id": "tt43606668",
@@ -715,7 +726,7 @@
     "year": "1980",
     "poster": "https://image.tmdb.org/t/p/w342/3eOEFzAb1Vqz53rAn3zGlhOncR2.jpg",
     "tmdb": "938771",
-    "pop": 0.1
+    "pop": 0
    },
    {
     "id": "tt42465314",
@@ -742,7 +753,7 @@
     "year": "2019",
     "poster": "https://image.tmdb.org/t/p/w342/g6pWb5KSatSP2lLkLHeSCoYpC5m.jpg",
     "tmdb": "624820",
-    "pop": 0.2
+    "pop": 0.3
    },
    {
     "id": "tt7075980",
@@ -751,7 +762,7 @@
     "year": "2016",
     "poster": "https://image.tmdb.org/t/p/w342/prQ6zhqUi3qOzqmXHxiBjKcqU9K.jpg",
     "tmdb": "594235",
-    "pop": 0.3
+    "pop": 0.2
    },
    {
     "id": "tt10251792",
@@ -796,7 +807,7 @@
     "year": "1989",
     "poster": "https://image.tmdb.org/t/p/w342/1z5wnONFFrL0CiN49vQUFULj3uv.jpg",
     "tmdb": "486853",
-    "pop": 0.4
+    "pop": 0.2
    },
    {
     "id": "tt5219274",
@@ -805,15 +816,6 @@
     "year": "1989",
     "poster": "https://image.tmdb.org/t/p/w342/mru5tFkHdZ4fH4DQ1NzvvSn4mcL.jpg",
     "tmdb": "486852",
-    "pop": 0.4
-   },
-   {
-    "id": "tt2164280",
-    "type": "movie",
-    "name": "Bona manzi",
-    "year": "1984",
-    "poster": "https://image.tmdb.org/t/p/w342/oREKXJop8ntartDVtkDVZFGu7Aq.jpg",
-    "tmdb": "486850",
     "pop": 0.2
    },
    {
@@ -904,7 +906,7 @@
     "year": "1986",
     "poster": "https://image.tmdb.org/t/p/w342/x7nYk2pLpU75Kb1rH64UlQneakA.jpg",
     "tmdb": "486836",
-    "pop": 0.1
+    "pop": 0.2
    },
    {
     "id": "tt6296640",
@@ -931,7 +933,7 @@
     "year": "1985",
     "poster": "https://image.tmdb.org/t/p/w342/5c0gcyr66g579nPIeIQjz6KkoaM.jpg",
     "tmdb": "486813",
-    "pop": 0.3
+    "pop": 0.2
    },
    {
     "id": "tt4307170",
@@ -940,7 +942,7 @@
     "year": "1988",
     "poster": "https://image.tmdb.org/t/p/w342/nE0kSOabKs1Vq71KsgtnGCZqNCw.jpg",
     "tmdb": "486803",
-    "pop": 0.2
+    "pop": 0.1
    },
    {
     "id": "tt4307158",
@@ -949,7 +951,7 @@
     "year": "1982",
     "poster": "https://image.tmdb.org/t/p/w342/bJBt3noGeneex6Ak0hh6kNcRvaz.jpg",
     "tmdb": "486802",
-    "pop": 0.3
+    "pop": 0.2
    },
    {
     "id": "tt1364226",
@@ -958,7 +960,7 @@
     "year": "2009",
     "poster": "https://image.tmdb.org/t/p/w342/9LYrgMmcGwFoDXIIHdDBY2091po.jpg",
     "tmdb": "472530",
-    "pop": 0.2
+    "pop": 0.4
    },
    {
     "id": "tt4386364",
@@ -967,7 +969,7 @@
     "year": "1986",
     "poster": "https://image.tmdb.org/t/p/w342/hC9rEsNud8CWoRL3m2EA34RgDmG.jpg",
     "tmdb": "468032",
-    "pop": 0.3
+    "pop": 0.2
    },
    {
     "id": "tt5212696",
@@ -976,7 +978,7 @@
     "year": "1985",
     "poster": "https://image.tmdb.org/t/p/w342/fcNETIIYw641K5v5M0NMCCGiDm4.jpg",
     "tmdb": "467857",
-    "pop": 0.5
+    "pop": 0.3
    },
    {
     "id": "tt2170004",
@@ -985,7 +987,7 @@
     "year": "1990",
     "poster": "https://image.tmdb.org/t/p/w342/y05EERbwiogx30y5EwXfHRMGblD.jpg",
     "tmdb": "467795",
-    "pop": 0.2
+    "pop": 0.1
    }
   ],
   "new": [
@@ -996,7 +998,7 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/iSviM0JDgnMW6c4SSqtyVPWDKDW.jpg",
     "tmdb": "1466164",
-    "pop": 0.4
+    "pop": 0.5
    },
    {
     "id": "tt35696900",
@@ -1020,7 +1022,7 @@
     "tmdb": "322430",
     "rating": "8.8",
     "votes": 220,
-    "pop": 12.7
+    "pop": 13.4
    },
    {
     "id": "tt21432090",
@@ -1042,7 +1044,7 @@
     "tmdb": "293808",
     "rating": "6.8",
     "votes": 20,
-    "pop": 3.1
+    "pop": 3.4
    },
    {
     "id": "tt43657402",
@@ -1053,7 +1055,7 @@
     "tmdb": "331650",
     "rating": "5.6",
     "votes": 7,
-    "pop": 0.9
+    "pop": 1.1
    },
    {
     "id": "tt18747550",
@@ -1064,7 +1066,7 @@
     "tmdb": "226218",
     "rating": "9.2",
     "votes": 5,
-    "pop": 2.7
+    "pop": 3.4
    },
    {
     "id": "tt27505053",
@@ -1075,7 +1077,7 @@
     "tmdb": "285906",
     "rating": "7.5",
     "votes": 4,
-    "pop": 2.2
+    "pop": 2.4
    },
    {
     "id": "tt28654625",
@@ -1086,7 +1088,7 @@
     "tmdb": "238296",
     "rating": "5.5",
     "votes": 2,
-    "pop": 3.1
+    "pop": 3.5
    },
    {
     "id": "tt43656429",
@@ -1097,7 +1099,7 @@
     "tmdb": "333385",
     "rating": "10.0",
     "votes": 1,
-    "pop": 2.5
+    "pop": 2.3
    },
    {
     "id": "tt27899492",
@@ -1108,7 +1110,7 @@
     "tmdb": "230386",
     "rating": "7.0",
     "votes": 1,
-    "pop": 0.1,
+    "pop": 0.2,
     "tags": [
      "documentary"
     ]
@@ -1122,7 +1124,7 @@
     "tmdb": "212303",
     "rating": "5.0",
     "votes": 1,
-    "pop": 1.1
+    "pop": 1.3
    },
    {
     "id": "tt12202726",
@@ -1133,7 +1135,7 @@
     "tmdb": "106648",
     "rating": "2.0",
     "votes": 1,
-    "pop": 3.3
+    "pop": 3.6
    },
    {
     "id": "tt21334558",
@@ -1142,7 +1144,7 @@
     "year": "2021",
     "poster": "",
     "tmdb": "342892",
-    "pop": 0.1
+    "pop": 0.2
    },
    {
     "id": "tt7024214",
@@ -1169,7 +1171,7 @@
     "year": "2020",
     "poster": "https://image.tmdb.org/t/p/w342/nGReBhkFtKXPbsxSDsMPF16RCe0.jpg",
     "tmdb": "258037",
-    "pop": 0.9
+    "pop": 1
    },
    {
     "id": "tt15508872",
@@ -1178,7 +1180,7 @@
     "year": "2021",
     "poster": "https://image.tmdb.org/t/p/w342/lrQS64NRSJXyL3b2UDP6cOUC6qC.jpg",
     "tmdb": "254699",
-    "pop": 1.1
+    "pop": 1.4
    },
    {
     "id": "tt4469212",
@@ -1196,7 +1198,7 @@
     "year": "2018",
     "poster": "https://image.tmdb.org/t/p/w342/2MLIat9ycjzGmdLckAZJl2MrHFF.jpg",
     "tmdb": "210719",
-    "pop": 0.7
+    "pop": 1
    },
    {
     "id": "tt12303896",
@@ -1205,7 +1207,7 @@
     "year": "2019",
     "poster": "https://image.tmdb.org/t/p/w342/jqFfvi3yxnCwD8dYkNMup2tvzgO.jpg",
     "tmdb": "106644",
-    "pop": 0.1
+    "pop": 0.3
    }
   ],
   "new": [
@@ -1218,7 +1220,7 @@
     "tmdb": "331650",
     "rating": "5.6",
     "votes": 7,
-    "pop": 0.9
+    "pop": 1.1
    },
    {
     "id": "tt42543947",
@@ -1229,7 +1231,7 @@
     "tmdb": "322430",
     "rating": "8.8",
     "votes": 220,
-    "pop": 12.7
+    "pop": 13.4
    },
    {
     "id": "tt43656429",
@@ -1240,7 +1242,7 @@
     "tmdb": "333385",
     "rating": "10.0",
     "votes": 1,
-    "pop": 2.5
+    "pop": 2.3
    }
   ]
  }
