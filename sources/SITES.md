@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-06 20:42 UTC by the Mirror sources job · 713 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-07 08:35 UTC by the Mirror sources job · 713 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,11 +11,7 @@ Updated 2026-12-06 20:42 UTC by the Mirror sources job · 713 sites in the tabs.
 
 ## New since the last copy
 
-- Nocturne
-- offside(st)
-- sports4u
-- TvTun
-- WatchSports
+- None
 
 ## Movies (246)
 
