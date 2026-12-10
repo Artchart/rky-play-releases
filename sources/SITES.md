@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-09 11:42 UTC by the Mirror sources job · 703 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-10 03:21 UTC by the Mirror sources job · 702 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,7 +11,10 @@ Updated 2026-12-09 11:42 UTC by the Mirror sources job · 703 sites in the tabs.
 
 ## New since the last copy
 
-- None
+- Calciogratis
+- Full90
+- Miaw
+- Miaw Sports
 
 ## Movies (244)
 
@@ -597,6 +600,7 @@ Updated 2026-12-09 11:42 UTC by the Mirror sources job · 703 sites in the tabs.
 - **FreeF1**: [freef1-live.vercel.app](https://freef1-live.vercel.app/) · Live Sports · *Motorsports*
 - **FreeTVGarden**: [freetvgarden.com](https://freetvgarden.com/) · Live TV · *TV, Sports, Globe Style*
 - **FSL**: [freestreams-live1j.pk](https://freestreams-live1j.pk/) · Live Sports
+- **Full90**: [full90.org](https://full90.org/) · Live Sports
 - **FullMatchShows**: [fullmatchshows.com](https://fullmatchshows.com) · Sports Replays · *Football Replays*
 - **Futbol-X**: [futbol-x.xyz](https://www.futbol-x.xyz/) · Live Sports · *Live Events*
 - **Guide TV**: [guidetv.live](https://guidetv.live/) · Live Sports · *Football*
@@ -604,7 +608,6 @@ Updated 2026-12-09 11:42 UTC by the Mirror sources job · 703 sites in the tabs.
 - **HooFoot**: [hoofoot.net](https://hoofoot.net/) · Sports Replays · *Football Highlights*
 - **kool.to**: [kool.ws](https://kool.ws/) · Live TV · *TV, Sports, European*
 - **Live Snooker Guide**: [redd.it](https://redd.it/1ibz2yz) · Live Sports · *Snooker*
-- **Live24**: [livelive24.com](https://livelive24.com/) · Live TV · *TV, Sports*
 - **LiveTV**: [livetv.sx](https://livetv.sx/enx/) · Live Sports
 - **LiveXTV**: [livextv.hybrows.workers.dev](https://livextv.hybrows.workers.dev/replays) · Sports Replays · *Sports Replays*
 - **MainPortal66**: [mainportal66.com](https://mainportal66.com/) · Live Sports
@@ -665,7 +668,7 @@ Updated 2026-12-09 11:42 UTC by the Mirror sources job · 703 sites in the tabs.
 - **WatchWrestling.ae**: [watchwrestling.ae](https://watchwrestling.ae/) · Sports Replays · *MMA, Wrestling Replays*
 - **XWD**: [xtreme-wrestling-downloads.com](https://xtreme-wrestling-downloads.com/) · Sports Replays · *Wrestling, Boxing Replays, Signup Required, Use*
 
-## Live TV (30)
+## Live TV (29)
 
 - ⭐ **DaddyLive TV**: [thedaddy.li](https://thedaddy.li/) · Live TV · *TV, Sports*
 - ⭐ **EasyWebTV**: [zhangboheng.github.io](https://zhangboheng.github.io/Easy-Web-TV-M3u8/routes/tv.html) · Live TV · *TV, Sports*
@@ -681,7 +684,6 @@ Updated 2026-12-09 11:42 UTC by the Mirror sources job · 703 sites in the tabs.
 - **Global Free TV**: [globalfreetv.com](https://www.globalfreetv.com/) · Live TV · *TV*
 - **kool.to**: [kool.ws](https://kool.ws/) · Live TV · *TV, Sports, European*
 - **Koryo TV**: [koryo.tv](https://koryo.tv/) · Live TV · *North Korean Live TV*
-- **Live24**: [livelive24.com](https://livelive24.com/) · Live TV · *TV, Sports*
 - **Matchora**: [matchora.st](https://matchora.st/channels) · Live TV · *TV, Sports*
 - **PFlix Live**: [pflix.net](https://pflix.net/live) · Live TV · *TV, Sports*
 - **Pluto**: [pluto.tv](https://pluto.tv/live-tv) · Live TV · *TV, Sports, US Only*
