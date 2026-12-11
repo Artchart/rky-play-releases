@@ -391,9 +391,10 @@
   "stable": true
  },
  "bingr.st": {
-  "movie": "/movie/{tmdb}",
+  "movie": "/watch/movie/{tmdb}",
   "tv": "/tv/{tmdb}",
-  "episode": "/watch/tv/{tmdb}/{season}/{episode}"
+  "episode": "/watch/tv/{tmdb}/{season}/{episode}",
+  "anime": "/watch/anime/{anilist}/{episode}"
  },
  "ghostflix.st": {
   "movie": "/movie/{tmdb}",
