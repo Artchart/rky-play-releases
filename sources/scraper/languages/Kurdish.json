@@ -10,7 +10,10 @@
     "tmdb": "8340",
     "rating": "7.8",
     "votes": 255,
-    "pop": 1.9
+    "pop": 2.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt1733105",
@@ -21,7 +24,10 @@
     "tmdb": "224746",
     "rating": "7.4",
     "votes": 115,
-    "pop": 1.5
+    "pop": 1.6,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt2875926",
@@ -32,7 +38,10 @@
     "tmdb": "188765",
     "rating": "7.0",
     "votes": 105,
-    "pop": 0.9
+    "pop": 0.9,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt10688568",
@@ -43,7 +52,13 @@
     "tmdb": "662876",
     "rating": "7.7",
     "votes": 34,
-    "pop": 0.6
+    "pop": 0.6,
+    "genres": [
+     "History",
+     "War",
+     "Drama",
+     "Action"
+    ]
    },
    {
     "id": "tt0847050",
@@ -54,7 +69,12 @@
     "tmdb": "43985",
     "rating": "6.5",
     "votes": 31,
-    "pop": 0.8
+    "pop": 0.7,
+    "genres": [
+     "Music",
+     "Drama",
+     "Comedy"
+    ]
    },
    {
     "id": "tt2369281",
@@ -65,7 +85,10 @@
     "tmdb": "201032",
     "rating": "6.2",
     "votes": 22,
-    "pop": 0.5
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt0492466",
@@ -76,9 +99,12 @@
     "tmdb": "34389",
     "rating": "6.5",
     "votes": 20,
-    "pop": 0.9,
+    "pop": 0.8,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -90,7 +116,10 @@
     "tmdb": "175331",
     "rating": "4.9",
     "votes": 15,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt11737936",
@@ -101,7 +130,13 @@
     "tmdb": "669417",
     "rating": "6.9",
     "votes": 14,
-    "pop": 1
+    "pop": 0.9,
+    "genres": [
+     "Drama",
+     "History",
+     "War",
+     "Crime"
+    ]
    },
    {
     "id": "tt3641502",
@@ -112,7 +147,10 @@
     "tmdb": "466061",
     "rating": "7.2",
     "votes": 14,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt0459668",
@@ -123,7 +161,12 @@
     "tmdb": "126300",
     "rating": "5.8",
     "votes": 14,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "War"
+    ]
    },
    {
     "id": "tt0317226",
@@ -134,7 +177,11 @@
     "tmdb": "13438",
     "rating": "7.0",
     "votes": 13,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "War"
+    ]
    },
    {
     "id": "tt14463426",
@@ -145,7 +192,10 @@
     "tmdb": "852457",
     "rating": "7.2",
     "votes": 12,
-    "pop": 0.5
+    "pop": 0.7,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt13567374",
@@ -156,9 +206,12 @@
     "tmdb": "776555",
     "rating": "6.8",
     "votes": 12,
-    "pop": 0.7,
+    "pop": 0.6,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -170,7 +223,11 @@
     "tmdb": "123413",
     "rating": "5.5",
     "votes": 12,
-    "pop": 0.5
+    "pop": 0.6,
+    "genres": [
+     "Drama",
+     "Family"
+    ]
    },
    {
     "id": "tt7097772",
@@ -184,6 +241,10 @@
     "pop": 0.2,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary",
+     "War"
     ]
    },
    {
@@ -195,7 +256,10 @@
     "tmdb": "783459",
     "rating": "7.2",
     "votes": 10,
-    "pop": 0.8
+    "pop": 0.9,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt5100152",
@@ -209,6 +273,10 @@
     "pop": 0.5,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary",
+     "War"
     ]
    },
    {
@@ -220,7 +288,10 @@
     "tmdb": "159088",
     "rating": "6.4",
     "votes": 10,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt16591574",
@@ -231,7 +302,11 @@
     "tmdb": "1017154",
     "rating": "6.4",
     "votes": 9,
-    "pop": 1.1
+    "pop": 1,
+    "genres": [
+     "War",
+     "Drama"
+    ]
    },
    {
     "id": "tt0493396",
@@ -242,7 +317,10 @@
     "tmdb": "345322",
     "rating": "6.4",
     "votes": 9,
-    "pop": 0.3
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt1939739",
@@ -253,7 +331,11 @@
     "tmdb": "146615",
     "rating": "5.9",
     "votes": 9,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
    },
    {
     "id": "tt3524428",
@@ -264,7 +346,7 @@
     "tmdb": "289037",
     "rating": "6.3",
     "votes": 8,
-    "pop": 0.3
+    "pop": 0.4
    },
    {
     "id": "tt0947095",
@@ -275,7 +357,11 @@
     "tmdb": "89844",
     "rating": "6.2",
     "votes": 8,
-    "pop": 0.1
+    "pop": 0.2,
+    "genres": [
+     "Drama",
+     "Comedy"
+    ]
    },
    {
     "id": "tt21857644",
@@ -286,7 +372,11 @@
     "tmdb": "1025050",
     "rating": "6.4",
     "votes": 7,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama",
+     "War"
+    ]
    },
    {
     "id": "tt10535422",
@@ -297,9 +387,12 @@
     "tmdb": "649776",
     "rating": "5.4",
     "votes": 7,
-    "pop": 0.2,
+    "pop": 0.3,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -314,6 +407,10 @@
     "pop": 0.3,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary",
+     "War"
     ]
    },
    {
@@ -325,7 +422,10 @@
     "tmdb": "197637",
     "rating": "7.7",
     "votes": 7,
-    "pop": 0.2
+    "pop": 0.1,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt22817100",
@@ -336,7 +436,12 @@
     "tmdb": "1168426",
     "rating": "9.2",
     "votes": 6,
-    "pop": 0.6
+    "pop": 0.9,
+    "genres": [
+     "Action",
+     "Crime",
+     "Thriller"
+    ]
    },
    {
     "id": "tt28005037",
@@ -347,7 +452,10 @@
     "tmdb": "1084179",
     "rating": "6.3",
     "votes": 6,
-    "pop": 0.7
+    "pop": 0.7,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt4131686",
@@ -361,6 +469,9 @@
     "pop": 0.1,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -372,9 +483,12 @@
     "tmdb": "519866",
     "rating": "7.6",
     "votes": 6,
-    "pop": 0.7,
+    "pop": 0.6,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -389,6 +503,10 @@
     "pop": 0.4,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary",
+     "War"
     ]
    },
    {
@@ -400,7 +518,10 @@
     "tmdb": "383794",
     "rating": "5.8",
     "votes": 6,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt3326052",
@@ -411,7 +532,11 @@
     "tmdb": "312975",
     "rating": "6.5",
     "votes": 6,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
    },
    {
     "id": "tt3973590",
@@ -422,7 +547,11 @@
     "tmdb": "287602",
     "rating": "5.3",
     "votes": 6,
-    "pop": 0.3
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "Mystery"
+    ]
    },
    {
     "id": "tt1058739",
@@ -433,7 +562,11 @@
     "tmdb": "143568",
     "rating": "6.2",
     "votes": 6,
-    "pop": 0.5
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "War"
+    ]
    },
    {
     "id": "tt1515201",
@@ -444,7 +577,10 @@
     "tmdb": "44312",
     "rating": "6.3",
     "votes": 6,
-    "pop": 0.2
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt20842724",
@@ -455,7 +591,10 @@
     "tmdb": "1050279",
     "rating": "7.4",
     "votes": 5,
-    "pop": 0.6
+    "pop": 0.6,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt11614126",
@@ -469,6 +608,11 @@
     "pop": 0.8,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary",
+     "War",
+     "Drama"
     ]
    },
    {
@@ -491,7 +635,10 @@
     "tmdb": "383520",
     "rating": "7.6",
     "votes": 5,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt4796848",
@@ -502,7 +649,10 @@
     "tmdb": "371893",
     "rating": "4.5",
     "votes": 5,
-    "pop": 0.3
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt0450488",
@@ -513,7 +663,10 @@
     "tmdb": "341468",
     "rating": "6.8",
     "votes": 5,
-    "pop": 0.2
+    "pop": 0.1,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt33078306",
@@ -524,7 +677,10 @@
     "tmdb": "1326184",
     "rating": "6.8",
     "votes": 4,
-    "pop": 0.3
+    "pop": 0.7,
+    "genres": [
+     "Horror"
+    ]
    },
    {
     "id": "tt33547157",
@@ -546,7 +702,11 @@
     "tmdb": "1155524",
     "rating": "7.5",
     "votes": 4,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "War"
+    ]
    },
    {
     "id": "tt10788416",
@@ -557,7 +717,10 @@
     "tmdb": "1094524",
     "rating": "5.5",
     "votes": 4,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt24516532",
@@ -568,7 +731,10 @@
     "tmdb": "941149",
     "rating": "5.3",
     "votes": 4,
-    "pop": 0.3
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt0492283",
@@ -579,7 +745,11 @@
     "tmdb": "877452",
     "rating": "7.0",
     "votes": 4,
-    "pop": 0.6
+    "pop": 0.5,
+    "genres": [
+     "Romance",
+     "Drama"
+    ]
    },
    {
     "id": "tt1929370",
@@ -590,7 +760,10 @@
     "tmdb": "571249",
     "rating": "4.8",
     "votes": 4,
-    "pop": 0.3
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt3058120",
@@ -601,7 +774,10 @@
     "tmdb": "487275",
     "rating": "6.0",
     "votes": 4,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt0166774",
@@ -612,7 +788,10 @@
     "tmdb": "433687",
     "rating": "5.5",
     "votes": 4,
-    "pop": 0.2
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt3790100",
@@ -623,7 +802,11 @@
     "tmdb": "384717",
     "rating": "6.5",
     "votes": 4,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Crime"
+    ]
    },
    {
     "id": "tt3954882",
@@ -634,7 +817,10 @@
     "tmdb": "309323",
     "rating": "6.2",
     "votes": 4,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt2082193",
@@ -645,7 +831,11 @@
     "tmdb": "142409",
     "rating": "4.5",
     "votes": 4,
-    "pop": 0.2
+    "pop": 0.3,
+    "genres": [
+     "Drama",
+     "Family"
+    ]
    },
    {
     "id": "tt1130841",
@@ -656,7 +846,11 @@
     "tmdb": "17217",
     "rating": "4.2",
     "votes": 4,
-    "pop": 0.2
+    "pop": 0.3,
+    "genres": [
+     "Drama",
+     "History"
+    ]
    },
    {
     "id": "tt0198653",
@@ -670,6 +864,9 @@
     "pop": 0.4,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -681,7 +878,10 @@
     "tmdb": "1128397",
     "rating": "7.7",
     "votes": 3,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt26624819",
@@ -695,6 +895,9 @@
     "pop": 0.5,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -706,7 +909,10 @@
     "tmdb": "1079888",
     "rating": "8.0",
     "votes": 3,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt6537990",
@@ -717,7 +923,12 @@
     "tmdb": "976068",
     "rating": "5.0",
     "votes": 3,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama",
+     "Action",
+     "Adventure"
+    ]
    },
    {
     "id": "tt6019592",
@@ -731,6 +942,9 @@
     "pop": 0.2,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -742,7 +956,12 @@
     "tmdb": "796167",
     "rating": "4.0",
     "votes": 3,
-    "pop": 1
+    "pop": 1.1,
+    "genres": [
+     "Romance",
+     "Drama",
+     "Comedy"
+    ]
    },
    {
     "id": "tt3623548",
@@ -753,7 +972,10 @@
     "tmdb": "713747",
     "rating": "6.0",
     "votes": 3,
-    "pop": 0.1
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt11380090",
@@ -764,9 +986,12 @@
     "tmdb": "649815",
     "rating": "5.3",
     "votes": 3,
-    "pop": 0.6,
+    "pop": 0.7,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -781,6 +1006,9 @@
     "pop": 0.2,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -792,9 +1020,12 @@
     "tmdb": "542822",
     "rating": "7.7",
     "votes": 3,
-    "pop": 0.2,
+    "pop": 0.3,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -809,6 +1040,9 @@
     "pop": 0.3,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -831,9 +1065,12 @@
     "tmdb": "373478",
     "rating": "3.3",
     "votes": 3,
-    "pop": 0.5,
+    "pop": 0.7,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -848,6 +1085,9 @@
     "pop": 0.3,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -862,6 +1102,9 @@
     "pop": 0.4,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -873,7 +1116,10 @@
     "tmdb": "1265170",
     "rating": "4.0",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt31614360",
@@ -884,7 +1130,10 @@
     "tmdb": "1255818",
     "rating": "4.5",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt18930572",
@@ -895,7 +1144,10 @@
     "tmdb": "1182965",
     "rating": "6.0",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt30021368",
@@ -906,7 +1158,12 @@
     "tmdb": "1182458",
     "rating": "8.0",
     "votes": 2,
-    "pop": 0.9
+    "pop": 0.8,
+    "genres": [
+     "Drama",
+     "History",
+     "War"
+    ]
    },
    {
     "id": "tt27329017",
@@ -917,7 +1174,11 @@
     "tmdb": "1102029",
     "rating": "9.0",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "War"
+    ]
    },
    {
     "id": "tt25752936",
@@ -928,7 +1189,10 @@
     "tmdb": "1069879",
     "rating": "5.0",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt22459440",
@@ -942,6 +1206,9 @@
     "pop": 0.5,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -953,7 +1220,11 @@
     "tmdb": "997973",
     "rating": "8.5",
     "votes": 2,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "Thriller"
+    ]
    },
    {
     "id": "tt5339612",
@@ -964,7 +1235,10 @@
     "tmdb": "952637",
     "rating": "2.0",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt5967956",
@@ -975,9 +1249,13 @@
     "tmdb": "937938",
     "rating": "7.0",
     "votes": 2,
-    "pop": 0.3,
+    "pop": 0.4,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary",
+     "War"
     ]
    },
    {
@@ -989,7 +1267,11 @@
     "tmdb": "884095",
     "rating": "5.5",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.6,
+    "genres": [
+     "Drama",
+     "War"
+    ]
    },
    {
     "id": "tt15145742",
@@ -1000,7 +1282,10 @@
     "tmdb": "850013",
     "rating": "5.0",
     "votes": 2,
-    "pop": 0.7
+    "pop": 0.7,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt11187136",
@@ -1011,7 +1296,12 @@
     "tmdb": "835659",
     "rating": "6.0",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Music"
+    ]
    },
    {
     "id": "tt15132156",
@@ -1022,9 +1312,12 @@
     "tmdb": "809487",
     "rating": "8.0",
     "votes": 2,
-    "pop": 0.5,
+    "pop": 0.4,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -1039,6 +1332,9 @@
     "pop": 0.1,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -1050,7 +1346,10 @@
     "tmdb": "699731",
     "rating": "4.2",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt2298323",
@@ -1064,6 +1363,9 @@
     "pop": 0.1,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -1075,7 +1377,10 @@
     "tmdb": "681531",
     "rating": "6.0",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt9685946",
@@ -1086,7 +1391,10 @@
     "tmdb": "681530",
     "rating": "6.0",
     "votes": 2,
-    "pop": 0.6
+    "pop": 0.6,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt30139440",
@@ -1097,7 +1405,10 @@
     "tmdb": "599918",
     "rating": "4.0",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt0111851",
@@ -1108,7 +1419,11 @@
     "tmdb": "561117",
     "rating": "6.5",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.2,
+    "genres": [
+     "Drama",
+     "History"
+    ]
    },
    {
     "id": "tt9357044",
@@ -1119,7 +1434,10 @@
     "tmdb": "560734",
     "rating": "8.5",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt9124532",
@@ -1130,7 +1448,11 @@
     "tmdb": "550919",
     "rating": "6.0",
     "votes": 2,
-    "pop": 0.1
+    "pop": 0.1,
+    "genres": [
+     "Drama",
+     "Comedy"
+    ]
    },
    {
     "id": "tt1152288",
@@ -1144,6 +1466,9 @@
     "pop": 0.2,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -1155,7 +1480,10 @@
     "tmdb": "505790",
     "rating": "6.2",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt0417863",
@@ -1166,7 +1494,10 @@
     "tmdb": "435922",
     "rating": "7.5",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt5749748",
@@ -1177,7 +1508,160 @@
     "tmdb": "431282",
     "rating": "9.0",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "War",
+     "Drama",
+     "Romance"
+    ]
+   }
+  ],
+  "top": [
+   {
+    "id": "tt0424227",
+    "type": "movie",
+    "name": "Turtles Can Fly",
+    "year": "2006",
+    "poster": "https://image.tmdb.org/t/p/w342/iNJxHYyFpmqRjgZ4oa5qQna904i.jpg",
+    "tmdb": "8340",
+    "rating": "7.8",
+    "votes": 255,
+    "pop": 2.2,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt1733105",
+    "type": "movie",
+    "name": "Bekas",
+    "year": "2012",
+    "poster": "https://image.tmdb.org/t/p/w342/A4iOMaO2Y2udxSmLq3ifZ6A8n0J.jpg",
+    "tmdb": "224746",
+    "rating": "7.4",
+    "votes": 115,
+    "pop": 1.6,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt2875926",
+    "type": "movie",
+    "name": "My Sweet Pepper Land",
+    "year": "2014",
+    "poster": "https://image.tmdb.org/t/p/w342/qYBudGM3Sik7NEJg9mqmzj6fyZ0.jpg",
+    "tmdb": "188765",
+    "rating": "7.0",
+    "votes": 105,
+    "pop": 0.9,
+    "genres": [
+     "Drama"
+    ]
+   }
+  ],
+  "classic": [
+   {
+    "id": "tt0851328",
+    "type": "movie",
+    "name": "The Land",
+    "year": "1999",
+    "poster": "https://image.tmdb.org/t/p/w342/lyRYu285ezdSVAjfJ9Znus7Z5mK.jpg",
+    "tmdb": "1155524",
+    "rating": "7.5",
+    "votes": 4,
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "War"
+    ]
+   },
+   {
+    "id": "tt0492283",
+    "type": "movie",
+    "name": "Mem û Zîn",
+    "year": "1991",
+    "poster": "https://image.tmdb.org/t/p/w342/lX66TcPczYuGjhoikn3esNWbgqM.jpg",
+    "tmdb": "877452",
+    "rating": "7.0",
+    "votes": 4,
+    "pop": 0.5,
+    "genres": [
+     "Romance",
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt0166774",
+    "type": "movie",
+    "name": "Dance of Dust",
+    "year": "1998",
+    "poster": "https://image.tmdb.org/t/p/w342/iiTuFHzxB9qK57nAb31jVUcjo1o.jpg",
+    "tmdb": "433687",
+    "rating": "5.5",
+    "votes": 4,
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt0198653",
+    "type": "movie",
+    "name": "Life in Fog",
+    "year": "1999",
+    "poster": "https://image.tmdb.org/t/p/w342/tkWwyVr7C3vXMsHkWw3ei7gM9bf.jpg",
+    "tmdb": "1209642",
+    "rating": "6.3",
+    "votes": 3,
+    "pop": 0.4,
+    "tags": [
+     "documentary"
+    ],
+    "genres": [
+     "Documentary"
+    ]
+   },
+   {
+    "id": "tt0104621",
+    "type": "movie",
+    "name": "A Song for Beko",
+    "year": "1992",
+    "poster": "https://image.tmdb.org/t/p/w342/o2FShTCxe2fgaZL5zwrl1d3tbrZ.jpg",
+    "tmdb": "388135",
+    "rating": "7.0",
+    "votes": 3,
+    "pop": 0.1
+   },
+   {
+    "id": "tt0111851",
+    "type": "movie",
+    "name": "A Silent Traveler",
+    "year": "1993",
+    "poster": "https://image.tmdb.org/t/p/w342/7xlgvpUQpleMA91ghucd7S62HkH.jpg",
+    "tmdb": "561117",
+    "rating": "6.5",
+    "votes": 2,
+    "pop": 0.2,
+    "genres": [
+     "Drama",
+     "History"
+    ]
+   },
+   {
+    "id": "tt0108150",
+    "type": "movie",
+    "name": "Siyabend and Xece",
+    "year": "1991",
+    "poster": "https://image.tmdb.org/t/p/w342/1igNUEAUAyyXi9qc9OvrPmtkAKS.jpg",
+    "tmdb": "1172995",
+    "rating": "8.0",
+    "votes": 1,
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
    }
   ],
   "new": [
@@ -1188,7 +1672,11 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/7InHgpBa0YEEbLi7zGgGmgnUt70.jpg",
     "tmdb": "1590884",
-    "pop": 2.7
+    "pop": 3.1,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
    },
    {
     "id": "tt39131341",
@@ -1197,7 +1685,11 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/iUCDAnMUWpmNsCnWqpOGM1syFpE.jpg",
     "tmdb": "1672375",
-    "pop": 0.7
+    "pop": 0.8,
+    "genres": [
+     "Science Fiction",
+     "Thriller"
+    ]
    }
   ]
  },
@@ -1212,7 +1704,10 @@
     "tmdb": "223295",
     "rating": "10.0",
     "votes": 1,
-    "pop": 0.6
+    "pop": 0.6,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt26594500",
@@ -1223,7 +1718,11 @@
     "tmdb": "219645",
     "rating": "10.0",
     "votes": 1,
-    "pop": 5.1
+    "pop": 4.2,
+    "genres": [
+     "Drama",
+     "Family"
+    ]
    },
    {
     "id": "tt50524195",
@@ -1232,7 +1731,7 @@
     "year": "2024",
     "poster": "https://image.tmdb.org/t/p/w342/xJpof08XnM63awioA4j8DuSqWDc.jpg",
     "tmdb": "341022",
-    "pop": 0.8
+    "pop": 0.9
    },
    {
     "id": "tt13063334",
@@ -1241,9 +1740,15 @@
     "year": "2017",
     "poster": "",
     "tmdb": "234887",
-    "pop": 0.5
+    "pop": 0.7,
+    "genres": [
+     "Talk",
+     "Comedy"
+    ]
    }
   ],
+  "top": [],
+  "classic": [],
   "new": []
  }
 }

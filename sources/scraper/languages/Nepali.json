@@ -10,9 +10,12 @@
     "tmdb": "213684",
     "rating": "7.4",
     "votes": 27,
-    "pop": 0.9,
+    "pop": 0.8,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -24,7 +27,10 @@
     "tmdb": "412212",
     "rating": "7.1",
     "votes": 15,
-    "pop": 0.8
+    "pop": 0.7,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt30804400",
@@ -35,7 +41,10 @@
     "tmdb": "1234593",
     "rating": "7.8",
     "votes": 14,
-    "pop": 0.8
+    "pop": 0.9,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt4991660",
@@ -46,7 +55,10 @@
     "tmdb": "372355",
     "rating": "6.0",
     "votes": 14,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt29279937",
@@ -57,7 +69,10 @@
     "tmdb": "1661926",
     "rating": "7.0",
     "votes": 12,
-    "pop": 1.5
+    "pop": 1.3,
+    "genres": [
+     "Thriller"
+    ]
    },
    {
     "id": "tt6940696",
@@ -68,7 +83,10 @@
     "tmdb": "494680",
     "rating": "8.0",
     "votes": 11,
-    "pop": 0.9
+    "pop": 1.1,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt6501192",
@@ -79,7 +97,11 @@
     "tmdb": "490767",
     "rating": "5.7",
     "votes": 9,
-    "pop": 0.4
+    "pop": 0.3,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
    },
    {
     "id": "tt5093808",
@@ -90,7 +112,11 @@
     "tmdb": "495223",
     "rating": "9.5",
     "votes": 8,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
    },
    {
     "id": "tt1999130",
@@ -101,9 +127,12 @@
     "tmdb": "549536",
     "rating": "7.6",
     "votes": 7,
-    "pop": 0.9,
+    "pop": 0.8,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -115,7 +144,11 @@
     "tmdb": "490783",
     "rating": "7.6",
     "votes": 7,
-    "pop": 0.5
+    "pop": 0.4,
+    "genres": [
+     "Action",
+     "Crime"
+    ]
    },
    {
     "id": "tt36692871",
@@ -126,7 +159,12 @@
     "tmdb": "1478852",
     "rating": "8.7",
     "votes": 6,
-    "pop": 0.6
+    "pop": 0.6,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Music"
+    ]
    },
    {
     "id": "tt1719631",
@@ -137,7 +175,11 @@
     "tmdb": "342996",
     "rating": "8.0",
     "votes": 6,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama",
+     "Mystery"
+    ]
    },
    {
     "id": "tt1729652",
@@ -148,7 +190,11 @@
     "tmdb": "300411",
     "rating": "7.1",
     "votes": 6,
-    "pop": 0.3
+    "pop": 0.4,
+    "genres": [
+     "Horror",
+     "Drama"
+    ]
    },
    {
     "id": "tt2210657",
@@ -159,7 +205,10 @@
     "tmdb": "188710",
     "rating": "5.8",
     "votes": 6,
-    "pop": 0.9
+    "pop": 0.7,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt2408026",
@@ -170,7 +219,11 @@
     "tmdb": "142110",
     "rating": "5.1",
     "votes": 6,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
    },
    {
     "id": "tt12244270",
@@ -181,7 +234,10 @@
     "tmdb": "937446",
     "rating": "7.4",
     "votes": 5,
-    "pop": 0.5
+    "pop": 0.4,
+    "genres": [
+     "Thriller"
+    ]
    },
    {
     "id": "tt11165704",
@@ -192,7 +248,10 @@
     "tmdb": "637291",
     "rating": "6.8",
     "votes": 5,
-    "pop": 0.6
+    "pop": 0.7,
+    "genres": [
+     "Mystery"
+    ]
    },
    {
     "id": "tt7305634",
@@ -203,7 +262,10 @@
     "tmdb": "493490",
     "rating": "6.1",
     "votes": 5,
-    "pop": 0.9
+    "pop": 1.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt7229666",
@@ -214,7 +276,11 @@
     "tmdb": "486709",
     "rating": "6.8",
     "votes": 5,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
    },
    {
     "id": "tt5691226",
@@ -225,7 +291,12 @@
     "tmdb": "460032",
     "rating": "8.6",
     "votes": 5,
-    "pop": 0.4
+    "pop": 0.5,
+    "genres": [
+     "Romance",
+     "Drama",
+     "Comedy"
+    ]
    },
    {
     "id": "tt6160932",
@@ -236,7 +307,12 @@
     "tmdb": "438587",
     "rating": "6.2",
     "votes": 5,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Family",
+     "Comedy",
+     "Drama"
+    ]
    },
    {
     "id": "tt35304963",
@@ -247,7 +323,13 @@
     "tmdb": "1423966",
     "rating": "6.2",
     "votes": 4,
-    "pop": 0.4
+    "pop": 0.5,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance",
+     "Drama"
+    ]
    },
    {
     "id": "tt28495418",
@@ -258,7 +340,12 @@
     "tmdb": "1156166",
     "rating": "6.5",
     "votes": 4,
-    "pop": 0.6
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "Horror",
+     "Mystery"
+    ]
    },
    {
     "id": "tt8475990",
@@ -269,7 +356,11 @@
     "tmdb": "545377",
     "rating": "3.0",
     "votes": 4,
-    "pop": 0.3
+    "pop": 0.4,
+    "genres": [
+     "Romance",
+     "Drama"
+    ]
    },
    {
     "id": "tt5364878",
@@ -280,7 +371,11 @@
     "tmdb": "499234",
     "rating": "4.8",
     "votes": 4,
-    "pop": 0.7
+    "pop": 0.6,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
    },
    {
     "id": "tt6501286",
@@ -291,7 +386,12 @@
     "tmdb": "495420",
     "rating": "6.2",
     "votes": 4,
-    "pop": 0.4
+    "pop": 0.5,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
    },
    {
     "id": "tt7676212",
@@ -302,7 +402,11 @@
     "tmdb": "493212",
     "rating": "6.5",
     "votes": 4,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Romance",
+     "Drama"
+    ]
    },
    {
     "id": "tt5225580",
@@ -313,7 +417,11 @@
     "tmdb": "396574",
     "rating": "7.8",
     "votes": 4,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Romance",
+     "Comedy"
+    ]
    },
    {
     "id": "tt0304435",
@@ -324,7 +432,10 @@
     "tmdb": "341303",
     "rating": "8.0",
     "votes": 4,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt3700482",
@@ -335,7 +446,10 @@
     "tmdb": "290644",
     "rating": "8.8",
     "votes": 4,
-    "pop": 0.3
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt21741272",
@@ -346,7 +460,11 @@
     "tmdb": "1007087",
     "rating": "10.0",
     "votes": 3,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Romance",
+     "War"
+    ]
    },
    {
     "id": "tt11152286",
@@ -357,7 +475,11 @@
     "tmdb": "638670",
     "rating": "8.3",
     "votes": 3,
-    "pop": 0.9
+    "pop": 0.8,
+    "genres": [
+     "Drama",
+     "Family"
+    ]
    },
    {
     "id": "tt2087866",
@@ -368,7 +490,10 @@
     "tmdb": "592307",
     "rating": "7.0",
     "votes": 3,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt7007456",
@@ -379,7 +504,10 @@
     "tmdb": "495934",
     "rating": "6.3",
     "votes": 3,
-    "pop": 0.2
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt6249904",
@@ -390,7 +518,11 @@
     "tmdb": "495875",
     "rating": "8.0",
     "votes": 3,
-    "pop": 0.5
+    "pop": 0.6,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
    },
    {
     "id": "tt2094059",
@@ -401,7 +533,10 @@
     "tmdb": "495701",
     "rating": "6.7",
     "votes": 3,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Romance"
+    ]
    },
    {
     "id": "tt6609996",
@@ -412,7 +547,11 @@
     "tmdb": "495379",
     "rating": "5.7",
     "votes": 3,
-    "pop": 0.4
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "History"
+    ]
    },
    {
     "id": "tt6569172",
@@ -423,7 +562,10 @@
     "tmdb": "493613",
     "rating": "6.0",
     "votes": 3,
-    "pop": 0.6
+    "pop": 0.5,
+    "genres": [
+     "Comedy"
+    ]
    },
    {
     "id": "tt4123886",
@@ -434,7 +576,12 @@
     "tmdb": "490766",
     "rating": "7.3",
     "votes": 3,
-    "pop": 0.4
+    "pop": 0.3,
+    "genres": [
+     "Thriller",
+     "Drama",
+     "Action"
+    ]
    },
    {
     "id": "tt4448446",
@@ -445,7 +592,12 @@
     "tmdb": "489608",
     "rating": "6.3",
     "votes": 3,
-    "pop": 0.3
+    "pop": 0.4,
+    "genres": [
+     "Thriller",
+     "Horror",
+     "Mystery"
+    ]
    },
    {
     "id": "tt6329870",
@@ -456,7 +608,11 @@
     "tmdb": "486505",
     "rating": "6.0",
     "votes": 3,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Action",
+     "Crime"
+    ]
    },
    {
     "id": "tt2007972",
@@ -467,7 +623,10 @@
     "tmdb": "425676",
     "rating": "7.7",
     "votes": 3,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt3342558",
@@ -478,7 +637,10 @@
     "tmdb": "359607",
     "rating": "7.3",
     "votes": 3,
-    "pop": 0.7
+    "pop": 0.8,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt0268446",
@@ -489,7 +651,11 @@
     "tmdb": "341300",
     "rating": "8.0",
     "votes": 3,
-    "pop": 0.7
+    "pop": 0.6,
+    "genres": [
+     "Drama",
+     "Horror"
+    ]
    },
    {
     "id": "tt35322743",
@@ -500,7 +666,10 @@
     "tmdb": "1446510",
     "rating": "8.3",
     "votes": 2,
-    "pop": 0.7
+    "pop": 0.8,
+    "genres": [
+     "Horror"
+    ]
    },
    {
     "id": "tt35921050",
@@ -511,7 +680,11 @@
     "tmdb": "1439491",
     "rating": "5.8",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
    },
    {
     "id": "tt34498407",
@@ -522,7 +695,11 @@
     "tmdb": "1383481",
     "rating": "10.0",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Family"
+    ]
    },
    {
     "id": "tt32873236",
@@ -533,7 +710,10 @@
     "tmdb": "1316111",
     "rating": "7.5",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt32186678",
@@ -544,7 +724,11 @@
     "tmdb": "1295521",
     "rating": "9.0",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Crime",
+     "Drama"
+    ]
    },
    {
     "id": "tt28664108",
@@ -555,7 +739,12 @@
     "tmdb": "1175468",
     "rating": "6.5",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.5,
+    "genres": [
+     "History",
+     "Drama",
+     "War"
+    ]
    },
    {
     "id": "tt10533360",
@@ -566,7 +755,10 @@
     "tmdb": "1118370",
     "rating": "4.0",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt33030379",
@@ -577,7 +769,11 @@
     "tmdb": "1025011",
     "rating": "7.0",
     "votes": 2,
-    "pop": 0.8
+    "pop": 0.8,
+    "genres": [
+     "Crime",
+     "Thriller"
+    ]
    },
    {
     "id": "tt16529002",
@@ -588,7 +784,11 @@
     "tmdb": "980146",
     "rating": "7.5",
     "votes": 2,
-    "pop": 0.6
+    "pop": 0.8,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
    },
    {
     "id": "tt18968860",
@@ -599,7 +799,10 @@
     "tmdb": "940810",
     "rating": "2.5",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt12298150",
@@ -610,7 +813,11 @@
     "tmdb": "750588",
     "rating": "6.0",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
    },
    {
     "id": "tt8881326",
@@ -621,7 +828,12 @@
     "tmdb": "743974",
     "rating": "6.0",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.5,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Action"
+    ]
    },
    {
     "id": "tt0315394",
@@ -632,7 +844,12 @@
     "tmdb": "696454",
     "rating": "7.0",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Action",
+     "Romance",
+     "Drama"
+    ]
    },
    {
     "id": "tt7983428",
@@ -643,7 +860,11 @@
     "tmdb": "549573",
     "rating": "9.5",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "History"
+    ]
    },
    {
     "id": "tt4604268",
@@ -654,7 +875,10 @@
     "tmdb": "496746",
     "rating": "3.0",
     "votes": 2,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt2514384",
@@ -665,7 +889,10 @@
     "tmdb": "496534",
     "rating": "4.5",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt2923296",
@@ -676,7 +903,10 @@
     "tmdb": "495923",
     "rating": "6.5",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt5252250",
@@ -687,7 +917,11 @@
     "tmdb": "495422",
     "rating": "7.5",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.3,
+    "genres": [
+     "History",
+     "Drama"
+    ]
    },
    {
     "id": "tt6705126",
@@ -698,7 +932,11 @@
     "tmdb": "495418",
     "rating": "10.0",
     "votes": 2,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
    },
    {
     "id": "tt7228558",
@@ -709,7 +947,12 @@
     "tmdb": "495216",
     "rating": "6.0",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Romance",
+     "Drama",
+     "Comedy"
+    ]
    },
    {
     "id": "tt6568628",
@@ -720,7 +963,13 @@
     "tmdb": "494716",
     "rating": "7.0",
     "votes": 2,
-    "pop": 0.6
+    "pop": 0.6,
+    "genres": [
+     "Thriller",
+     "Drama",
+     "Action",
+     "Romance"
+    ]
    },
    {
     "id": "tt3552320",
@@ -731,7 +980,10 @@
     "tmdb": "494710",
     "rating": "6.0",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt0314385",
@@ -742,7 +994,12 @@
     "tmdb": "494698",
     "rating": "6.5",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.5,
+    "genres": [
+     "Romance",
+     "Drama",
+     "Action"
+    ]
    },
    {
     "id": "tt6676330",
@@ -753,7 +1010,10 @@
     "tmdb": "494692",
     "rating": "8.0",
     "votes": 2,
-    "pop": 0.6
+    "pop": 0.7,
+    "genres": [
+     "Crime"
+    ]
    },
    {
     "id": "tt7230362",
@@ -764,7 +1024,12 @@
     "tmdb": "493956",
     "rating": "7.0",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Action",
+     "Crime",
+     "Drama"
+    ]
    },
    {
     "id": "tt0452803",
@@ -775,7 +1040,11 @@
     "tmdb": "493611",
     "rating": "10.0",
     "votes": 2,
-    "pop": 0.5
+    "pop": 0.3,
+    "genres": [
+     "Romance",
+     "Drama"
+    ]
    },
    {
     "id": "tt6782422",
@@ -786,7 +1055,10 @@
     "tmdb": "493473",
     "rating": "6.0",
     "votes": 2,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt0303719",
@@ -797,7 +1069,12 @@
     "tmdb": "486516",
     "rating": "8.5",
     "votes": 2,
-    "pop": 0.6
+    "pop": 0.7,
+    "genres": [
+     "History",
+     "Drama",
+     "Romance"
+    ]
    },
    {
     "id": "tt6580708",
@@ -808,7 +1085,11 @@
     "tmdb": "466256",
     "rating": "6.5",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
    },
    {
     "id": "tt0304487",
@@ -819,7 +1100,10 @@
     "tmdb": "450046",
     "rating": "8.5",
     "votes": 2,
-    "pop": 0.4
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt2007994",
@@ -830,7 +1114,11 @@
     "tmdb": "441031",
     "rating": "8.5",
     "votes": 2,
-    "pop": 0.5
+    "pop": 0.6,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
    },
    {
     "id": "tt4620528",
@@ -841,7 +1129,10 @@
     "tmdb": "416802",
     "rating": "3.5",
     "votes": 2,
-    "pop": 0.3
+    "pop": 0.4,
+    "genres": [
+     "Romance"
+    ]
    },
    {
     "id": "tt5659988",
@@ -852,7 +1143,10 @@
     "tmdb": "403822",
     "rating": "7.0",
     "votes": 2,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt27812209",
@@ -863,7 +1157,12 @@
     "tmdb": "1816622",
     "rating": "5.0",
     "votes": 1,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Comedy"
+    ]
    },
    {
     "id": "tt8022710",
@@ -874,7 +1173,11 @@
     "tmdb": "1787983",
     "rating": "10.0",
     "votes": 1,
-    "pop": 0.5
+    "pop": 0.6,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
    },
    {
     "id": "tt12321124",
@@ -885,7 +1188,10 @@
     "tmdb": "1573742",
     "rating": "6.0",
     "votes": 1,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt38682838",
@@ -896,9 +1202,12 @@
     "tmdb": "1563571",
     "rating": "7.0",
     "votes": 1,
-    "pop": 0.5,
+    "pop": 0.4,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -910,7 +1219,10 @@
     "tmdb": "1386229",
     "rating": "7.0",
     "votes": 1,
-    "pop": 0.3
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt33097765",
@@ -921,7 +1233,11 @@
     "tmdb": "1377874",
     "rating": "10.0",
     "votes": 1,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
    },
    {
     "id": "tt32332133",
@@ -932,7 +1248,11 @@
     "tmdb": "1257567",
     "rating": "7.0",
     "votes": 1,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Horror",
+     "Drama"
+    ]
    },
    {
     "id": "tt0326200",
@@ -946,6 +1266,9 @@
     "pop": 0.1,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -957,7 +1280,11 @@
     "tmdb": "1245466",
     "rating": "3.0",
     "votes": 1,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Comedy"
+    ]
    },
    {
     "id": "tt26544166",
@@ -968,7 +1295,7 @@
     "tmdb": "1218729",
     "rating": "7.0",
     "votes": 1,
-    "pop": 0
+    "pop": 0.1
    },
    {
     "id": "tt29481471",
@@ -979,7 +1306,11 @@
     "tmdb": "1208045",
     "rating": "4.0",
     "votes": 1,
-    "pop": 0.3
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "Comedy"
+    ]
    },
    {
     "id": "tt29768769",
@@ -990,7 +1321,11 @@
     "tmdb": "1201116",
     "rating": "6.0",
     "votes": 1,
-    "pop": 0.5
+    "pop": 0.8,
+    "genres": [
+     "Thriller",
+     "Mystery"
+    ]
    },
    {
     "id": "tt29005176",
@@ -1001,7 +1336,10 @@
     "tmdb": "1193795",
     "rating": "9.0",
     "votes": 1,
-    "pop": 0.7
+    "pop": 0.6,
+    "genres": [
+     "Comedy"
+    ]
    },
    {
     "id": "tt27169455",
@@ -1012,7 +1350,10 @@
     "tmdb": "1123762",
     "rating": "5.0",
     "votes": 1,
-    "pop": 0.5
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt27513017",
@@ -1023,7 +1364,12 @@
     "tmdb": "1112386",
     "rating": "10.0",
     "votes": 1,
-    "pop": 0.8
+    "pop": 0.8,
+    "genres": [
+     "Romance",
+     "Drama",
+     "Family"
+    ]
    },
    {
     "id": "tt8885872",
@@ -1034,7 +1380,11 @@
     "tmdb": "1111922",
     "rating": "2.0",
     "votes": 1,
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Crime",
+     "Drama"
+    ]
    },
    {
     "id": "tt25828590",
@@ -1045,7 +1395,11 @@
     "tmdb": "1072296",
     "rating": "8.0",
     "votes": 1,
-    "pop": 0.6
+    "pop": 0.6,
+    "genres": [
+     "Drama",
+     "Family"
+    ]
    },
    {
     "id": "tt23135286",
@@ -1056,7 +1410,12 @@
     "tmdb": "1045820",
     "rating": "5.0",
     "votes": 1,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama",
+     "Family",
+     "Comedy"
+    ]
    },
    {
     "id": "tt8759752",
@@ -1067,7 +1426,11 @@
     "tmdb": "1020728",
     "rating": "6.0",
     "votes": 1,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
    },
    {
     "id": "tt0219877",
@@ -1081,6 +1444,9 @@
     "pop": 0,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -1103,7 +1469,11 @@
     "tmdb": "950696",
     "rating": "7.0",
     "votes": 1,
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama",
+     "Crime"
+    ]
    },
    {
     "id": "tt32058630",
@@ -1114,9 +1484,473 @@
     "tmdb": "883134",
     "rating": "10.0",
     "votes": 1,
-    "pop": 0.4,
+    "pop": 0.5,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
+    ]
+   }
+  ],
+  "top": [],
+  "classic": [
+   {
+    "id": "tt5093808",
+    "type": "movie",
+    "name": "Gothalo",
+    "year": "1996",
+    "poster": "https://image.tmdb.org/t/p/w342/efez2XHLA6pfQn64Gkgn2fsbt8V.jpg",
+    "tmdb": "495223",
+    "rating": "9.5",
+    "votes": 8,
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
+   },
+   {
+    "id": "tt7007456",
+    "type": "movie",
+    "name": "Dui Thopa Aansu",
+    "year": "1993",
+    "poster": "https://image.tmdb.org/t/p/w342/1ze8MVNPt82Jp9GTbeKyBfiss5j.jpg",
+    "tmdb": "495934",
+    "rating": "6.3",
+    "votes": 3,
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt2007972",
+    "type": "movie",
+    "name": "Kusume Rumal",
+    "year": "1985",
+    "poster": "https://image.tmdb.org/t/p/w342/8LSEbFyIftHy5SbadeeY3uhyikR.jpg",
+    "tmdb": "425676",
+    "rating": "7.7",
+    "votes": 3,
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt0315394",
+    "type": "movie",
+    "name": "Chino",
+    "year": "1991",
+    "poster": "https://image.tmdb.org/t/p/w342/708sYUPKJnNAoX9Rnh5hANeYDCu.jpg",
+    "tmdb": "696454",
+    "rating": "7.0",
+    "votes": 2,
+    "pop": 0.3,
+    "genres": [
+     "Action",
+     "Romance",
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt6774818",
+    "type": "movie",
+    "name": "Prithvi",
+    "year": "1994",
+    "poster": "https://image.tmdb.org/t/p/w342/xHGIBgPLwGZgnNtV7r3z0FtfsXB.jpg",
+    "tmdb": "1386229",
+    "rating": "7.0",
+    "votes": 1,
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt0219877",
+    "type": "movie",
+    "name": "A Little Bit of Freedom",
+    "year": "1998",
+    "poster": "https://image.tmdb.org/t/p/w342/4cv9rVnM9dBuFcv5ud0GUutHTgm.jpg",
+    "tmdb": "977098",
+    "rating": "9.0",
+    "votes": 1,
+    "pop": 0,
+    "tags": [
+     "documentary"
+    ],
+    "genres": [
+     "Documentary"
+    ]
+   },
+   {
+    "id": "tt0301835",
+    "type": "movie",
+    "name": "Shankar",
+    "year": "1997",
+    "poster": "https://image.tmdb.org/t/p/w342/cIPWNY6FaoQ33k2XfhWLAuQLIti.jpg",
+    "tmdb": "495932",
+    "rating": "8.0",
+    "votes": 1,
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt7054392",
+    "type": "movie",
+    "name": "Saino",
+    "year": "1988",
+    "poster": "https://image.tmdb.org/t/p/w342/8vCQgEHP38YTB4w4kArOC2aHnrj.jpg",
+    "tmdb": "495220",
+    "rating": "10.0",
+    "votes": 1,
+    "pop": 0.7,
+    "genres": [
+     "Thriller",
+     "Drama",
+     "Romance",
+     "Action"
+    ]
+   },
+   {
+    "id": "tt0305406",
+    "type": "movie",
+    "name": "Dakshina",
+    "year": "1994",
+    "poster": "https://image.tmdb.org/t/p/w342/spbqyPizxBk9y8vnKlHDyrWrh27.jpg",
+    "tmdb": "493204",
+    "rating": "0.0",
+    "votes": 1,
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Family"
+    ]
+   },
+   {
+    "id": "tt6565710",
+    "type": "movie",
+    "name": "Basudev",
+    "year": "1984",
+    "poster": "https://image.tmdb.org/t/p/w342/qFvQLmI2J3gXhi84zMmsVQDw19X.jpg",
+    "tmdb": "447585",
+    "rating": "10.0",
+    "votes": 1,
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Family"
+    ]
+   },
+   {
+    "id": "tt0277546",
+    "type": "movie",
+    "name": "Aadikabi Bhanubhakta",
+    "year": "1999",
+    "poster": "https://image.tmdb.org/t/p/w342/raIdHxTmmK15TIL5qMeyDWjtClK.jpg",
+    "tmdb": "1848834",
+    "pop": 1.9,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt50482897",
+    "type": "movie",
+    "name": "Jhoda",
+    "year": "1987",
+    "poster": "https://image.tmdb.org/t/p/w342/m8gyv9grmsv4rXkC9dSLMcV4HyC.jpg",
+    "tmdb": "1815071",
+    "pop": 0.6,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt50482911",
+    "type": "movie",
+    "name": "Arko Janma",
+    "year": "1985",
+    "poster": "https://image.tmdb.org/t/p/w342/x6sj9WyfGU4cF84vYri0C7yRbd6.jpg",
+    "tmdb": "1815064",
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt0316088",
+    "type": "movie",
+    "name": "Kanchhi",
+    "year": "1984",
+    "poster": "https://image.tmdb.org/t/p/w342/pLomNTXf28f59CUUMGWmebg36xR.jpg",
+    "tmdb": "1790647",
+    "pop": 0.4,
+    "genres": [
+     "Romance",
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt36357544",
+    "type": "movie",
+    "name": "Chandani",
+    "year": "1999",
+    "poster": "https://image.tmdb.org/t/p/w342/a0DaEPWgiUeI3kAdzI5JELerJTd.jpg",
+    "tmdb": "1769086",
+    "pop": 0.3
+   },
+   {
+    "id": "tt1245751",
+    "type": "movie",
+    "name": "Allare",
+    "year": "1997",
+    "poster": "https://image.tmdb.org/t/p/w342/a4Pfvps5mB1tHCi4gZNRVEEgnVg.jpg",
+    "tmdb": "1763229",
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt6759286",
+    "type": "movie",
+    "name": "Seemana",
+    "year": "1996",
+    "poster": "https://image.tmdb.org/t/p/w342/naE4ms3tZAdVXTQ3naWkcLGPxYM.jpg",
+    "tmdb": "1761132",
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt8500898",
+    "type": "movie",
+    "name": "Adhikar",
+    "year": "1995",
+    "poster": "https://image.tmdb.org/t/p/w342/k8JeqD8Zn7pSRgFKs5PVJvTzg93.jpg",
+    "tmdb": "1760525",
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt33086359",
+    "type": "movie",
+    "name": "Deuki",
+    "year": "1993",
+    "poster": "https://image.tmdb.org/t/p/w342/kbQNAQ9CdPtXY6R4PeT9EjkIyrr.jpg",
+    "tmdb": "1759322",
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt52759652",
+    "type": "movie",
+    "name": "Badlido Aakash",
+    "year": "1983",
+    "poster": "https://image.tmdb.org/t/p/w342/bqVEYvlQOgrOC6tKZc5oDkgAHZF.jpg",
+    "tmdb": "1747594",
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt0316930",
+    "type": "movie",
+    "name": "Yug Dekhi Yug Samma",
+    "year": "1991",
+    "poster": "https://image.tmdb.org/t/p/w342/hAFEmnP4sWmNx1kDcpZTsmA0bjs.jpg",
+    "tmdb": "1708202",
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt0888045",
+    "type": "movie",
+    "name": "Paral Ko Aago",
+    "year": "1978",
+    "poster": "https://image.tmdb.org/t/p/w342/b681CufQ64B6U6VA1XC7b7Y0kkJ.jpg",
+    "tmdb": "1221687",
+    "pop": 0.1,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt7228790",
+    "type": "movie",
+    "name": "Deuta",
+    "year": "1993",
+    "poster": "https://image.tmdb.org/t/p/w342/1BAM0aSKgopxs7OOJKceFIqOCnP.jpg",
+    "tmdb": "1211086",
+    "pop": 0.3,
+    "genres": [
+     "Drama",
+     "Action"
+    ]
+   },
+   {
+    "id": "tt1999922",
+    "type": "movie",
+    "name": "Mannko Bandh",
+    "year": "1974",
+    "poster": "https://image.tmdb.org/t/p/w342/mA65pmW9e2myixRFiPyfXW0wPp2.jpg",
+    "tmdb": "1208973",
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt8379858",
+    "type": "movie",
+    "name": "Parivartan",
+    "year": "1971",
+    "poster": "https://image.tmdb.org/t/p/w342/uqpNBO6yHNJpRVWHLzurYztyaHV.jpg",
+    "tmdb": "1208972",
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt8378014",
+    "type": "movie",
+    "name": "Hijo Aaja Bholi",
+    "year": "1968",
+    "poster": "https://image.tmdb.org/t/p/w342/c9YDgkpjnU4cFvO7wCqp0a8aWLx.jpg",
+    "tmdb": "1208966",
+    "pop": 0.1,
+    "genres": [
+     "Drama",
+     "History",
+     "Romance"
+    ]
+   },
+   {
+    "id": "tt8675172",
+    "type": "movie",
+    "name": "Ujeli: A Child Bride in Nepal",
+    "year": "1992",
+    "poster": "https://image.tmdb.org/t/p/w342/eMdY08j2W4m5YOGmMTFmvTDGu7S.jpg",
+    "tmdb": "1168554",
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt8197562",
+    "type": "movie",
+    "name": "Saathi",
+    "year": "1998",
+    "poster": "https://image.tmdb.org/t/p/w342/sa48I1fkW8MLDZR61Yc46LvH1VX.jpg",
+    "tmdb": "1137152",
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Family"
+    ]
+   },
+   {
+    "id": "tt5612068",
+    "type": "movie",
+    "name": "Silu",
+    "year": "1987",
+    "poster": "https://image.tmdb.org/t/p/w342/mH11R32fP6gtK61s9Ym3yjFqf8l.jpg",
+    "tmdb": "1135231",
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Music",
+     "Romance"
+    ]
+   },
+   {
+    "id": "tt7051562",
+    "type": "movie",
+    "name": "Maitighar",
+    "year": "1966",
+    "poster": "https://image.tmdb.org/t/p/w342/vGCf40zPEkMhsDQt8R4p2qaxB16.jpg",
+    "tmdb": "1110843",
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "Crime"
+    ]
+   },
+   {
+    "id": "tt8470680",
+    "type": "movie",
+    "name": "Rajamati",
+    "year": "1996",
+    "poster": "https://image.tmdb.org/t/p/w342/dZZjrOLmW7YIHDQ4HpeYXlaegts.jpg",
+    "tmdb": "720874",
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt31968676",
+    "type": "movie",
+    "name": "Pheri Bhetaula",
+    "year": "1990",
+    "poster": "https://image.tmdb.org/t/p/w342/Q6N39hYB6gPQT8LO2g6vl3i634.jpg",
+    "tmdb": "647478",
+    "pop": 0.3,
+    "genres": [
+     "Romance",
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt8391676",
+    "type": "movie",
+    "name": "Bhariya",
+    "year": "1996",
+    "poster": "https://image.tmdb.org/t/p/w342/drXlkamV7Rn27fNpORKSnyMQlup.jpg",
+    "tmdb": "495225",
+    "pop": 0.3,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt8212526",
+    "type": "movie",
+    "name": "Sindoor",
+    "year": "1979",
+    "poster": "https://image.tmdb.org/t/p/w342/b3PyRf6cBiLLTIsHp78XtjmrOQD.jpg",
+    "tmdb": "450066",
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt1999819",
+    "type": "movie",
+    "name": "Aama",
+    "year": "1965",
+    "poster": "https://image.tmdb.org/t/p/w342/xwWUvkqENU7DMav0Fg9ViV6NOGx.jpg",
+    "tmdb": "434155",
+    "pop": 0.4,
+    "genres": [
+     "Drama"
     ]
    }
   ],
@@ -1128,7 +1962,10 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/mm226eUzBFS0LNqI9NROTwPvsHL.jpg",
     "tmdb": "1794283",
-    "pop": 0.6
+    "pop": 0.6,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt43329723",
@@ -1137,7 +1974,11 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/oco5P3x0Ifj7INuDSguWTTRGc33.jpg",
     "tmdb": "1708655",
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Drama",
+     "Thriller"
+    ]
    },
    {
     "id": "tt50463914",
@@ -1149,6 +1990,9 @@
     "pop": 0.5,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -1158,7 +2002,10 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/qSYXXdvJbu5ToIxQgl8p5ifgUGW.jpg",
     "tmdb": "1696095",
-    "pop": 0.6
+    "pop": 0.6,
+    "genres": [
+     "Romance"
+    ]
    },
    {
     "id": "tt46657712",
@@ -1167,7 +2014,11 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/sCHvc2GA4rr8ocjvmjBlTEGBmZG.jpg",
     "tmdb": "1773496",
-    "pop": 0.9
+    "pop": 0.9,
+    "genres": [
+     "Drama",
+     "Comedy"
+    ]
    },
    {
     "id": "tt38916360",
@@ -1176,7 +2027,10 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/h5KaTy2u9rLd589S4NhsjqU7Wyz.jpg",
     "tmdb": "1759459",
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt49241101",
@@ -1185,7 +2039,11 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/pgrZ3AKWvv0jywAg6j18T6RU0TK.jpg",
     "tmdb": "1705668",
-    "pop": 0.5
+    "pop": 0.4,
+    "genres": [
+     "Drama",
+     "Family"
+    ]
    },
    {
     "id": "tt45609487",
@@ -1194,7 +2052,11 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/z3z4hK7E2UZvF8hhKu3iKZyZJvw.jpg",
     "tmdb": "1740387",
-    "pop": 0.3
+    "pop": 0.4,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
    },
    {
     "id": "tt42204619",
@@ -1203,7 +2065,10 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/1PlECcKmSBpmHSxFdbDIKDa1cpv.jpg",
     "tmdb": "1727412",
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt43632113",
@@ -1212,7 +2077,10 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/clZ0qvCW2DDYX07p7O154TTBkTG.jpg",
     "tmdb": "1711182",
-    "pop": 0.7
+    "pop": 0.8,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt29279937",
@@ -1223,7 +2091,10 @@
     "tmdb": "1661926",
     "rating": "7.0",
     "votes": 12,
-    "pop": 1.5
+    "pop": 1.3,
+    "genres": [
+     "Thriller"
+    ]
    },
    {
     "id": "tt42728779",
@@ -1232,7 +2103,10 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/mWxZUmrYJo6EGsehq8bprgsk89I.jpg",
     "tmdb": "1696131",
-    "pop": 0.3
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt43607647",
@@ -1241,7 +2115,12 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/hlaw6VVK2EgIi6JXJLIPneHxSqT.jpg",
     "tmdb": "1725187",
-    "pop": 0.7
+    "pop": 0.7,
+    "genres": [
+     "Crime",
+     "Thriller",
+     "Mystery"
+    ]
    },
    {
     "id": "tt42975603",
@@ -1250,7 +2129,10 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/2PMFjuu42AMnwqAcf30SViicAvx.jpg",
     "tmdb": "1703744",
-    "pop": 0.5
+    "pop": 0.6,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt34424705",
@@ -1268,7 +2150,11 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/onmGlNaGQ2zr20MNshEiOlXvhwM.jpg",
     "tmdb": "1450092",
-    "pop": 0.7
+    "pop": 0.8,
+    "genres": [
+     "Drama",
+     "Family"
+    ]
    },
    {
     "id": "tt41793585",
@@ -1277,7 +2163,12 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/xaPit8aHTHpiq8xnY6PDs9Ms3Bi.jpg",
     "tmdb": "1671175",
-    "pop": 0.7
+    "pop": 0.7,
+    "genres": [
+     "Drama",
+     "Comedy",
+     "Fantasy"
+    ]
    },
    {
     "id": "tt42053267",
@@ -1286,7 +2177,10 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/jD6xSBvSpIEUuzSGystmFnkGrsN.jpg",
     "tmdb": "1668178",
-    "pop": 0.6
+    "pop": 0.7,
+    "genres": [
+     "Action"
+    ]
    },
    {
     "id": "tt38682838",
@@ -1297,9 +2191,12 @@
     "tmdb": "1563571",
     "rating": "7.0",
     "votes": 1,
-    "pop": 0.5,
+    "pop": 0.4,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -1309,7 +2206,10 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/lNAc0ZgwKGPRYe6VNsWGtR43soy.jpg",
     "tmdb": "1624621",
-    "pop": 0.6
+    "pop": 0.6,
+    "genres": [
+     "Romance"
+    ]
    },
    {
     "id": "tt39262243",
@@ -1318,7 +2218,11 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/uchxygUxOONM5u7ncTnGG5b1kvY.jpg",
     "tmdb": "1668117",
-    "pop": 0.5
+    "pop": 0.7,
+    "genres": [
+     "Family",
+     "Drama"
+    ]
    },
    {
     "id": "tt37547524",
@@ -1327,7 +2231,10 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/pMF8DNb6rX7u1AKjgPYR7hooGvj.jpg",
     "tmdb": "1651173",
-    "pop": 0.3
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt36967249",
@@ -1336,7 +2243,11 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/cahQSYfHHnTZ9vAuiiRYhIbEUi9.jpg",
     "tmdb": "1311908",
-    "pop": 0.5
+    "pop": 0.5,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
    },
    {
     "id": "tt39390520",
@@ -1345,9 +2256,12 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/2OSzo7EGEAtB1rG4mQQdJoiO01y.jpg",
     "tmdb": "1612605",
-    "pop": 0.3,
+    "pop": 0.2,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -1357,7 +2271,12 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/1PkRhqsBGjmOk76nvBQAtaDyYe8.jpg",
     "tmdb": "1611718",
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Romance",
+     "Drama",
+     "Comedy"
+    ]
    },
    {
     "id": "tt32400671",
@@ -1366,7 +2285,12 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/813Yt2ttCDQTvkaF2t6bJd1SNUC.jpg",
     "tmdb": "1324988",
-    "pop": 0.9
+    "pop": 0.7,
+    "genres": [
+     "Science Fiction",
+     "Action",
+     "Horror"
+    ]
    }
   ]
  },
@@ -1381,7 +2305,10 @@
     "tmdb": "117489",
     "rating": "10.0",
     "votes": 1,
-    "pop": 0.2
+    "pop": 0.3,
+    "genres": [
+     "Reality"
+    ]
    },
    {
     "id": "tt43626199",
@@ -1390,7 +2317,13 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/3gDjBNQ92dP5LSK2xo41tKO8CyP.jpg",
     "tmdb": "335133",
-    "pop": 1.1
+    "pop": 1.3,
+    "genres": [
+     "Drama",
+     "Family",
+     "Crime",
+     "Comedy"
+    ]
    },
    {
     "id": "tt8103440",
@@ -1399,9 +2332,12 @@
     "year": "2018",
     "poster": "https://image.tmdb.org/t/p/w342/yNjHRsjlg61I80I5xDfiGi4iYJD.jpg",
     "tmdb": "81470",
-    "pop": 5.4,
+    "pop": 10.1,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -1411,9 +2347,14 @@
     "year": "2019",
     "poster": "https://image.tmdb.org/t/p/w342/cLLBFTm94Sl9MFzxEHbmlOp3ihx.jpg",
     "tmdb": "77445",
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Mystery"
+    ]
    }
   ],
+  "top": [],
+  "classic": [],
   "new": [
    {
     "id": "tt43626199",
@@ -1422,7 +2363,13 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/3gDjBNQ92dP5LSK2xo41tKO8CyP.jpg",
     "tmdb": "335133",
-    "pop": 1.1
+    "pop": 1.3,
+    "genres": [
+     "Drama",
+     "Family",
+     "Crime",
+     "Comedy"
+    ]
    }
   ]
  }

@@ -5,24 +5,12 @@
     "name": "Bingr",
     "url": "https://bingr.st/home",
     "mirrors": [
-     "https://snugtv.one/"
+     "https://snugtv.one/",
+     "https://bingr.ac/"
     ],
     "tags": [
      "4k",
      "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "Catflix",
-    "url": "https://catflix.mov/",
-    "mirrors": [],
-    "tags": [
-     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -211,6 +199,19 @@
     "tags": [
      "4K",
      "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Catflix",
+    "url": "https://catflix.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3129,24 +3130,12 @@
     "name": "Bingr",
     "url": "https://bingr.st/home",
     "mirrors": [
-     "https://snugtv.one/"
+     "https://snugtv.one/",
+     "https://bingr.ac/"
     ],
     "tags": [
      "4k",
      "Dual Audio",
-     "External Subs",
-     "Ad-Toggle"
-    ],
-    "group": "Stream Aggregators",
-    "pick": true,
-    "index": false
-   },
-   {
-    "name": "Catflix",
-    "url": "https://catflix.mov/",
-    "mirrors": [],
-    "tags": [
-     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -3335,6 +3324,19 @@
     "tags": [
      "4K",
      "Dual Audio",
+     "External Subs",
+     "Ad-Toggle"
+    ],
+    "group": "Stream Aggregators",
+    "pick": true,
+    "index": false
+   },
+   {
+    "name": "Catflix",
+    "url": "https://catflix.mov/",
+    "mirrors": [],
+    "tags": [
+     "4K",
      "External Subs",
      "Ad-Toggle"
     ],
@@ -7182,7 +7184,8 @@
     "name": "Bingr",
     "url": "https://bingr.st/home",
     "mirrors": [
-     "https://snugtv.one/"
+     "https://snugtv.one/",
+     "https://bingr.ac/"
     ],
     "tags": [
      "Sub",

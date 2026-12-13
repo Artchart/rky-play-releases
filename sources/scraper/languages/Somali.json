@@ -10,7 +10,10 @@
     "tmdb": "146891",
     "rating": "6.6",
     "votes": 16,
-    "pop": 0.4
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt12167458",
@@ -21,7 +24,10 @@
     "tmdb": "345927",
     "rating": "6.9",
     "votes": 9,
-    "pop": 0.6
+    "pop": 0.5,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt21632552",
@@ -35,6 +41,9 @@
     "pop": 0.5,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -46,7 +55,11 @@
     "tmdb": "276682",
     "rating": "4.3",
     "votes": 6,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama",
+     "Fantasy"
+    ]
    },
    {
     "id": "tt17069276",
@@ -57,7 +70,10 @@
     "tmdb": "927011",
     "rating": "7.0",
     "votes": 5,
-    "pop": 0.7
+    "pop": 0.6,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt2658170",
@@ -68,9 +84,13 @@
     "tmdb": "428248",
     "rating": "6.6",
     "votes": 5,
-    "pop": 0.5,
+    "pop": 0.4,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Drama",
+     "Documentary"
     ]
    },
    {
@@ -82,7 +102,10 @@
     "tmdb": "245829",
     "rating": "5.1",
     "votes": 5,
-    "pop": 0.7
+    "pop": 0.7,
+    "genres": [
+     "Thriller"
+    ]
    },
    {
     "id": "tt13082094",
@@ -93,7 +116,10 @@
     "tmdb": "730674",
     "rating": "7.0",
     "votes": 3,
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt6964056",
@@ -115,7 +141,10 @@
     "tmdb": "705108",
     "rating": "6.0",
     "votes": 1,
-    "pop": 0.1
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt8870382",
@@ -126,9 +155,12 @@
     "tmdb": "566626",
     "rating": "6.0",
     "votes": 1,
-    "pop": 0.5,
+    "pop": 0.6,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -140,7 +172,10 @@
     "tmdb": "470907",
     "rating": "9.0",
     "votes": 1,
-    "pop": 0.1
+    "pop": 0.1,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt3147944",
@@ -151,7 +186,10 @@
     "tmdb": "388600",
     "rating": "1.0",
     "votes": 1,
-    "pop": 0.3
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt7337440",
@@ -160,7 +198,10 @@
     "year": "2010",
     "poster": "",
     "tmdb": "1836373",
-    "pop": 0.4
+    "pop": 0.4,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt39115088",
@@ -169,7 +210,10 @@
     "year": "2025",
     "poster": "https://image.tmdb.org/t/p/w342/lCss3dcNMFcRQUKr8DwSccZvPRt.jpg",
     "tmdb": "1383002",
-    "pop": 0.2
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt5121762",
@@ -178,9 +222,12 @@
     "year": "2015",
     "poster": "https://image.tmdb.org/t/p/w342/jyPOuEfXPwT6hX60U8B3CgDAbRe.jpg",
     "tmdb": "1310518",
-    "pop": 0.4,
+    "pop": 0.2,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -190,7 +237,11 @@
     "year": "2024",
     "poster": "https://image.tmdb.org/t/p/w342/wmM9RLRlaNFuyXA43yWxRpq5atL.jpg",
     "tmdb": "1254642",
-    "pop": 0.3
+    "pop": 0.4,
+    "genres": [
+     "Romance",
+     "Drama"
+    ]
    },
    {
     "id": "tt10703628",
@@ -199,7 +250,10 @@
     "year": "2018",
     "poster": "https://image.tmdb.org/t/p/w342/80EzCa1mDQBYIZkCD2R4pCNPWu2.jpg",
     "tmdb": "1152488",
-    "pop": 0.1
+    "pop": 0,
+    "genres": [
+     "Drama"
+    ]
    },
    {
     "id": "tt16403194",
@@ -211,6 +265,9 @@
     "pop": 0.2,
     "tags": [
      "documentary"
+    ],
+    "genres": [
+     "Documentary"
     ]
    },
    {
@@ -229,7 +286,71 @@
     "year": "2006",
     "poster": "https://image.tmdb.org/t/p/w342/hw9ceRsLP2SQB6REUhAjhXi5idN.jpg",
     "tmdb": "389417",
-    "pop": 0.1
+    "pop": 0.1,
+    "genres": [
+     "Horror",
+     "Thriller"
+    ]
+   }
+  ],
+  "top": [],
+  "classic": [
+   {
+    "id": "tt0345320",
+    "type": "movie",
+    "name": "The Tree of Life",
+    "year": "1988",
+    "poster": "https://image.tmdb.org/t/p/w342/6Sa04fsR5pnYub4sezDsTgyQ9ky.jpg",
+    "tmdb": "276682",
+    "rating": "4.3",
+    "votes": 6,
+    "pop": 0.3,
+    "genres": [
+     "Drama",
+     "Fantasy"
+    ]
+   },
+   {
+    "id": "tt3148070",
+    "type": "movie",
+    "name": "The Conch",
+    "year": "1992",
+    "poster": "https://image.tmdb.org/t/p/w342/6Y5dYWKeRMdHFYRm6GbxSFDDnWj.jpg",
+    "tmdb": "705108",
+    "rating": "6.0",
+    "votes": 1,
+    "pop": 0.2,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt0063315",
+    "type": "movie",
+    "name": "The Countryside and the City",
+    "year": "1968",
+    "poster": "",
+    "tmdb": "470907",
+    "rating": "9.0",
+    "votes": 1,
+    "pop": 0.1,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt3147944",
+    "type": "movie",
+    "name": "The Somali Dervish",
+    "year": "1985",
+    "poster": "https://image.tmdb.org/t/p/w342/rwDWCjiYBT9mZhUXwE9CfpyvRQe.jpg",
+    "tmdb": "388600",
+    "rating": "1.0",
+    "votes": 1,
+    "pop": 0.3,
+    "genres": [
+     "Drama"
+    ]
    }
   ],
   "new": []
@@ -245,9 +366,14 @@
     "tmdb": "225457",
     "rating": "10.0",
     "votes": 1,
-    "pop": 1.7
+    "pop": 1.7,
+    "genres": [
+     "Drama"
+    ]
    }
   ],
+  "top": [],
+  "classic": [],
   "new": []
  }
 }
