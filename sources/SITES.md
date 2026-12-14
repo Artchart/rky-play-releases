@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-13 04:41 UTC by the Mirror sources job · 700 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-14 03:52 UTC by the Mirror sources job · 698 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,7 +11,7 @@ Updated 2026-12-13 04:41 UTC by the Mirror sources job · 700 sites in the tabs.
 
 ## New since the last copy
 
-- None
+- Chillnight
 
 ## Movies (242)
 
@@ -92,6 +92,7 @@ Updated 2026-12-13 04:41 UTC by the Mirror sources job · 700 sites in the tabs.
 - **CandleStream**: [candlestream.xyz](https://candlestream.xyz/#home) · Multi-Server · *21 Sources, Popup + Redirect Free*
 - **CCLM**: [cclm.cl](https://www.cclm.cl/cineteca-online) · Film Archives · *Chilean Film Archives*
 - **Chicago Film Archives**: [chicagofilmarchives.org](https://www.chicagofilmarchives.org/) · Film Archives · *Chicago Film Archive*
+- **Chillnight**: [chillnight.cc](https://chillnight.cc/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **CineBros**: [cinebros.net](https://cinebros.net/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Popup + Redirect Free*
 - **CinebyTV**: [cinebytv.com](https://cinebytv.com) · Multi-Server · *16 Sources*
 - **Cinefork**: [cinefork.net](https://cinefork.net/) · P-Stream Forks · *1080p, Dual Audio, External Subs, Popup + Redirect Free*
@@ -197,7 +198,6 @@ Updated 2026-12-13 04:41 UTC by the Mirror sources job · 700 sites in the tabs.
 - **Platfo Filmo**: [filmo.platfo.es](https://filmo.platfo.es/pages/home) · Film Archives · *Spanish Film Archives*
 - **Play4u**: [play4u.org](https://play4u.org/) · Dedicated-Server · *1080p, Dual Audio, Popup + Redirect Free*
 - **Playary**: [playary.com](https://www.playary.com/) · Free w/ Ads · *Movies, TV*
-- **Plyx**: [plyx.cc](https://plyx.cc/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **PopcornFlix**: [popcornflix.com](https://popcornflix.com/) · Free w/ Ads · *Movies, TV*
 - **Prime Video Free**: [amazon.com](https://www.amazon.com/gp/video/storefront/?ie=UTF8&contentId=freetv) · Free w/ Ads · *Movies, TV, US Only*
 - **PrimeWire**: [primewire.mov](https://www.primewire.mov/) · Dedicated-Server · *1080p, Mostly 3rd Party Hosts*
@@ -327,6 +327,7 @@ Updated 2026-12-13 04:41 UTC by the Mirror sources job · 700 sites in the tabs.
 - **BrokenSilenze**: [brokensilenze.net](https://www.brokensilenze.net/) · TV Streaming · *Reality TV*
 - **BYUtv**: [byutv.org](https://www.byutv.org/) · Free w/ Ads · *TV, Family-Friendly*
 - **CandleStream**: [candlestream.xyz](https://candlestream.xyz/#home) · Multi-Server · *21 Sources, Popup + Redirect Free*
+- **Chillnight**: [chillnight.cc](https://chillnight.cc/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **CineBros**: [cinebros.net](https://cinebros.net/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Popup + Redirect Free*
 - **CinebyTV**: [cinebytv.com](https://cinebytv.com) · Multi-Server · *16 Sources*
 - **Cinefork**: [cinefork.net](https://cinefork.net/) · P-Stream Forks · *1080p, Dual Audio, External Subs, Popup + Redirect Free*
@@ -418,7 +419,6 @@ Updated 2026-12-13 04:41 UTC by the Mirror sources job · 700 sites in the tabs.
 - **PirateXplay**: [piratexplay.cc](https://piratexplay.cc/home) · Cartoon Streaming · *TV, Movies, Anime*
 - **Play4u**: [play4u.org](https://play4u.org/) · Dedicated-Server · *1080p, Dual Audio, Popup + Redirect Free*
 - **Playary**: [playary.com](https://www.playary.com/) · Free w/ Ads · *Movies, TV*
-- **Plyx**: [plyx.cc](https://plyx.cc/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **PopcornFlix**: [popcornflix.com](https://popcornflix.com/) · Free w/ Ads · *Movies, TV*
 - **Prime Video Free**: [amazon.com](https://www.amazon.com/gp/video/storefront/?ie=UTF8&contentId=freetv) · Free w/ Ads · *Movies, TV, US Only*
 - **PrimeWire**: [primewire.mov](https://www.primewire.mov/) · Dedicated-Server · *1080p, Mostly 3rd Party Hosts*
@@ -548,7 +548,7 @@ Updated 2026-12-13 04:41 UTC by the Mirror sources job · 700 sites in the tabs.
 - **Zanix**: [zanix.tr](https://zanix.tr/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **Zenbu**: [zen-bu.cc](https://zen-bu.cc/) · Anime Streaming · *Sub, Dub, Auto-Next*
 
-## Sports (112)
+## Sports (110)
 
 - ⭐ **1Max**: [1max.top](https://1max.top/) · Sports Replays · *MMA, Wrestling, Boxing Replays*
 - ⭐ **720pier**: [720pier.ru](https://720pier.ru/) · Sports Replays · *Sports Replays, Torrents*
@@ -577,8 +577,6 @@ Updated 2026-12-13 04:41 UTC by the Mirror sources job · 700 sites in the tabs.
 - **Baked.live**: [baked.live](https://baked.live/) · Live Sports · *MMA, Wrestling*
 - **BasketballReplays**: [basketballreplays.net](https://basketballreplays.net/) · Sports Replays · *Basketball Replays*
 - **BINTV**: [bintv.app](https://www.bintv.app) · Live Sports
-- **Cinevid**: [cinevid.sbs](https://cinevid.sbs/channels) · Live TV · *TV, Sports*
-- **Cinevid**: [cinevid.sbs](https://cinevid.sbs/events) · Live Sports
 - **Classic Sports Fanatic**: [youtube.com](https://www.youtube.com/@classicsportsfanatic7183/playlists) · Sports Replays · *Full Classic Sports Replays*
 - **CricHD**: [crichd.es](https://crichd.es/) · Live Sports
 - **CXtv**: [cxtvlive.com](https://www.cxtvlive.com/) · Live TV · *TV, Sports*
@@ -600,7 +598,7 @@ Updated 2026-12-13 04:41 UTC by the Mirror sources job · 700 sites in the tabs.
 - **HooFoot**: [hoofoot.net](https://hoofoot.net/) · Sports Replays · *Football Highlights*
 - **kool.to**: [kool.ws](https://kool.ws/) · Live TV · *TV, Sports, European*
 - **Live Snooker Guide**: [redd.it](https://redd.it/1ibz2yz) · Live Sports · *Snooker*
-- **Live24**: [livelive24.com](https://livelive24.com/) · Live Sports
+- **Live24**: [livelive24.com](https://livelive24.com/) · Live TV · *TV, Sports*
 - **LiveTV**: [livetv.sx](https://livetv.sx/enx/) · Live Sports
 - **LiveXTV**: [livextv.hybrows.workers.dev](https://livextv.hybrows.workers.dev/replays) · Sports Replays · *Sports Replays*
 - **MainPortal66**: [mainportal66.com](https://mainportal66.com/) · Live Sports
@@ -671,13 +669,13 @@ Updated 2026-12-13 04:41 UTC by the Mirror sources job · 700 sites in the tabs.
 - ⭐ **NTV**: [ntv.st](https://ntv.st/) · Live TV · *TV, Sports, Aggregator*
 - **1TUbe**: [1tube.org](https://www.1tube.org/live-tv) · Live TV · *TV, Sports*
 - **AwardStreams**: [awardstreams.pages.dev](https://awardstreams.pages.dev/) · Live TV · *Live Award Shows*
-- **Cinevid**: [cinevid.sbs](https://cinevid.sbs/channels) · Live TV · *TV, Sports*
 - **CXtv**: [cxtvlive.com](https://www.cxtvlive.com/) · Live TV · *TV, Sports*
 - **election.run**: [election.run](https://election.run/) · Live TV · *Multi-Stream Election Streams, News*
 - **FreeTVGarden**: [freetvgarden.com](https://freetvgarden.com/) · Live TV · *TV, Sports, Globe Style*
 - **Global Free TV**: [globalfreetv.com](https://www.globalfreetv.com/) · Live TV · *TV*
 - **kool.to**: [kool.ws](https://kool.ws/) · Live TV · *TV, Sports, European*
 - **Koryo TV**: [koryo.tv](https://koryo.tv/) · Live TV · *North Korean Live TV*
+- **Live24**: [livelive24.com](https://livelive24.com/) · Live TV · *TV, Sports*
 - **Matchora**: [matchora.st](https://matchora.st/channels) · Live TV · *TV, Sports*
 - **OnDemand**: [ondemand.st](https://ondemand.st/livetv) · Live TV · *TV, Sports*
 - **Pluto**: [pluto.tv](https://pluto.tv/live-tv) · Live TV · *TV, Sports, US Only*
