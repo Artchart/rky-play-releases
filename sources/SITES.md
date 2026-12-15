@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-14 03:52 UTC by the Mirror sources job · 698 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-15 10:09 UTC by the Mirror sources job · 702 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,9 +11,10 @@ Updated 2026-12-14 03:52 UTC by the Mirror sources job · 698 sites in the tabs.
 
 ## New since the last copy
 
-- Chillnight
+- Movi47
+- TungTube
 
-## Movies (242)
+## Movies (244)
 
 - ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources, Popup + Redirect Free*
 - ⭐ **7Movies**: [7movies.mn](https://7movies.mn/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -62,6 +63,7 @@ Updated 2026-12-14 03:52 UTC by the Mirror sources job · 698 sites in the tabs.
 - ⭐ **SweetFox**: [sweetfox.st](https://sweetfox.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **The Library of Congress**: [loc.gov](https://www.loc.gov/film-and-videos/) · Film Archives · *Movies, Short Films*
 - ⭐ **Tubi**: [tubitv.com](https://tubitv.com) · Free w/ Ads · *Movies, TV, 720p*
+- ⭐ **TungTube**: [media.tung.download](https://media.tung.download/) · Dedicated-Server · *4K, Dual Audio, Pop up + Redirect Free*
 - ⭐ **USNationalArchives**: [youtube.com](https://www.youtube.com/@USNationalArchives) · Film Archives · *Movies, Short Films*
 - ⭐ **Video Search CSE**: [cse.google.com](https://cse.google.com/cse?cx=006516753008110874046:6v9mqdaai6q#gsc.tab=0) · Video Streaming · *Multi-Site Video Search*
 - ⭐ **Vivarium**: [vivarium.st](https://vivarium.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -140,7 +142,7 @@ Updated 2026-12-14 03:52 UTC by the Mirror sources job · 698 sites in the tabs.
 - **Fusion Movies**: [www4.fusionmovies.to](https://www4.fusionmovies.to/) · Dedicated-Server · *480p*
 - **GreyBox**: [greyboxtv.stream](https://www.greyboxtv.stream) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
 - **HDToday**: [hdtoday.com.tr](https://hdtoday.com.tr/) · Multi-Server · *38 Sources, Pop up + Redirect Free*
-- **Heartive**: [heartivewatch.pages.dev](https://heartivewatch.pages.dev/) · Multi-Server · *12 Sources, Popup + Redirect Free*
+- **Heartive**: [heartivewatch.pages.dev](https://heartivewatch.pages.dev/) · Multi-Server · *12 Sources, Ad-Toggle*
 - **Historic Films**: [historicfilms.com](https://www.historicfilms.com/) · Classics / Public Domain · *Historic, Preserved Films*
 - **HiveX**: [hivex.stream](https://hivex.stream/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - **HollyMovieHD**: [hollymoviehd.cc](https://hollymoviehd.cc/) · Dedicated-Server · *1080p*
@@ -169,6 +171,7 @@ Updated 2026-12-14 03:52 UTC by the Mirror sources job · 698 sites in the tabs.
 - **Moonflix**: [moonflix.website](https://moonflix.website/) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
 - **moonflix**: [moonflix.com](https://moonflix.com/) · Classics / Public Domain · *Restored, Colorized Classic Films, Shows*
 - **MotionBox**: [omega.gg](https://omega.gg/MotionBox/) · Video Streaming · *Online Video Aggregation App*
+- **Movi47**: [movi47.site](https://movi47.site/) · Stream Aggregators · *4K, Dual Audio, Pop up + Redirect Free*
 - **Movie Night**: [movienig.ht](https://movienig.ht/) · Stream Aggregators · *1080p, Ad-Toggle*
 - **MovieBite**: [moviebite.org](https://moviebite.org/) · Stream Aggregators · *1080p, Ad-Toggle*
 - **MovieBox**: [movieboxonline.net](https://movieboxonline.net) · Dedicated-Server · *1080p, Popup + Redirect Free*
@@ -258,7 +261,7 @@ Updated 2026-12-14 03:52 UTC by the Mirror sources job · 698 sites in the tabs.
 - **Zoryva X**: [zoryva.me](https://zoryva.me/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **ZXCSTREAM**: [zxcstream.com](https://zxcstream.com/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
 
-## TV shows (210)
+## TV shows (212)
 
 - ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources, Popup + Redirect Free*
 - ⭐ **7Movies**: [7movies.mn](https://7movies.mn/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -302,6 +305,7 @@ Updated 2026-12-14 03:52 UTC by the Mirror sources job · 698 sites in the tabs.
 - ⭐ **Spacedom**: [spacedom.live](https://spacedom.live/) · Stream Aggregators · *4K, Dual Audio, Popup + Redirect Free*
 - ⭐ **SweetFox**: [sweetfox.st](https://sweetfox.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Tubi**: [tubitv.com](https://tubitv.com) · Free w/ Ads · *Movies, TV, 720p*
+- ⭐ **TungTube**: [media.tung.download](https://media.tung.download/) · Dedicated-Server · *4K, Dual Audio, Pop up + Redirect Free*
 - ⭐ **Vivarium**: [vivarium.st](https://vivarium.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Vumeto**: [vumeto.live](https://vumeto.live/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Way2Movies**: [way2movies.vip](https://way2movies.vip/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -371,7 +375,7 @@ Updated 2026-12-14 03:52 UTC by the Mirror sources job · 698 sites in the tabs.
 - **GreyBox**: [greyboxtv.stream](https://www.greyboxtv.stream) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
 - **HDclump**: [hdclump.com](https://hdclump.com/) · TV Streaming · *Documentaries, Cooking, Gardening*
 - **HDToday**: [hdtoday.com.tr](https://hdtoday.com.tr/) · Multi-Server · *38 Sources, Pop up + Redirect Free*
-- **Heartive**: [heartivewatch.pages.dev](https://heartivewatch.pages.dev/) · Multi-Server · *12 Sources, Popup + Redirect Free*
+- **Heartive**: [heartivewatch.pages.dev](https://heartivewatch.pages.dev/) · Multi-Server · *12 Sources, Ad-Toggle*
 - **HISTORY**: [play.history.com](https://play.history.com/) · TV Streaming · *Full History, A+E Episodes*
 - **HiveX**: [hivex.stream](https://hivex.stream/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - **HollyMovieHD**: [hollymoviehd.cc](https://hollymoviehd.cc/) · Dedicated-Server · *1080p*
@@ -398,6 +402,7 @@ Updated 2026-12-14 03:52 UTC by the Mirror sources job · 698 sites in the tabs.
 - **MilkBox**: [milkbox.fyi](https://milkbox.fyi/) · Multi-Server · *40 Sources, Popup + Redirect Free*
 - **Moonflix**: [moonflix.website](https://moonflix.website/) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
 - **moonflix**: [moonflix.com](https://moonflix.com/) · Classics / Public Domain · *Restored, Colorized Classic Films, Shows*
+- **Movi47**: [movi47.site](https://movi47.site/) · Stream Aggregators · *4K, Dual Audio, Pop up + Redirect Free*
 - **Movie Night**: [movienig.ht](https://movienig.ht/) · Stream Aggregators · *1080p, Ad-Toggle*
 - **MovieBite**: [moviebite.org](https://moviebite.org/) · Stream Aggregators · *1080p, Ad-Toggle*
 - **MovieBox**: [movieboxonline.net](https://movieboxonline.net) · Dedicated-Server · *1080p, Popup + Redirect Free*
