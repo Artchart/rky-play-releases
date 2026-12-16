@@ -1044,22 +1044,6 @@
     ]
    },
    {
-    "id": "tt21078728",
-    "type": "movie",
-    "name": "Virgin Forest",
-    "year": "2022",
-    "poster": "https://image.tmdb.org/t/p/w342/6AnFbpUmxAjhInm04cl0sfCko6J.jpg",
-    "tmdb": "985932",
-    "rating": "4.9",
-    "votes": 22,
-    "pop": 3.6,
-    "genres": [
-     "Thriller",
-     "Crime",
-     "Drama"
-    ]
-   },
-   {
     "id": "tt6608138",
     "type": "movie",
     "name": "Kita Kita",
@@ -1135,6 +1119,22 @@
     "votes": 22,
     "pop": 1.1,
     "genres": [
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt21078728",
+    "type": "movie",
+    "name": "Virgin Forest",
+    "year": "2022",
+    "poster": "https://image.tmdb.org/t/p/w342/6AnFbpUmxAjhInm04cl0sfCko6J.jpg",
+    "tmdb": "985932",
+    "rating": "5.1",
+    "votes": 21,
+    "pop": 3.6,
+    "genres": [
+     "Thriller",
+     "Crime",
      "Drama"
     ]
    },
@@ -3286,8 +3286,8 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/mcPq30k75P3kXQDF66NutDyEh64.jpg",
     "tmdb": "1724816",
-    "rating": "2.8",
-    "votes": 3,
+    "rating": "4.4",
+    "votes": 4,
     "pop": 4.6,
     "genres": [
      "Drama"

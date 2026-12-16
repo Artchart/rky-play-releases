@@ -75,7 +75,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/wOJbWVMqdKIerkvOegeHfORxWqV.jpg",
     "tmdb": "745881",
     "rating": "7.0",
-    "votes": 803,
+    "votes": 804,
     "pop": 8.2,
     "genres": [
      "Horror",
@@ -527,7 +527,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/ogavoWVR5ESW5vrHqBIPtsSK5A5.jpg",
     "tmdb": "16313",
     "rating": "6.3",
-    "votes": 119,
+    "votes": 120,
     "pop": 1.9,
     "genres": [
      "Horror",
@@ -853,7 +853,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/vt6WwZTgWoyr4dAFNuoK2NXhidK.jpg",
     "tmdb": "64215",
     "rating": "6.4",
-    "votes": 75,
+    "votes": 76,
     "pop": 1.3,
     "genres": [
      "Horror",
@@ -1923,7 +1923,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/wOJbWVMqdKIerkvOegeHfORxWqV.jpg",
     "tmdb": "745881",
     "rating": "7.0",
-    "votes": 803,
+    "votes": 804,
     "pop": 8.2,
     "genres": [
      "Horror",
@@ -2327,7 +2327,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/vt6WwZTgWoyr4dAFNuoK2NXhidK.jpg",
     "tmdb": "64215",
     "rating": "6.4",
-    "votes": 75,
+    "votes": 76,
     "pop": 1.3,
     "genres": [
      "Horror",
@@ -2397,21 +2397,6 @@
     ]
    },
    {
-    "id": "tt1307057",
-    "type": "movie",
-    "name": "Coming Soon",
-    "year": "2008",
-    "poster": "https://image.tmdb.org/t/p/w342/ogavoWVR5ESW5vrHqBIPtsSK5A5.jpg",
-    "tmdb": "16313",
-    "rating": "6.3",
-    "votes": 119,
-    "pop": 1.9,
-    "genres": [
-     "Horror",
-     "Thriller"
-    ]
-   },
-   {
     "id": "tt14880258",
     "type": "movie",
     "name": "Deep",
@@ -2426,6 +2411,21 @@
      "Thriller",
      "Drama",
      "Mystery"
+    ]
+   },
+   {
+    "id": "tt1307057",
+    "type": "movie",
+    "name": "Coming Soon",
+    "year": "2008",
+    "poster": "https://image.tmdb.org/t/p/w342/ogavoWVR5ESW5vrHqBIPtsSK5A5.jpg",
+    "tmdb": "16313",
+    "rating": "6.3",
+    "votes": 120,
+    "pop": 1.9,
+    "genres": [
+     "Horror",
+     "Thriller"
     ]
    },
    {
@@ -4240,7 +4240,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/akc09R4tIDHclb8vvLqX6wNWLXt.jpg",
     "tmdb": "99631",
     "rating": "7.9",
-    "votes": 126,
+    "votes": 128,
     "pop": 6.9,
     "genres": [
      "Drama",
@@ -5633,6 +5633,21 @@
     ]
    },
    {
+    "id": "tt0137523",
+    "type": "series",
+    "name": "Sao Chai Hi-Tech",
+    "year": "1997",
+    "poster": "https://image.tmdb.org/t/p/w342/hAXAhw7zF0hOv8aKcVym2PrZR9a.jpg",
+    "tmdb": "344851",
+    "rating": "8.5",
+    "votes": 28,
+    "pop": 2.3,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   {
     "id": "tt33378111",
     "type": "series",
     "name": "Fourever You",
@@ -5645,23 +5660,6 @@
     "genres": [
      "Comedy",
      "Drama"
-    ]
-   },
-   {
-    "id": "tt31079705",
-    "type": "series",
-    "name": "The Sign",
-    "year": "2023",
-    "poster": "https://image.tmdb.org/t/p/w342/bqAjpdhw3vMNgyMwOJ0C29q9Vb5.jpg",
-    "tmdb": "237411",
-    "rating": "8.6",
-    "votes": 27,
-    "pop": 4.6,
-    "genres": [
-     "Mystery",
-     "Drama",
-     "Action & Adventure",
-     "Sci-Fi & Fantasy"
     ]
    }
   ],
@@ -6399,6 +6397,21 @@
     ]
    },
    {
+    "id": "tt0137523",
+    "type": "series",
+    "name": "Sao Chai Hi-Tech",
+    "year": "1997",
+    "poster": "https://image.tmdb.org/t/p/w342/hAXAhw7zF0hOv8aKcVym2PrZR9a.jpg",
+    "tmdb": "344851",
+    "rating": "8.5",
+    "votes": 28,
+    "pop": 2.3,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   {
     "id": "tt8360326",
     "type": "series",
     "name": "Love By Chance",
@@ -6452,21 +6465,6 @@
     "rating": "8.3",
     "votes": 91,
     "pop": 5.4,
-    "genres": [
-     "Comedy",
-     "Drama"
-    ]
-   },
-   {
-    "id": "tt0137523",
-    "type": "series",
-    "name": "Sao Chai Hi-Tech",
-    "year": "1997",
-    "poster": "https://image.tmdb.org/t/p/w342/hAXAhw7zF0hOv8aKcVym2PrZR9a.jpg",
-    "tmdb": "344851",
-    "rating": "8.3",
-    "votes": 25,
-    "pop": 2.3,
     "genres": [
      "Comedy",
      "Drama"
@@ -6568,8 +6566,8 @@
     "year": "1997",
     "poster": "https://image.tmdb.org/t/p/w342/hAXAhw7zF0hOv8aKcVym2PrZR9a.jpg",
     "tmdb": "344851",
-    "rating": "8.3",
-    "votes": 25,
+    "rating": "8.5",
+    "votes": 28,
     "pop": 2.3,
     "genres": [
      "Comedy",
@@ -6977,7 +6975,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/tE5gpl1mUEnyyGS0KpaOqs042Z9.jpg",
     "tmdb": "317326",
     "rating": "9.8",
-    "votes": 9,
+    "votes": 11,
     "pop": 31.4,
     "genres": [
      "Drama"
@@ -8390,18 +8388,6 @@
     "genres": [
      "Drama",
      "Action & Adventure"
-    ]
-   },
-   {
-    "id": "tt48311583",
-    "type": "series",
-    "name": "Shock Me Girls",
-    "year": "2026",
-    "poster": "https://image.tmdb.org/t/p/w342/wbi3bWPVHwlAuHjI5iMd5tgOC9k.jpg",
-    "tmdb": "345451",
-    "pop": 0.5,
-    "genres": [
-     "Comedy"
     ]
    },
    {

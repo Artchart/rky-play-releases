@@ -112,7 +112,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/oNiinNDzPUH0I3K4puCwrJa7Hn1.jpg",
     "tmdb": "334394",
     "rating": "5.9",
-    "votes": 389,
+    "votes": 390,
     "pop": 1.6,
     "genres": [
      "Horror",
@@ -1121,6 +1121,21 @@
     ]
    },
    {
+    "id": "tt7318202",
+    "type": "movie",
+    "name": "Butterflies",
+    "year": "2018",
+    "poster": "https://image.tmdb.org/t/p/w342/7FfL2IFkVnwqK95mQVY3IYJK9kR.jpg",
+    "tmdb": "491303",
+    "rating": "6.9",
+    "votes": 124,
+    "pop": 1.1,
+    "genres": [
+     "Drama",
+     "Comedy"
+    ]
+   },
+   {
     "id": "tt24852002",
     "type": "movie",
     "name": "10 Days of a Bad Man",
@@ -1146,21 +1161,6 @@
     "votes": 123,
     "pop": 1.5,
     "genres": [
-     "Comedy"
-    ]
-   },
-   {
-    "id": "tt7318202",
-    "type": "movie",
-    "name": "Butterflies",
-    "year": "2018",
-    "poster": "https://image.tmdb.org/t/p/w342/7FfL2IFkVnwqK95mQVY3IYJK9kR.jpg",
-    "tmdb": "491303",
-    "rating": "6.9",
-    "votes": 124,
-    "pop": 1.1,
-    "genres": [
-     "Drama",
      "Comedy"
     ]
    },
@@ -1421,6 +1421,21 @@
     ]
    },
    {
+    "id": "tt4192740",
+    "type": "movie",
+    "name": "Lemonade",
+    "year": "2015",
+    "poster": "https://image.tmdb.org/t/p/w342/6MazYGwGlJ7zNQKTzh8Y30mpnwa.jpg",
+    "tmdb": "333886",
+    "rating": "6.9",
+    "votes": 110,
+    "pop": 1.1,
+    "genres": [
+     "Drama",
+     "Comedy"
+    ]
+   },
+   {
     "id": "tt4195278",
     "type": "movie",
     "name": "Telling Tales",
@@ -1443,21 +1458,6 @@
     "poster": "https://image.tmdb.org/t/p/w342/k91XbIdnDvzvg4RpwPh7mUz3VC7.jpg",
     "tmdb": "31401",
     "rating": "8.2",
-    "votes": 110,
-    "pop": 1.1,
-    "genres": [
-     "Drama",
-     "Comedy"
-    ]
-   },
-   {
-    "id": "tt4192740",
-    "type": "movie",
-    "name": "Lemonade",
-    "year": "2015",
-    "poster": "https://image.tmdb.org/t/p/w342/6MazYGwGlJ7zNQKTzh8Y30mpnwa.jpg",
-    "tmdb": "333886",
-    "rating": "6.9",
     "votes": 110,
     "pop": 1.1,
     "genres": [
@@ -1645,6 +1645,21 @@
     ]
    },
    {
+    "id": "tt0253779",
+    "type": "movie",
+    "name": "The Foster Brothers",
+    "year": "1976",
+    "poster": "https://image.tmdb.org/t/p/w342/ipoNH9bxL1Sr5dn4HmO5vXQ3Q6k.jpg",
+    "tmdb": "31405",
+    "rating": "8.0",
+    "votes": 131,
+    "pop": 1.6,
+    "genres": [
+     "Comedy",
+     "Family"
+    ]
+   },
+   {
     "id": "tt6316138",
     "type": "movie",
     "name": "Ayla: The Daughter of War",
@@ -1658,21 +1673,6 @@
      "Drama",
      "War",
      "History"
-    ]
-   },
-   {
-    "id": "tt0253779",
-    "type": "movie",
-    "name": "The Foster Brothers",
-    "year": "1976",
-    "poster": "https://image.tmdb.org/t/p/w342/ipoNH9bxL1Sr5dn4HmO5vXQ3Q6k.jpg",
-    "tmdb": "31405",
-    "rating": "8.0",
-    "votes": 131,
-    "pop": 1.6,
-    "genres": [
-     "Comedy",
-     "Family"
     ]
    },
    {
@@ -2123,7 +2123,7 @@
     "tmdb": "58897",
     "rating": "7.5",
     "votes": 102,
-    "pop": 3,
+    "pop": 3.9,
     "genres": [
      "Drama",
      "Crime"
@@ -2138,7 +2138,7 @@
     "tmdb": "69319",
     "rating": "7.5",
     "votes": 100,
-    "pop": 1.3,
+    "pop": 1.2,
     "genres": [
      "Comedy",
      "Crime",
@@ -2154,8 +2154,8 @@
     "poster": "https://image.tmdb.org/t/p/w342/95j83qOqH3Ivz4RYkaSjGT0VSNr.jpg",
     "tmdb": "265169",
     "rating": "7.5",
-    "votes": 666,
-    "pop": 2.1,
+    "votes": 667,
+    "pop": 2.6,
     "genres": [
      "Drama"
     ]
@@ -2183,7 +2183,7 @@
     "tmdb": "74879",
     "rating": "7.5",
     "votes": 585,
-    "pop": 3.3,
+    "pop": 3.2,
     "genres": [
      "Drama",
      "Crime"
@@ -2198,7 +2198,7 @@
     "tmdb": "148723",
     "rating": "7.5",
     "votes": 71,
-    "pop": 0.7,
+    "pop": 0.5,
     "genres": [
      "Comedy"
     ]
@@ -2229,7 +2229,7 @@
     "tmdb": "81549",
     "rating": "7.5",
     "votes": 175,
-    "pop": 1.1,
+    "pop": 0.9,
     "genres": [
      "Family",
      "Drama",
@@ -2246,7 +2246,7 @@
     "tmdb": "427008",
     "rating": "7.5",
     "votes": 217,
-    "pop": 2,
+    "pop": 2.2,
     "genres": [
      "War",
      "Drama"
@@ -2261,7 +2261,7 @@
     "tmdb": "124611",
     "rating": "7.4",
     "votes": 112,
-    "pop": 1.6,
+    "pop": 1.4,
     "genres": [
      "Drama",
      "Romance"
@@ -2276,7 +2276,7 @@
     "tmdb": "64433",
     "rating": "7.4",
     "votes": 141,
-    "pop": 1.2,
+    "pop": 0.9,
     "genres": [
      "Comedy",
      "Drama"
@@ -2291,7 +2291,7 @@
     "tmdb": "236317",
     "rating": "7.4",
     "votes": 62,
-    "pop": 1.2,
+    "pop": 1.3,
     "genres": [
      "Drama"
     ]
@@ -2319,7 +2319,7 @@
     "tmdb": "81708",
     "rating": "7.4",
     "votes": 78,
-    "pop": 1.1,
+    "pop": 1.2,
     "genres": [
      "Comedy",
      "Family",
@@ -2336,7 +2336,7 @@
     "tmdb": "13393",
     "rating": "7.4",
     "votes": 420,
-    "pop": 1.7,
+    "pop": 1.6,
     "genres": [
      "Drama"
     ]
@@ -2350,7 +2350,7 @@
     "tmdb": "44105",
     "rating": "7.4",
     "votes": 125,
-    "pop": 1.1,
+    "pop": 1,
     "genres": [
      "Drama"
     ]
@@ -2364,7 +2364,7 @@
     "tmdb": "29934",
     "rating": "7.3",
     "votes": 60,
-    "pop": 0.5,
+    "pop": 0.4,
     "genres": [
      "Drama"
     ]
@@ -2378,7 +2378,7 @@
     "tmdb": "219998",
     "rating": "7.3",
     "votes": 59,
-    "pop": 0.9,
+    "pop": 0.8,
     "genres": [
      "Family",
      "Drama",
@@ -2394,7 +2394,7 @@
     "tmdb": "12417",
     "rating": "7.3",
     "votes": 69,
-    "pop": 0.9,
+    "pop": 0.8,
     "genres": [
      "Drama"
     ]
@@ -4888,7 +4888,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/6VGJ281Lk2gbrTqZlegKqevzG7D.jpg",
     "tmdb": "87623",
     "rating": "7.8",
-    "votes": 744,
+    "votes": 745,
     "pop": 16.1,
     "genres": [
      "Drama"
@@ -4974,7 +4974,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/i4dD4K0udXVosxOa7wBXpkCKgP1.jpg",
     "tmdb": "110562",
     "rating": "8.2",
-    "votes": 321,
+    "votes": 322,
     "pop": 18.6,
     "genres": [
      "Drama"
@@ -5096,7 +5096,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/eO6C0NFLDpdnKnltEhKvkvUjIpk.jpg",
     "tmdb": "76530",
     "rating": "7.9",
-    "votes": 197,
+    "votes": 198,
     "pop": 8,
     "genres": [
      "Drama",
@@ -5218,7 +5218,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/jzBKRWBNFrkKSqxKW3iDF2lXj0l.jpg",
     "tmdb": "80411",
     "rating": "8.2",
-    "votes": 121,
+    "votes": 122,
     "pop": 14.4,
     "genres": [
      "Drama",
@@ -5426,6 +5426,23 @@
     ]
    },
    {
+    "id": "tt0421384",
+    "type": "series",
+    "name": "Valley of the Wolves",
+    "year": "2003",
+    "poster": "https://image.tmdb.org/t/p/w342/aGi8EuXsf5bbM4O59Uu0pucLcT.jpg",
+    "tmdb": "34587",
+    "rating": "7.2",
+    "votes": 87,
+    "pop": 31.2,
+    "genres": [
+     "Action & Adventure",
+     "Drama",
+     "War & Politics",
+     "Crime"
+    ]
+   },
+   {
     "id": "tt13238304",
     "type": "series",
     "name": "The Life and Movies of Erşan Kuneri",
@@ -5452,23 +5469,6 @@
     "genres": [
      "Drama",
      "Mystery",
-     "Crime"
-    ]
-   },
-   {
-    "id": "tt0421384",
-    "type": "series",
-    "name": "Valley of the Wolves",
-    "year": "2003",
-    "poster": "https://image.tmdb.org/t/p/w342/aGi8EuXsf5bbM4O59Uu0pucLcT.jpg",
-    "tmdb": "34587",
-    "rating": "7.2",
-    "votes": 87,
-    "pop": 31.2,
-    "genres": [
-     "Action & Adventure",
-     "Drama",
-     "War & Politics",
      "Crime"
     ]
    },
@@ -5594,6 +5594,20 @@
     ]
    },
    {
+    "id": "tt4787052",
+    "type": "series",
+    "name": "Love for Rent",
+    "year": "2015",
+    "poster": "https://image.tmdb.org/t/p/w342/xuarVMbyxXFRpuVScZadhjNtkBn.jpg",
+    "tmdb": "63549",
+    "rating": "7.5",
+    "votes": 71,
+    "pop": 13.9,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   {
     "id": "tt13323566",
     "type": "series",
     "name": "As the Crow Flies",
@@ -5605,20 +5619,6 @@
     "pop": 7.4,
     "genres": [
      "Drama"
-    ]
-   },
-   {
-    "id": "tt4787052",
-    "type": "series",
-    "name": "Love for Rent",
-    "year": "2015",
-    "poster": "https://image.tmdb.org/t/p/w342/xuarVMbyxXFRpuVScZadhjNtkBn.jpg",
-    "tmdb": "63549",
-    "rating": "7.5",
-    "votes": 70,
-    "pop": 13.9,
-    "genres": [
-     "Comedy"
     ]
    },
    {
@@ -5746,7 +5746,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/wkCIfkSUb71xjq0y8POOYHn1cll.jpg",
     "tmdb": "96305",
     "rating": "7.9",
-    "votes": 61,
+    "votes": 62,
     "pop": 16.7,
     "genres": [
      "Drama"
@@ -5784,6 +5784,21 @@
     ]
    },
    {
+    "id": "tt7115498",
+    "type": "series",
+    "name": "Full Moon",
+    "year": "2017",
+    "poster": "https://image.tmdb.org/t/p/w342/1ERDHzxQ3bYyxz3sjWd0yJlSBRq.jpg",
+    "tmdb": "73506",
+    "rating": "8.1",
+    "votes": 57,
+    "pop": 10.2,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   {
     "id": "tt2050064",
     "type": "series",
     "name": "North South",
@@ -5814,21 +5829,6 @@
     ]
    },
    {
-    "id": "tt7115498",
-    "type": "series",
-    "name": "Full Moon",
-    "year": "2017",
-    "poster": "https://image.tmdb.org/t/p/w342/1ERDHzxQ3bYyxz3sjWd0yJlSBRq.jpg",
-    "tmdb": "73506",
-    "rating": "8.1",
-    "votes": 56,
-    "pop": 10.2,
-    "genres": [
-     "Comedy",
-     "Drama"
-    ]
-   },
-   {
     "id": "tt6051216",
     "type": "series",
     "name": "Insider",
@@ -5836,7 +5836,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/yWoQNqdxkx1QnYbzPI2SikUdPzc.jpg",
     "tmdb": "68388",
     "rating": "7.8",
-    "votes": 54,
+    "votes": 55,
     "pop": 17.8,
     "genres": [
      "Action & Adventure",
@@ -5892,6 +5892,21 @@
     ]
    },
    {
+    "id": "tt5768632",
+    "type": "series",
+    "name": "Aşk Laftan Anlamaz",
+    "year": "2016",
+    "poster": "https://image.tmdb.org/t/p/w342/krSdiuUrsqka7FFtaqjxEqC0bE9.jpg",
+    "tmdb": "67570",
+    "rating": "8.5",
+    "votes": 52,
+    "pop": 8.2,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   {
     "id": "tt7224504",
     "type": "series",
     "name": "Tales of Innocence",
@@ -5902,21 +5917,6 @@
     "votes": 51,
     "pop": 8.7,
     "genres": [
-     "Drama"
-    ]
-   },
-   {
-    "id": "tt5768632",
-    "type": "series",
-    "name": "Aşk Laftan Anlamaz",
-    "year": "2016",
-    "poster": "https://image.tmdb.org/t/p/w342/krSdiuUrsqka7FFtaqjxEqC0bE9.jpg",
-    "tmdb": "67570",
-    "rating": "8.6",
-    "votes": 51,
-    "pop": 8.2,
-    "genres": [
-     "Comedy",
      "Drama"
     ]
    },
@@ -5964,6 +5964,20 @@
     ]
    },
    {
+    "id": "tt4900982",
+    "type": "series",
+    "name": "Çilek Kokusu",
+    "year": "2015",
+    "poster": "https://image.tmdb.org/t/p/w342/9IYjaLj4auiZO3iF5ChmjljCplT.jpg",
+    "tmdb": "69322",
+    "rating": "7.9",
+    "votes": 48,
+    "pop": 8.6,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   {
     "id": "tt6162588",
     "type": "series",
     "name": "Brave and Beautiful",
@@ -5975,6 +5989,22 @@
     "pop": 7,
     "genres": [
      "Drama"
+    ]
+   },
+   {
+    "id": "tt35069642",
+    "type": "series",
+    "name": "Eşref Rüya",
+    "year": "2025",
+    "poster": "https://image.tmdb.org/t/p/w342/wwwKL2Pq3JZdI52wIYqjAdUF8fx.jpg",
+    "tmdb": "283123",
+    "rating": "6.9",
+    "votes": 47,
+    "pop": 38.5,
+    "genres": [
+     "Drama",
+     "Action & Adventure",
+     "Crime"
     ]
    },
    {
@@ -5993,20 +6023,6 @@
     ]
    },
    {
-    "id": "tt4900982",
-    "type": "series",
-    "name": "Çilek Kokusu",
-    "year": "2015",
-    "poster": "https://image.tmdb.org/t/p/w342/9IYjaLj4auiZO3iF5ChmjljCplT.jpg",
-    "tmdb": "69322",
-    "rating": "7.9",
-    "votes": 47,
-    "pop": 8.6,
-    "genres": [
-     "Comedy"
-    ]
-   },
-   {
     "id": "tt3150586",
     "type": "series",
     "name": "Medcezir",
@@ -6020,22 +6036,6 @@
      "Comedy",
      "Drama",
      "Family"
-    ]
-   },
-   {
-    "id": "tt35069642",
-    "type": "series",
-    "name": "Eşref Rüya",
-    "year": "2025",
-    "poster": "https://image.tmdb.org/t/p/w342/wwwKL2Pq3JZdI52wIYqjAdUF8fx.jpg",
-    "tmdb": "283123",
-    "rating": "6.9",
-    "votes": 47,
-    "pop": 38.5,
-    "genres": [
-     "Drama",
-     "Action & Adventure",
-     "Crime"
     ]
    },
    {
@@ -6123,10 +6123,27 @@
     "poster": "https://image.tmdb.org/t/p/w342/gLIgB9hWc14ffEnH7MLV9V2E1OP.jpg",
     "tmdb": "105052",
     "rating": "8.0",
-    "votes": 43,
+    "votes": 44,
     "pop": 5,
     "genres": [
      "Comedy"
+    ]
+   },
+   {
+    "id": "tt1018501",
+    "type": "series",
+    "name": "Valley of the Wolves: Ambush",
+    "year": "2007",
+    "poster": "https://image.tmdb.org/t/p/w342/Y34iKiIIZmJXrkyyBQVsqKsvbj.jpg",
+    "tmdb": "49071",
+    "rating": "5.8",
+    "votes": 43,
+    "pop": 35,
+    "genres": [
+     "Drama",
+     "War & Politics",
+     "Action & Adventure",
+     "Crime"
     ]
    },
    {
@@ -6155,23 +6172,6 @@
     "pop": 8.3,
     "genres": [
      "Drama"
-    ]
-   },
-   {
-    "id": "tt1018501",
-    "type": "series",
-    "name": "Valley of the Wolves: Ambush",
-    "year": "2007",
-    "poster": "https://image.tmdb.org/t/p/w342/Y34iKiIIZmJXrkyyBQVsqKsvbj.jpg",
-    "tmdb": "49071",
-    "rating": "5.8",
-    "votes": 43,
-    "pop": 35,
-    "genres": [
-     "Drama",
-     "War & Politics",
-     "Action & Adventure",
-     "Crime"
     ]
    },
    {
@@ -6312,21 +6312,6 @@
     ]
    },
    {
-    "id": "tt19079130",
-    "type": "series",
-    "name": "El-Turk",
-    "year": "2025",
-    "poster": "https://image.tmdb.org/t/p/w342/sUJ6hzDvznBJDrfHMuQm8Qm183F.jpg",
-    "tmdb": "220377",
-    "rating": "7.5",
-    "votes": 36,
-    "pop": 5.9,
-    "genres": [
-     "Action & Adventure",
-     "Drama"
-    ]
-   },
-   {
     "id": "tt13562418",
     "type": "series",
     "name": "The Shadow Team",
@@ -6340,6 +6325,21 @@
      "War & Politics",
      "Drama",
      "Action & Adventure"
+    ]
+   },
+   {
+    "id": "tt19079130",
+    "type": "series",
+    "name": "El-Turk",
+    "year": "2025",
+    "poster": "https://image.tmdb.org/t/p/w342/sUJ6hzDvznBJDrfHMuQm8Qm183F.jpg",
+    "tmdb": "220377",
+    "rating": "7.5",
+    "votes": 36,
+    "pop": 5.9,
+    "genres": [
+     "Action & Adventure",
+     "Drama"
     ]
    }
   ],
@@ -6358,6 +6358,21 @@
      "Comedy",
      "Drama",
      "Family"
+    ]
+   },
+   {
+    "id": "tt47723123",
+    "type": "series",
+    "name": "Eshref Tek",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w342/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+    "tmdb": "337372",
+    "rating": "9.2",
+    "votes": 30,
+    "pop": 1959.3,
+    "genres": [
+     "Action & Adventure",
+     "Crime"
     ]
    },
    {
@@ -6485,8 +6500,8 @@
     "year": "2016",
     "poster": "https://image.tmdb.org/t/p/w342/krSdiuUrsqka7FFtaqjxEqC0bE9.jpg",
     "tmdb": "67570",
-    "rating": "8.6",
-    "votes": 51,
+    "rating": "8.5",
+    "votes": 52,
     "pop": 8.2,
     "genres": [
      "Comedy",
@@ -6540,21 +6555,6 @@
     ]
    },
    {
-    "id": "tt21105088",
-    "type": "series",
-    "name": "Yalı Çapkını",
-    "year": "2022",
-    "poster": "https://image.tmdb.org/t/p/w342/cgf5R2XrfRQGp2sTu3cncbnFxRy.jpg",
-    "tmdb": "210865",
-    "rating": "8.4",
-    "votes": 147,
-    "pop": 35.1,
-    "genres": [
-     "Family",
-     "Drama"
-    ]
-   },
-   {
     "id": "tt6132758",
     "type": "series",
     "name": "Mother",
@@ -6564,6 +6564,21 @@
     "rating": "8.4",
     "votes": 80,
     "pop": 11.9,
+    "genres": [
+     "Family",
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt21105088",
+    "type": "series",
+    "name": "Yalı Çapkını",
+    "year": "2022",
+    "poster": "https://image.tmdb.org/t/p/w342/cgf5R2XrfRQGp2sTu3cncbnFxRy.jpg",
+    "tmdb": "210865",
+    "rating": "8.4",
+    "votes": 147,
+    "pop": 35.1,
     "genres": [
      "Family",
      "Drama"
@@ -6700,7 +6715,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/jzBKRWBNFrkKSqxKW3iDF2lXj0l.jpg",
     "tmdb": "80411",
     "rating": "8.2",
-    "votes": 121,
+    "votes": 122,
     "pop": 14.4,
     "genres": [
      "Drama",
@@ -6735,21 +6750,6 @@
     "pop": 5,
     "genres": [
      "Drama"
-    ]
-   },
-   {
-    "id": "tt0299268",
-    "type": "series",
-    "name": "Our People",
-    "year": "1989",
-    "poster": "https://image.tmdb.org/t/p/w342/3Px2e9XgpOhhofAUUT9NRmrARvq.jpg",
-    "tmdb": "49546",
-    "rating": "8.0",
-    "votes": 31,
-    "pop": 33.3,
-    "genres": [
-     "Family",
-     "Comedy"
     ]
    },
    {
@@ -6789,7 +6789,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/i4dD4K0udXVosxOa7wBXpkCKgP1.jpg",
     "tmdb": "110562",
     "rating": "8.2",
-    "votes": 321,
+    "votes": 322,
     "pop": 18.6,
     "genres": [
      "Drama"
@@ -6810,21 +6810,6 @@
     ]
    },
    {
-    "id": "tt7115498",
-    "type": "series",
-    "name": "Full Moon",
-    "year": "2017",
-    "poster": "https://image.tmdb.org/t/p/w342/1ERDHzxQ3bYyxz3sjWd0yJlSBRq.jpg",
-    "tmdb": "73506",
-    "rating": "8.1",
-    "votes": 56,
-    "pop": 10.2,
-    "genres": [
-     "Comedy",
-     "Drama"
-    ]
-   },
-   {
     "id": "tt29258720",
     "type": "series",
     "name": "Boundless Love",
@@ -6841,18 +6826,18 @@
     ]
    },
    {
-    "id": "tt1848220",
+    "id": "tt7115498",
     "type": "series",
-    "name": "Magnificent Century",
-    "year": "2011",
-    "poster": "https://image.tmdb.org/t/p/w342/UDvmQWnmIr9U6ZRB1k9ULXBow3.jpg",
-    "tmdb": "34899",
+    "name": "Full Moon",
+    "year": "2017",
+    "poster": "https://image.tmdb.org/t/p/w342/1ERDHzxQ3bYyxz3sjWd0yJlSBRq.jpg",
+    "tmdb": "73506",
     "rating": "8.1",
-    "votes": 826,
-    "pop": 44.8,
+    "votes": 57,
+    "pop": 10.2,
     "genres": [
-     "Drama",
-     "Action & Adventure"
+     "Comedy",
+     "Drama"
     ]
    },
    {
@@ -6882,6 +6867,21 @@
     "genres": [
      "Family",
      "Drama"
+    ]
+   },
+   {
+    "id": "tt1848220",
+    "type": "series",
+    "name": "Magnificent Century",
+    "year": "2011",
+    "poster": "https://image.tmdb.org/t/p/w342/UDvmQWnmIr9U6ZRB1k9ULXBow3.jpg",
+    "tmdb": "34899",
+    "rating": "8.1",
+    "votes": 826,
+    "pop": 44.8,
+    "genres": [
+     "Drama",
+     "Action & Adventure"
     ]
    },
    {
@@ -6962,6 +6962,21 @@
     ]
    },
    {
+    "id": "tt0299268",
+    "type": "series",
+    "name": "Our People",
+    "year": "1989",
+    "poster": "https://image.tmdb.org/t/p/w342/3Px2e9XgpOhhofAUUT9NRmrARvq.jpg",
+    "tmdb": "49546",
+    "rating": "8.0",
+    "votes": 31,
+    "pop": 33.3,
+    "genres": [
+     "Family",
+     "Comedy"
+    ]
+   },
+   {
     "id": "tt0302199",
     "type": "series",
     "name": "Sweet Life",
@@ -6973,22 +6988,6 @@
     "pop": 16.4,
     "genres": [
      "Family",
-     "Comedy"
-    ]
-   },
-   {
-    "id": "tt7226940",
-    "type": "series",
-    "name": "Our Story",
-    "year": "2017",
-    "poster": "https://image.tmdb.org/t/p/w342/wBIJQ5D2cKuFggEeljt9zSYAWd4.jpg",
-    "tmdb": "73933",
-    "rating": "7.9",
-    "votes": 32,
-    "pop": 11,
-    "genres": [
-     "Family",
-     "Drama",
      "Comedy"
     ]
    },
@@ -7076,7 +7075,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/gLIgB9hWc14ffEnH7MLV9V2E1OP.jpg",
     "tmdb": "105052",
     "rating": "8.0",
-    "votes": 43,
+    "votes": 44,
     "pop": 5,
     "genres": [
      "Comedy"
@@ -7150,7 +7149,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/9IYjaLj4auiZO3iF5ChmjljCplT.jpg",
     "tmdb": "69322",
     "rating": "7.9",
-    "votes": 47,
+    "votes": 48,
     "pop": 8.6,
     "genres": [
      "Comedy"
@@ -7178,7 +7177,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/wkCIfkSUb71xjq0y8POOYHn1cll.jpg",
     "tmdb": "96305",
     "rating": "7.9",
-    "votes": 61,
+    "votes": 62,
     "pop": 16.7,
     "genres": [
      "Drama"
@@ -7207,11 +7206,26 @@
     "poster": "https://image.tmdb.org/t/p/w342/eO6C0NFLDpdnKnltEhKvkvUjIpk.jpg",
     "tmdb": "76530",
     "rating": "7.9",
-    "votes": 197,
+    "votes": 198,
     "pop": 8,
     "genres": [
      "Drama",
      "Action & Adventure"
+    ]
+   },
+   {
+    "id": "tt6543986",
+    "type": "series",
+    "name": "Sıfır Bir",
+    "year": "2016",
+    "poster": "https://image.tmdb.org/t/p/w342/ctqW76RtS9FOayjruXmRccAw7SU.jpg",
+    "tmdb": "75050",
+    "rating": "7.9",
+    "votes": 25,
+    "pop": 34.5,
+    "genres": [
+     "Action & Adventure",
+     "Crime"
     ]
    },
    {
@@ -7226,20 +7240,6 @@
     "pop": 10,
     "genres": [
      "Comedy"
-    ]
-   },
-   {
-    "id": "tt8961058",
-    "type": "series",
-    "name": "My Little Girl",
-    "year": "2018",
-    "poster": "https://image.tmdb.org/t/p/w342/8YfCSLOOQ8Me6y5CnTQfNsdz0ax.jpg",
-    "tmdb": "82369",
-    "rating": "7.9",
-    "votes": 227,
-    "pop": 9.2,
-    "genres": [
-     "Drama"
     ]
    }
   ],
@@ -7276,6 +7276,21 @@
     ]
    },
    {
+    "id": "tt0299268",
+    "type": "series",
+    "name": "Our People",
+    "year": "1989",
+    "poster": "https://image.tmdb.org/t/p/w342/3Px2e9XgpOhhofAUUT9NRmrARvq.jpg",
+    "tmdb": "49546",
+    "rating": "8.0",
+    "votes": 31,
+    "pop": 33.3,
+    "genres": [
+     "Family",
+     "Comedy"
+    ]
+   },
+   {
     "id": "tt0287285",
     "type": "series",
     "name": "Yılan Hikayesi",
@@ -7289,21 +7304,6 @@
      "Crime",
      "Comedy",
      "Drama"
-    ]
-   },
-   {
-    "id": "tt0299268",
-    "type": "series",
-    "name": "Our People",
-    "year": "1989",
-    "poster": "https://image.tmdb.org/t/p/w342/3Px2e9XgpOhhofAUUT9NRmrARvq.jpg",
-    "tmdb": "49546",
-    "rating": "8.0",
-    "votes": 31,
-    "pop": 33.3,
-    "genres": [
-     "Family",
-     "Comedy"
     ]
    },
    {
@@ -8143,12 +8143,12 @@
    {
     "id": "tt47723123",
     "type": "series",
-    "name": "Esref Tek",
+    "name": "Eshref Tek",
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
     "tmdb": "337372",
-    "rating": "9.0",
-    "votes": 24,
+    "rating": "9.2",
+    "votes": 30,
     "pop": 1959.3,
     "genres": [
      "Action & Adventure",
@@ -9021,8 +9021,8 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
     "tmdb": "309328",
-    "rating": "8.3",
-    "votes": 15,
+    "rating": "8.4",
+    "votes": 16,
     "pop": 32.7,
     "genres": [
      "Drama",

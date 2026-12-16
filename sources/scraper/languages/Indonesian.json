@@ -245,7 +245,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/zxcMdx0w5Zmg8yZuuiS7CJ8vOea.jpg",
     "tmdb": "1393326",
     "rating": "6.8",
-    "votes": 133,
+    "votes": 135,
     "pop": 7.3,
     "genres": [
      "Horror",
@@ -1453,6 +1453,21 @@
     ]
    },
    {
+    "id": "tt33479841",
+    "type": "movie",
+    "name": "A Woman Called Mother",
+    "year": "2025",
+    "poster": "https://image.tmdb.org/t/p/w342/ojWSVt7O92ZLtEUyQs8u5pRI40b.jpg",
+    "tmdb": "1374462",
+    "rating": "6.4",
+    "votes": 21,
+    "pop": 1.6,
+    "genres": [
+     "Horror",
+     "Drama"
+    ]
+   },
+   {
     "id": "tt27641085",
     "type": "movie",
     "name": "Sijjin",
@@ -1509,21 +1524,6 @@
     "pop": 0.7,
     "genres": [
      "Horror"
-    ]
-   },
-   {
-    "id": "tt33479841",
-    "type": "movie",
-    "name": "A Woman Called Mother",
-    "year": "2025",
-    "poster": "https://image.tmdb.org/t/p/w342/ojWSVt7O92ZLtEUyQs8u5pRI40b.jpg",
-    "tmdb": "1374462",
-    "rating": "6.5",
-    "votes": 20,
-    "pop": 1.6,
-    "genres": [
-     "Horror",
-     "Drama"
     ]
    },
    {
@@ -1734,21 +1734,6 @@
     ]
    },
    {
-    "id": "tt9000310",
-    "type": "movie",
-    "name": "Ghost in the Cell",
-    "year": "2026",
-    "poster": "https://image.tmdb.org/t/p/w342/zxcMdx0w5Zmg8yZuuiS7CJ8vOea.jpg",
-    "tmdb": "1393326",
-    "rating": "6.8",
-    "votes": 133,
-    "pop": 7.3,
-    "genres": [
-     "Horror",
-     "Comedy"
-    ]
-   },
-   {
     "id": "tt15528292",
     "type": "movie",
     "name": "The Big 4",
@@ -1763,6 +1748,21 @@
      "Comedy",
      "Crime",
      "Thriller"
+    ]
+   },
+   {
+    "id": "tt9000310",
+    "type": "movie",
+    "name": "Ghost in the Cell",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w342/zxcMdx0w5Zmg8yZuuiS7CJ8vOea.jpg",
+    "tmdb": "1393326",
+    "rating": "6.8",
+    "votes": 135,
+    "pop": 7.3,
+    "genres": [
+     "Horror",
+     "Comedy"
     ]
    },
    {
@@ -3081,8 +3081,8 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/jIreaa4RpdfLvABR1yjLN5nCD6m.jpg",
     "tmdb": "1732866",
-    "rating": "7.8",
-    "votes": 8,
+    "rating": "8.9",
+    "votes": 7,
     "pop": 14.9,
     "genres": [
      "Adventure",
@@ -4697,7 +4697,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/zxcMdx0w5Zmg8yZuuiS7CJ8vOea.jpg",
     "tmdb": "1393326",
     "rating": "6.8",
-    "votes": 133,
+    "votes": 135,
     "pop": 7.3,
     "genres": [
      "Horror",

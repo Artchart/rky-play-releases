@@ -10,7 +10,7 @@
     "tmdb": "19404",
     "rating": "8.5",
     "votes": 4660,
-    "pop": 8.5,
+    "pop": 8.1,
     "genres": [
      "Comedy",
      "Drama",
@@ -26,7 +26,7 @@
     "tmdb": "20453",
     "rating": "8.0",
     "votes": 2955,
-    "pop": 10.3,
+    "pop": 10.7,
     "genres": [
      "Drama",
      "Comedy"
@@ -41,7 +41,7 @@
     "tmdb": "26022",
     "rating": "8.0",
     "votes": 1552,
-    "pop": 4.8,
+    "pop": 4.3,
     "genres": [
      "Drama",
      "Romance"
@@ -56,7 +56,7 @@
     "tmdb": "7508",
     "rating": "8.0",
     "votes": 1472,
-    "pop": 6.3,
+    "pop": 5.8,
     "genres": [
      "Drama"
     ]
@@ -70,7 +70,7 @@
     "tmdb": "360814",
     "rating": "7.9",
     "votes": 1275,
-    "pop": 6.7,
+    "pop": 6.9,
     "genres": [
      "Drama",
      "Family",
@@ -85,8 +85,8 @@
     "poster": "https://image.tmdb.org/t/p/w342/z2x2Y4tncefsIU7h82gmUM5vnBJ.jpg",
     "tmdb": "297222",
     "rating": "7.7",
-    "votes": 1261,
-    "pop": 5.2,
+    "votes": 1262,
+    "pop": 5,
     "genres": [
      "Comedy",
      "Drama",
@@ -102,7 +102,7 @@
     "tmdb": "191714",
     "rating": "7.4",
     "votes": 883,
-    "pop": 3,
+    "pop": 2.9,
     "genres": [
      "Drama",
      "Romance"
@@ -117,7 +117,7 @@
     "tmdb": "19666",
     "rating": "7.3",
     "votes": 694,
-    "pop": 3.1,
+    "pop": 3,
     "genres": [
      "Adventure",
      "Drama",
@@ -132,8 +132,8 @@
     "poster": "https://image.tmdb.org/t/p/w342/cAtK4YBeVxObK9mZqQfNaVWAFAM.jpg",
     "tmdb": "534780",
     "rating": "7.6",
-    "votes": 686,
-    "pop": 3.8,
+    "votes": 687,
+    "pop": 3.3,
     "genres": [
      "Crime",
      "Mystery",
@@ -150,7 +150,7 @@
     "tmdb": "10757",
     "rating": "7.7",
     "votes": 658,
-    "pop": 6.1,
+    "pop": 5.9,
     "genres": [
      "Comedy",
      "Drama"
@@ -165,7 +165,7 @@
     "tmdb": "348892",
     "rating": "7.8",
     "votes": 600,
-    "pop": 2.7,
+    "pop": 2.8,
     "genres": [
      "Music",
      "Drama"
@@ -180,7 +180,7 @@
     "tmdb": "1160018",
     "rating": "7.2",
     "votes": 569,
-    "pop": 4.6,
+    "pop": 4.4,
     "genres": [
      "Action",
      "Crime",
@@ -196,7 +196,7 @@
     "tmdb": "7913",
     "rating": "7.1",
     "votes": 549,
-    "pop": 2.6,
+    "pop": 2.3,
     "genres": [
      "Comedy",
      "Drama",
@@ -213,7 +213,7 @@
     "tmdb": "352173",
     "rating": "7.6",
     "votes": 544,
-    "pop": 3.6,
+    "pop": 3,
     "genres": [
      "Crime",
      "Thriller"
@@ -228,7 +228,7 @@
     "tmdb": "554600",
     "rating": "7.1",
     "votes": 515,
-    "pop": 2.8,
+    "pop": 2.5,
     "genres": [
      "Action",
      "Drama",
@@ -244,7 +244,7 @@
     "tmdb": "14070",
     "rating": "7.0",
     "votes": 490,
-    "pop": 3.1,
+    "pop": 3,
     "genres": [
      "Action",
      "Romance",
@@ -260,7 +260,7 @@
     "tmdb": "117691",
     "rating": "7.1",
     "votes": 480,
-    "pop": 3.1,
+    "pop": 2.8,
     "genres": [
      "Action",
      "Thriller",
@@ -276,7 +276,7 @@
     "tmdb": "4254",
     "rating": "7.5",
     "votes": 479,
-    "pop": 2.7,
+    "pop": 2.5,
     "genres": [
      "Comedy",
      "Drama",
@@ -292,7 +292,7 @@
     "tmdb": "11854",
     "rating": "7.5",
     "votes": 468,
-    "pop": 3.6,
+    "pop": 3.3,
     "genres": [
      "Romance",
      "Drama",
@@ -567,7 +567,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/pYgPu6hhOr61knwbestTx4vSdMb.jpg",
     "tmdb": "370665",
     "rating": "6.5",
-    "votes": 367,
+    "votes": 366,
     "pop": 2,
     "genres": [
      "Crime",
@@ -1426,6 +1426,22 @@
     ]
    },
    {
+    "id": "tt0265343",
+    "type": "movie",
+    "name": "Monsoon Wedding",
+    "year": "2001",
+    "poster": "https://image.tmdb.org/t/p/w342/vCwkv7tYFem0tQ9Duoq2MX7T7Zd.jpg",
+    "tmdb": "480",
+    "rating": "6.8",
+    "votes": 233,
+    "pop": 2.2,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   {
     "id": "tt13751694",
     "type": "movie",
     "name": "Animal",
@@ -1453,22 +1469,6 @@
     "pop": 1.7,
     "genres": [
      "Drama"
-    ]
-   },
-   {
-    "id": "tt0265343",
-    "type": "movie",
-    "name": "Monsoon Wedding",
-    "year": "2001",
-    "poster": "https://image.tmdb.org/t/p/w342/vCwkv7tYFem0tQ9Duoq2MX7T7Zd.jpg",
-    "tmdb": "480",
-    "rating": "6.8",
-    "votes": 233,
-    "pop": 2.2,
-    "genres": [
-     "Comedy",
-     "Drama",
-     "Romance"
     ]
    },
    {
@@ -1558,7 +1558,7 @@
     "tmdb": "19404",
     "rating": "8.5",
     "votes": 4660,
-    "pop": 8.5,
+    "pop": 8.1,
     "genres": [
      "Comedy",
      "Drama",
@@ -1574,7 +1574,7 @@
     "tmdb": "1029827",
     "rating": "8.0",
     "votes": 142,
-    "pop": 8.8,
+    "pop": 8.7,
     "genres": [
      "Thriller",
      "Drama",
@@ -1590,7 +1590,7 @@
     "tmdb": "26022",
     "rating": "8.0",
     "votes": 1552,
-    "pop": 4.8,
+    "pop": 4.3,
     "genres": [
      "Drama",
      "Romance"
@@ -1605,7 +1605,7 @@
     "tmdb": "20453",
     "rating": "8.0",
     "votes": 2955,
-    "pop": 10.3,
+    "pop": 10.7,
     "genres": [
      "Drama",
      "Comedy"
@@ -1620,7 +1620,7 @@
     "tmdb": "7508",
     "rating": "8.0",
     "votes": 1472,
-    "pop": 6.3,
+    "pop": 5.8,
     "genres": [
      "Drama"
     ]
@@ -1634,7 +1634,7 @@
     "tmdb": "1163258",
     "rating": "8.0",
     "votes": 317,
-    "pop": 5.8,
+    "pop": 6.2,
     "genres": [
      "Drama"
     ]
@@ -1648,7 +1648,7 @@
     "tmdb": "381418",
     "rating": "7.9",
     "votes": 154,
-    "pop": 1.6,
+    "pop": 1.4,
     "genres": [
      "Drama",
      "Romance"
@@ -1663,7 +1663,7 @@
     "tmdb": "360814",
     "rating": "7.9",
     "votes": 1275,
-    "pop": 6.7,
+    "pop": 6.9,
     "genres": [
      "Drama",
      "Family",
@@ -1679,7 +1679,7 @@
     "tmdb": "1163194",
     "rating": "7.8",
     "votes": 203,
-    "pop": 2.5,
+    "pop": 2,
     "genres": [
      "Comedy",
      "Drama",
@@ -1695,7 +1695,7 @@
     "tmdb": "348892",
     "rating": "7.8",
     "votes": 600,
-    "pop": 2.7,
+    "pop": 2.8,
     "genres": [
      "Music",
      "Drama"
@@ -1710,7 +1710,7 @@
     "tmdb": "613446",
     "rating": "7.8",
     "votes": 85,
-    "pop": 1,
+    "pop": 1.1,
     "genres": [
      "Romance",
      "Drama",
@@ -1726,7 +1726,7 @@
     "tmdb": "524288",
     "rating": "7.7",
     "votes": 264,
-    "pop": 1,
+    "pop": 1.2,
     "tags": [
      "documentary"
     ],
@@ -1743,7 +1743,7 @@
     "tmdb": "1227739",
     "rating": "7.7",
     "votes": 79,
-    "pop": 2.1,
+    "pop": 1.9,
     "genres": [
      "Drama"
     ]
@@ -1757,7 +1757,7 @@
     "tmdb": "297222",
     "rating": "7.7",
     "votes": 1261,
-    "pop": 5.2,
+    "pop": 5,
     "genres": [
      "Comedy",
      "Drama",
@@ -1773,7 +1773,7 @@
     "tmdb": "596650",
     "rating": "7.7",
     "votes": 212,
-    "pop": 2,
+    "pop": 1.6,
     "genres": [
      "Romance",
      "Comedy",
@@ -1789,7 +1789,7 @@
     "tmdb": "31977",
     "rating": "7.7",
     "votes": 252,
-    "pop": 1.4,
+    "pop": 1.2,
     "genres": [
      "Drama"
     ]
@@ -1803,7 +1803,7 @@
     "tmdb": "10757",
     "rating": "7.7",
     "votes": 658,
-    "pop": 6.1,
+    "pop": 5.9,
     "genres": [
      "Comedy",
      "Drama"
@@ -1831,8 +1831,8 @@
     "poster": "https://image.tmdb.org/t/p/w342/hKO9O715wYxjkQSEv47giCYcyO8.jpg",
     "tmdb": "61202",
     "rating": "7.6",
-    "votes": 459,
-    "pop": 3.2,
+    "votes": 460,
+    "pop": 3,
     "genres": [
      "Drama",
      "Comedy",
@@ -2170,7 +2170,7 @@
     "tmdb": "664332",
     "rating": "7.4",
     "votes": 208,
-    "pop": 2.3,
+    "pop": 2,
     "genres": [
      "Crime",
      "Drama"
@@ -2185,7 +2185,7 @@
     "tmdb": "191714",
     "rating": "7.4",
     "votes": 883,
-    "pop": 3,
+    "pop": 2.9,
     "genres": [
      "Drama",
      "Romance"
@@ -2215,7 +2215,7 @@
     "tmdb": "96398",
     "rating": "7.4",
     "votes": 161,
-    "pop": 0.6,
+    "pop": 0.7,
     "genres": [
      "Crime",
      "Drama"
@@ -2230,7 +2230,7 @@
     "tmdb": "1383072",
     "rating": "7.4",
     "votes": 64,
-    "pop": 3.5,
+    "pop": 3.2,
     "tags": [
      "animation"
     ],
@@ -2250,7 +2250,7 @@
     "tmdb": "41252",
     "rating": "7.4",
     "votes": 51,
-    "pop": 1.3,
+    "pop": 1.2,
     "genres": [
      "Drama",
      "Romance"
@@ -2265,7 +2265,7 @@
     "tmdb": "353898",
     "rating": "7.4",
     "votes": 86,
-    "pop": 1,
+    "pop": 0.9,
     "genres": [
      "Drama"
     ]
@@ -2279,7 +2279,7 @@
     "tmdb": "15774",
     "rating": "7.4",
     "votes": 425,
-    "pop": 2.5,
+    "pop": 2.1,
     "genres": [
      "Drama"
     ]
@@ -2308,7 +2308,7 @@
     "tmdb": "15412",
     "rating": "7.4",
     "votes": 132,
-    "pop": 1.4,
+    "pop": 1.2,
     "genres": [
      "Comedy"
     ]
@@ -2322,7 +2322,7 @@
     "tmdb": "397365",
     "rating": "7.4",
     "votes": 97,
-    "pop": 0.9,
+    "pop": 0.8,
     "genres": [
      "Thriller",
      "Drama"
@@ -2336,8 +2336,8 @@
     "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
     "tmdb": "656908",
     "rating": "7.4",
-    "votes": 94,
-    "pop": 51.9,
+    "votes": 95,
+    "pop": 51.4,
     "genres": [
      "Action",
      "Adventure",
@@ -2354,7 +2354,7 @@
     "tmdb": "460713",
     "rating": "7.4",
     "votes": 72,
-    "pop": 0.9,
+    "pop": 1,
     "genres": [
      "Comedy",
      "Family",
@@ -2370,7 +2370,7 @@
     "tmdb": "128206",
     "rating": "7.4",
     "votes": 83,
-    "pop": 0.5,
+    "pop": 0.7,
     "genres": [
      "Drama",
      "Crime"
@@ -2385,7 +2385,7 @@
     "tmdb": "41518",
     "rating": "7.4",
     "votes": 137,
-    "pop": 1.4,
+    "pop": 1.2,
     "genres": [
      "Drama",
      "Romance"
@@ -2415,7 +2415,7 @@
     "tmdb": "247645",
     "rating": "7.3",
     "votes": 333,
-    "pop": 1.1,
+    "pop": 1.2,
     "genres": [
      "Comedy",
      "Drama"
@@ -2430,7 +2430,7 @@
     "tmdb": "79464",
     "rating": "7.3",
     "votes": 253,
-    "pop": 3.1,
+    "pop": 3.3,
     "genres": [
      "Drama",
      "Music",
@@ -3406,6 +3406,19 @@
   ],
   "new": [
    {
+    "id": "tt50941106",
+    "type": "movie",
+    "name": "Shyam Sharan Me Aaja Re",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w342/jhve9JVugGBmhDDbMbx3B1uXL7I.jpg",
+    "tmdb": "1881364",
+    "pop": 0,
+    "genres": [
+     "Drama",
+     "Family"
+    ]
+   },
+   {
     "id": "tt50841777",
     "type": "movie",
     "name": "Ghar No.666",
@@ -3418,6 +3431,18 @@
      "Horror",
      "Mystery",
      "Thriller"
+    ]
+   },
+   {
+    "id": "tt41024763",
+    "type": "movie",
+    "name": "Devi Vigyanam",
+    "year": "2026",
+    "poster": "https://image.tmdb.org/t/p/w342/wNDYzHph6UonODIY7OdHYa0ddjg.jpg",
+    "tmdb": "1861533",
+    "pop": 0.6,
+    "genres": [
+     "Drama"
     ]
    },
    {
@@ -3760,7 +3785,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
     "tmdb": "656908",
     "rating": "7.4",
-    "votes": 94,
+    "votes": 95,
     "pop": 51.4,
     "genres": [
      "Action",
@@ -4007,7 +4032,7 @@
     "type": "movie",
     "name": "Prahaar: The Untold Story of Ujjwal Nikam",
     "year": "2026",
-    "poster": "https://image.tmdb.org/t/p/w342/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/xDmIlymL7XAmWQGlhppFlYhYGD8.jpg",
     "tmdb": "1081010",
     "rating": "9.0",
     "votes": 6,
@@ -7737,7 +7762,7 @@
     "tmdb": "60550",
     "rating": "8.7",
     "votes": 31,
-    "pop": 22.5,
+    "pop": 21.3,
     "genres": [
      "Drama",
      "Family"
@@ -7752,7 +7777,7 @@
     "tmdb": "138211",
     "rating": "8.4",
     "votes": 32,
-    "pop": 4.6,
+    "pop": 4.4,
     "genres": [
      "Drama"
     ]
@@ -7781,7 +7806,7 @@
     "tmdb": "1990",
     "rating": "8.3",
     "votes": 39,
-    "pop": 9.4,
+    "pop": 8.8,
     "genres": [
      "Drama",
      "Action & Adventure",
@@ -7797,7 +7822,7 @@
     "tmdb": "101352",
     "rating": "8.2",
     "votes": 172,
-    "pop": 31.6,
+    "pop": 28.4,
     "genres": [
      "Comedy",
      "Drama"
@@ -7812,7 +7837,7 @@
     "tmdb": "100612",
     "rating": "8.2",
     "votes": 73,
-    "pop": 6.9,
+    "pop": 6.4,
     "genres": [
      "Mystery",
      "Drama",
@@ -7828,7 +7853,7 @@
     "tmdb": "138396",
     "rating": "8.1",
     "votes": 28,
-    "pop": 2.7,
+    "pop": 2.9,
     "genres": [
      "Action & Adventure",
      "Crime",
@@ -7844,7 +7869,7 @@
     "tmdb": "213895",
     "rating": "8.1",
     "votes": 95,
-    "pop": 4.8,
+    "pop": 4.7,
     "genres": [
      "Drama"
     ]
@@ -7858,7 +7883,7 @@
     "tmdb": "300894",
     "rating": "8.1",
     "votes": 35,
-    "pop": 6.2,
+    "pop": 6,
     "tags": [
      "animation"
     ],
@@ -7878,7 +7903,7 @@
     "tmdb": "89113",
     "rating": "8.1",
     "votes": 135,
-    "pop": 7.5,
+    "pop": 8.2,
     "genres": [
      "Comedy",
      "Drama"
@@ -7893,7 +7918,7 @@
     "tmdb": "84105",
     "rating": "8.0",
     "votes": 207,
-    "pop": 20.6,
+    "pop": 19.7,
     "genres": [
      "Crime",
      "Action & Adventure",
@@ -7923,7 +7948,7 @@
     "tmdb": "81166",
     "rating": "7.9",
     "votes": 52,
-    "pop": 3.4,
+    "pop": 2.9,
     "genres": [
      "Family",
      "Drama"
@@ -7938,7 +7963,7 @@
     "tmdb": "213635",
     "rating": "7.8",
     "votes": 47,
-    "pop": 4.2,
+    "pop": 4.5,
     "genres": [
      "Crime",
      "Drama"
@@ -7953,7 +7978,7 @@
     "tmdb": "228093",
     "rating": "7.8",
     "votes": 88,
-    "pop": 4.5,
+    "pop": 4.1,
     "genres": [
      "Drama"
     ]
@@ -7967,7 +7992,7 @@
     "tmdb": "100911",
     "rating": "7.8",
     "votes": 103,
-    "pop": 5.6,
+    "pop": 5.1,
     "genres": [
      "Crime",
      "Drama",
@@ -7983,7 +8008,7 @@
     "tmdb": "79352",
     "rating": "7.8",
     "votes": 278,
-    "pop": 9.8,
+    "pop": 9.1,
     "genres": [
      "Drama",
      "Crime",
@@ -7999,7 +8024,7 @@
     "tmdb": "217699",
     "rating": "7.8",
     "votes": 28,
-    "pop": 2.3,
+    "pop": 2.2,
     "genres": [
      "Drama",
      "Crime"
@@ -8014,7 +8039,7 @@
     "tmdb": "132117",
     "rating": "7.8",
     "votes": 196,
-    "pop": 7.4,
+    "pop": 6.4,
     "genres": [
      "Drama",
      "Crime"
@@ -8029,7 +8054,7 @@
     "tmdb": "90966",
     "rating": "7.8",
     "votes": 54,
-    "pop": 7.9,
+    "pop": 7.7,
     "genres": [
      "Comedy",
      "Drama",

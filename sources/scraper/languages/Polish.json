@@ -9,8 +9,8 @@
     "poster": "https://image.tmdb.org/t/p/w342/6KwrHucIE3CvNT7kTm2MAlZ4fYF.jpg",
     "tmdb": "664413",
     "rating": "7.0",
-    "votes": 9653,
-    "pop": 4.4,
+    "votes": 9654,
+    "pop": 4.5,
     "genres": [
      "Romance",
      "Drama",
@@ -25,7 +25,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/6rbS8oPIgUMhQgIX8oGVTtlNgLR.jpg",
     "tmdb": "440298",
     "rating": "7.4",
-    "votes": 1662,
+    "votes": 1663,
     "pop": 3.5,
     "genres": [
      "Romance",
@@ -41,8 +41,8 @@
     "poster": "https://image.tmdb.org/t/p/w342/8AWm7iMcsCI3DdGz4YEJtiMDp8Z.jpg",
     "tmdb": "829560",
     "rating": "6.4",
-    "votes": 1367,
-    "pop": 7.5,
+    "votes": 1368,
+    "pop": 7.6,
     "genres": [
      "Romance",
      "Drama"
@@ -56,8 +56,8 @@
     "poster": "https://image.tmdb.org/t/p/w342/gkZzErWo7Hc3dAsQhRs5HZ2MJYc.jpg",
     "tmdb": "209274",
     "rating": "7.2",
-    "votes": 1124,
-    "pop": 3,
+    "votes": 1125,
+    "pop": 2.8,
     "genres": [
      "Drama"
     ]
@@ -71,7 +71,7 @@
     "tmdb": "681019",
     "rating": "5.2",
     "votes": 763,
-    "pop": 2.7,
+    "pop": 2.8,
     "genres": [
      "Comedy",
      "Horror"
@@ -86,7 +86,7 @@
     "tmdb": "471707",
     "rating": "7.6",
     "votes": 643,
-    "pop": 1.8,
+    "pop": 1.9,
     "genres": [
      "Drama"
     ]
@@ -115,7 +115,7 @@
     "tmdb": "72478",
     "rating": "7.2",
     "votes": 508,
-    "pop": 2.2,
+    "pop": 2,
     "genres": [
      "Drama",
      "Mystery",
@@ -130,7 +130,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/tkdeCwZhy9hzzVjZFjw0RPGWUIg.jpg",
     "tmdb": "11502",
     "rating": "7.3",
-    "votes": 498,
+    "votes": 499,
     "pop": 1.4,
     "genres": [
      "Drama",
@@ -146,7 +146,7 @@
     "tmdb": "31056",
     "rating": "7.8",
     "votes": 447,
-    "pop": 2.5,
+    "pop": 2.1,
     "genres": [
      "Drama",
      "Romance"
@@ -161,7 +161,7 @@
     "tmdb": "10754",
     "rating": "7.6",
     "votes": 426,
-    "pop": 1.7,
+    "pop": 1.8,
     "genres": [
      "Crime",
      "Drama"
@@ -176,7 +176,7 @@
     "tmdb": "780154",
     "rating": "5.8",
     "votes": 411,
-    "pop": 1.9,
+    "pop": 2.1,
     "genres": [
      "Comedy",
      "Drama",
@@ -192,7 +192,7 @@
     "tmdb": "1032950",
     "rating": "6.1",
     "votes": 396,
-    "pop": 1.7,
+    "pop": 1.4,
     "genres": [
      "Horror",
      "Mystery"
@@ -207,7 +207,7 @@
     "tmdb": "1081676",
     "rating": "7.8",
     "votes": 389,
-    "pop": 3,
+    "pop": 3.5,
     "genres": [
      "Drama",
      "Romance"
@@ -222,7 +222,7 @@
     "tmdb": "10881",
     "rating": "6.5",
     "votes": 374,
-    "pop": 1.6,
+    "pop": 1.4,
     "genres": [
      "Action",
      "Science Fiction"
@@ -237,7 +237,7 @@
     "tmdb": "871964",
     "rating": "4.5",
     "votes": 358,
-    "pop": 2.1,
+    "pop": 1.9,
     "genres": [
      "Horror",
      "Thriller",
@@ -252,8 +252,8 @@
     "poster": "https://image.tmdb.org/t/p/w342/8zh3AuXBxGbgtebL5DpaDxJgMeW.jpg",
     "tmdb": "19673",
     "rating": "7.2",
-    "votes": 356,
-    "pop": 3.8,
+    "votes": 357,
+    "pop": 5,
     "genres": [
      "Science Fiction",
      "Adventure",
@@ -269,7 +269,7 @@
     "tmdb": "585759",
     "rating": "6.2",
     "votes": 343,
-    "pop": 2.2,
+    "pop": 2,
     "genres": [
      "Drama",
      "Thriller"
@@ -284,7 +284,7 @@
     "tmdb": "787298",
     "rating": "6.1",
     "votes": 339,
-    "pop": 1.1,
+    "pop": 1.2,
     "genres": [
      "Romance",
      "Comedy"
@@ -804,6 +804,21 @@
     ]
    },
    {
+    "id": "tt0094986",
+    "type": "movie",
+    "name": "Decalogue IV",
+    "year": "1989",
+    "poster": "https://image.tmdb.org/t/p/w342/u0OHhueacQS9mT6HnrF3ivdxnxc.jpg",
+    "tmdb": "51110",
+    "rating": "7.8",
+    "votes": 168,
+    "pop": 1.2,
+    "genres": [
+     "Drama",
+     "TV Movie"
+    ]
+   },
+   {
     "id": "tt6068960",
     "type": "movie",
     "name": "Hatred",
@@ -817,21 +832,6 @@
      "War",
      "Drama",
      "History"
-    ]
-   },
-   {
-    "id": "tt0094986",
-    "type": "movie",
-    "name": "Decalogue IV",
-    "year": "1989",
-    "poster": "https://image.tmdb.org/t/p/w342/u0OHhueacQS9mT6HnrF3ivdxnxc.jpg",
-    "tmdb": "51110",
-    "rating": "7.8",
-    "votes": 168,
-    "pop": 1.2,
-    "genres": [
-     "Drama",
-     "TV Movie"
     ]
    },
    {
@@ -1450,6 +1450,20 @@
     ]
    },
    {
+    "id": "tt0053176",
+    "type": "movie",
+    "name": "Night Train",
+    "year": "1959",
+    "poster": "https://image.tmdb.org/t/p/w342/9ibViDKmJa1xbCNAV1AtGXXRxtY.jpg",
+    "tmdb": "38898",
+    "rating": "7.5",
+    "votes": 108,
+    "pop": 1.6,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
     "id": "tt6737766",
     "type": "movie",
     "name": "Breaking the Limits",
@@ -1482,17 +1496,18 @@
     ]
    },
    {
-    "id": "tt0053176",
+    "id": "tt17044594",
     "type": "movie",
-    "name": "Night Train",
-    "year": "1959",
-    "poster": "https://image.tmdb.org/t/p/w342/9ibViDKmJa1xbCNAV1AtGXXRxtY.jpg",
-    "tmdb": "38898",
-    "rating": "7.5",
-    "votes": 108,
-    "pop": 1.6,
+    "name": "Into the Wind",
+    "year": "2022",
+    "poster": "https://image.tmdb.org/t/p/w342/867QI9NTJIhe0kQJ0bcnutXjpK5.jpg",
+    "tmdb": "933547",
+    "rating": "5.3",
+    "votes": 105,
+    "pop": 1.3,
     "genres": [
-     "Drama"
+     "Drama",
+     "Romance"
     ]
    },
    {
@@ -1523,21 +1538,6 @@
     "pop": 1.2,
     "genres": [
      "Comedy"
-    ]
-   },
-   {
-    "id": "tt17044594",
-    "type": "movie",
-    "name": "Into the Wind",
-    "year": "2022",
-    "poster": "https://image.tmdb.org/t/p/w342/867QI9NTJIhe0kQJ0bcnutXjpK5.jpg",
-    "tmdb": "933547",
-    "rating": "5.3",
-    "votes": 105,
-    "pop": 1.3,
-    "genres": [
-     "Drama",
-     "Romance"
     ]
    }
   ],
@@ -1653,20 +1653,6 @@
     ]
    },
    {
-    "id": "tt0082755",
-    "type": "movie",
-    "name": "Teddy Bear",
-    "year": "1981",
-    "poster": "https://image.tmdb.org/t/p/w342/mvPR52hepNXBNBezFeLtEorbruo.jpg",
-    "tmdb": "31407",
-    "rating": "7.8",
-    "votes": 105,
-    "pop": 1.2,
-    "genres": [
-     "Comedy"
-    ]
-   },
-   {
     "id": "tt0094986",
     "type": "movie",
     "name": "Decalogue IV",
@@ -1679,6 +1665,20 @@
     "genres": [
      "Drama",
      "TV Movie"
+    ]
+   },
+   {
+    "id": "tt0082755",
+    "type": "movie",
+    "name": "Teddy Bear",
+    "year": "1981",
+    "poster": "https://image.tmdb.org/t/p/w342/mvPR52hepNXBNBezFeLtEorbruo.jpg",
+    "tmdb": "31407",
+    "rating": "7.8",
+    "votes": 105,
+    "pop": 1.2,
+    "genres": [
+     "Comedy"
     ]
    },
    {
@@ -1713,22 +1713,6 @@
     ]
    },
    {
-    "id": "tt0059643",
-    "type": "movie",
-    "name": "The Saragossa Manuscript",
-    "year": "1966",
-    "poster": "https://image.tmdb.org/t/p/w342/3P8g5U4gbifjM2lnqSpZogh7FrD.jpg",
-    "tmdb": "8785",
-    "rating": "7.7",
-    "votes": 176,
-    "pop": 1.8,
-    "genres": [
-     "Fantasy",
-     "Mystery",
-     "Drama"
-    ]
-   },
-   {
     "id": "tt11369540",
     "type": "movie",
     "name": "The Champion",
@@ -1742,6 +1726,22 @@
      "Drama",
      "History",
      "War"
+    ]
+   },
+   {
+    "id": "tt0059643",
+    "type": "movie",
+    "name": "The Saragossa Manuscript",
+    "year": "1966",
+    "poster": "https://image.tmdb.org/t/p/w342/3P8g5U4gbifjM2lnqSpZogh7FrD.jpg",
+    "tmdb": "8785",
+    "rating": "7.7",
+    "votes": 176,
+    "pop": 1.8,
+    "genres": [
+     "Fantasy",
+     "Mystery",
+     "Drama"
     ]
    },
    {
@@ -1895,6 +1895,22 @@
     ]
    },
    {
+    "id": "tt0094991",
+    "type": "movie",
+    "name": "Decalogue IX",
+    "year": "1989",
+    "poster": "https://image.tmdb.org/t/p/w342/9walZQzHStoe38bEJv4AJbcV56K.jpg",
+    "tmdb": "118669",
+    "rating": "7.6",
+    "votes": 139,
+    "pop": 0.8,
+    "genres": [
+     "Drama",
+     "TV Movie",
+     "Romance"
+    ]
+   },
+   {
     "id": "tt0065908",
     "type": "movie",
     "name": "How I Unleashed World War II, Part I: The Escape",
@@ -1924,22 +1940,6 @@
      "Crime",
      "Action",
      "Drama"
-    ]
-   },
-   {
-    "id": "tt0094991",
-    "type": "movie",
-    "name": "Decalogue IX",
-    "year": "1989",
-    "poster": "https://image.tmdb.org/t/p/w342/9walZQzHStoe38bEJv4AJbcV56K.jpg",
-    "tmdb": "118669",
-    "rating": "7.6",
-    "votes": 139,
-    "pop": 0.8,
-    "genres": [
-     "Drama",
-     "TV Movie",
-     "Romance"
     ]
    },
    {
@@ -2179,11 +2179,11 @@
     "type": "movie",
     "name": "I Hate Mondays",
     "year": "1971",
-    "poster": "https://image.tmdb.org/t/p/w342/bmZPLqHjZGHGMvfc8WoDFxG27D5.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/8T2Rg5QoBk4M8lseDq7OmVoNdtt.jpg",
     "tmdb": "64115",
     "rating": "7.4",
     "votes": 68,
-    "pop": 0.6,
+    "pop": 0.7,
     "genres": [
      "Comedy"
     ]
@@ -2197,7 +2197,7 @@
     "tmdb": "31855",
     "rating": "7.3",
     "votes": 70,
-    "pop": 0.7,
+    "pop": 0.6,
     "genres": [
      "Drama",
      "Music",
@@ -2213,7 +2213,7 @@
     "tmdb": "1121956",
     "rating": "7.3",
     "votes": 138,
-    "pop": 2.2,
+    "pop": 2.3,
     "genres": [
      "Drama"
     ]
@@ -2241,7 +2241,7 @@
     "tmdb": "36392",
     "rating": "7.3",
     "votes": 91,
-    "pop": 0.9,
+    "pop": 0.7,
     "genres": [
      "Comedy"
     ]
@@ -2255,7 +2255,7 @@
     "tmdb": "51108",
     "rating": "7.3",
     "votes": 207,
-    "pop": 0.5,
+    "pop": 0.6,
     "genres": [
      "Drama",
      "TV Movie"
@@ -2270,7 +2270,7 @@
     "tmdb": "226437",
     "rating": "7.3",
     "votes": 124,
-    "pop": 1.4,
+    "pop": 1.6,
     "genres": [
      "Drama"
     ]
@@ -2313,7 +2313,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/tkdeCwZhy9hzzVjZFjw0RPGWUIg.jpg",
     "tmdb": "11502",
     "rating": "7.3",
-    "votes": 498,
+    "votes": 499,
     "pop": 1.4,
     "genres": [
      "Drama",
@@ -2329,24 +2329,8 @@
     "tmdb": "52920",
     "rating": "7.3",
     "votes": 55,
-    "pop": 0.6,
+    "pop": 0.7,
     "genres": [
-     "Comedy"
-    ]
-   },
-   {
-    "id": "tt0088083",
-    "type": "movie",
-    "name": "Sexmission",
-    "year": "1984",
-    "poster": "https://image.tmdb.org/t/p/w342/8zh3AuXBxGbgtebL5DpaDxJgMeW.jpg",
-    "tmdb": "19673",
-    "rating": "7.2",
-    "votes": 356,
-    "pop": 3.8,
-    "genres": [
-     "Science Fiction",
-     "Adventure",
      "Comedy"
     ]
    },
@@ -2359,11 +2343,27 @@
     "tmdb": "95043",
     "rating": "7.2",
     "votes": 104,
-    "pop": 2.3,
+    "pop": 2,
     "genres": [
      "Horror",
      "History",
      "Drama"
+    ]
+   },
+   {
+    "id": "tt0088083",
+    "type": "movie",
+    "name": "Sexmission",
+    "year": "1984",
+    "poster": "https://image.tmdb.org/t/p/w342/8zh3AuXBxGbgtebL5DpaDxJgMeW.jpg",
+    "tmdb": "19673",
+    "rating": "7.2",
+    "votes": 357,
+    "pop": 5,
+    "genres": [
+     "Science Fiction",
+     "Adventure",
+     "Comedy"
     ]
    },
    {
@@ -2375,7 +2375,7 @@
     "tmdb": "72478",
     "rating": "7.2",
     "votes": 508,
-    "pop": 2.2,
+    "pop": 2,
     "genres": [
      "Drama",
      "Mystery",
@@ -2391,7 +2391,7 @@
     "tmdb": "36627",
     "rating": "7.2",
     "votes": 94,
-    "pop": 1.5,
+    "pop": 1.4,
     "genres": [
      "History",
      "Adventure",
@@ -2422,8 +2422,8 @@
     "poster": "https://image.tmdb.org/t/p/w342/gkZzErWo7Hc3dAsQhRs5HZ2MJYc.jpg",
     "tmdb": "209274",
     "rating": "7.2",
-    "votes": 1124,
-    "pop": 3,
+    "votes": 1125,
+    "pop": 2.8,
     "genres": [
      "Drama"
     ]
@@ -2437,7 +2437,7 @@
     "tmdb": "406449",
     "rating": "7.2",
     "votes": 167,
-    "pop": 2,
+    "pop": 1.9,
     "genres": [
      "War",
      "Drama",
@@ -2453,7 +2453,7 @@
     "tmdb": "408292",
     "rating": "7.2",
     "votes": 118,
-    "pop": 0.8,
+    "pop": 0.9,
     "genres": [
      "Drama",
      "History"
@@ -2922,6 +2922,20 @@
     ]
    },
    {
+    "id": "tt0053176",
+    "type": "movie",
+    "name": "Night Train",
+    "year": "1959",
+    "poster": "https://image.tmdb.org/t/p/w342/9ibViDKmJa1xbCNAV1AtGXXRxtY.jpg",
+    "tmdb": "38898",
+    "rating": "7.5",
+    "votes": 108,
+    "pop": 1.6,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
     "id": "tt0080770",
     "type": "movie",
     "name": "Talking Heads",
@@ -2936,20 +2950,6 @@
     ],
     "genres": [
      "Documentary"
-    ]
-   },
-   {
-    "id": "tt0053176",
-    "type": "movie",
-    "name": "Night Train",
-    "year": "1959",
-    "poster": "https://image.tmdb.org/t/p/w342/9ibViDKmJa1xbCNAV1AtGXXRxtY.jpg",
-    "tmdb": "38898",
-    "rating": "7.5",
-    "votes": 108,
-    "pop": 1.6,
-    "genres": [
-     "Drama"
     ]
    },
    {
@@ -3301,6 +3301,22 @@
     ]
    },
    {
+    "id": "tt0091096",
+    "type": "movie",
+    "name": "Ga-ga: Glory to the Heroes",
+    "year": "1986",
+    "poster": "https://image.tmdb.org/t/p/w342/ngCuPQv3tAPwzQQ40BxpEossdQZ.jpg",
+    "tmdb": "91691",
+    "rating": "6.5",
+    "votes": 68,
+    "pop": 0.7,
+    "genres": [
+     "Science Fiction",
+     "Comedy",
+     "Drama"
+    ]
+   },
+   {
     "id": "tt0065908",
     "type": "movie",
     "name": "How I Unleashed World War II, Part I: The Escape",
@@ -3321,7 +3337,7 @@
     "type": "movie",
     "name": "I Hate Mondays",
     "year": "1971",
-    "poster": "https://image.tmdb.org/t/p/w342/bmZPLqHjZGHGMvfc8WoDFxG27D5.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/8T2Rg5QoBk4M8lseDq7OmVoNdtt.jpg",
     "tmdb": "64115",
     "rating": "7.4",
     "votes": 68,
@@ -3360,22 +3376,6 @@
      "Drama",
      "Romance",
      "History"
-    ]
-   },
-   {
-    "id": "tt0091096",
-    "type": "movie",
-    "name": "Ga-ga: Glory to the Heroes",
-    "year": "1986",
-    "poster": "https://image.tmdb.org/t/p/w342/ngCuPQv3tAPwzQQ40BxpEossdQZ.jpg",
-    "tmdb": "91691",
-    "rating": "6.5",
-    "votes": 68,
-    "pop": 0.7,
-    "genres": [
-     "Science Fiction",
-     "Comedy",
-     "Drama"
     ]
    }
   ],
@@ -4336,7 +4336,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/zv2R0UvZ93hpeNcIkSKDeHtQC3S.jpg",
     "tmdb": "82798",
     "rating": "6.5",
-    "votes": 74,
+    "votes": 75,
     "pop": 5,
     "genres": [
      "Drama",
@@ -4521,7 +4521,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/4CuWPAIg13n4SXc0JcS8HZ0x1iN.jpg",
     "tmdb": "68094",
     "rating": "6.9",
-    "votes": 46,
+    "votes": 47,
     "pop": 8.7,
     "genres": [
      "Crime",
@@ -4723,20 +4723,6 @@
     ]
    },
    {
-    "id": "tt0140774",
-    "type": "series",
-    "name": "13 posterunek",
-    "year": "1997",
-    "poster": "https://image.tmdb.org/t/p/w342/mS6y1nb1TBM7TNHGhnWW9r7VaFG.jpg",
-    "tmdb": "47999",
-    "rating": "6.9",
-    "votes": 31,
-    "pop": 9.2,
-    "genres": [
-     "Comedy"
-    ]
-   },
-   {
     "id": "tt44079238",
     "type": "series",
     "name": "The Law of Beasts",
@@ -4749,6 +4735,20 @@
     "genres": [
      "Crime",
      "Drama"
+    ]
+   },
+   {
+    "id": "tt0140774",
+    "type": "series",
+    "name": "13 posterunek",
+    "year": "1997",
+    "poster": "https://image.tmdb.org/t/p/w342/mS6y1nb1TBM7TNHGhnWW9r7VaFG.jpg",
+    "tmdb": "47999",
+    "rating": "6.9",
+    "votes": 31,
+    "pop": 9.2,
+    "genres": [
+     "Comedy"
     ]
    },
    {
@@ -4790,7 +4790,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/lPTBeUmMBC9hhRwdOVxpeRQIVLq.jpg",
     "tmdb": "99144",
     "rating": "6.5",
-    "votes": 30,
+    "votes": 31,
     "pop": 13.2,
     "genres": [
      "Crime",
@@ -5070,8 +5070,8 @@
     "year": "2025",
     "poster": "https://image.tmdb.org/t/p/w342/tc98DD2rscVfGTERHZ5e3FJPCYt.jpg",
     "tmdb": "270443",
-    "rating": "6.3",
-    "votes": 19,
+    "rating": "6.4",
+    "votes": 20,
     "pop": 3.8,
     "genres": [
      "Drama",
@@ -6023,7 +6023,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/4CuWPAIg13n4SXc0JcS8HZ0x1iN.jpg",
     "tmdb": "68094",
     "rating": "6.9",
-    "votes": 46,
+    "votes": 47,
     "pop": 8.7,
     "genres": [
      "Crime",
@@ -6260,7 +6260,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/zv2R0UvZ93hpeNcIkSKDeHtQC3S.jpg",
     "tmdb": "82798",
     "rating": "6.5",
-    "votes": 74,
+    "votes": 75,
     "pop": 5,
     "genres": [
      "Drama",
@@ -6285,6 +6285,21 @@
     ]
    },
    {
+    "id": "tt11240572",
+    "type": "series",
+    "name": "Angel of Death",
+    "year": "2020",
+    "poster": "https://image.tmdb.org/t/p/w342/lPTBeUmMBC9hhRwdOVxpeRQIVLq.jpg",
+    "tmdb": "99144",
+    "rating": "6.5",
+    "votes": 31,
+    "pop": 13.2,
+    "genres": [
+     "Crime",
+     "Drama"
+    ]
+   },
+   {
     "id": "tt44079238",
     "type": "series",
     "name": "The Law of Beasts",
@@ -6294,21 +6309,6 @@
     "rating": "6.5",
     "votes": 31,
     "pop": 6.2,
-    "genres": [
-     "Crime",
-     "Drama"
-    ]
-   },
-   {
-    "id": "tt11240572",
-    "type": "series",
-    "name": "Angel of Death",
-    "year": "2020",
-    "poster": "https://image.tmdb.org/t/p/w342/lPTBeUmMBC9hhRwdOVxpeRQIVLq.jpg",
-    "tmdb": "99144",
-    "rating": "6.5",
-    "votes": 30,
-    "pop": 13.2,
     "genres": [
      "Crime",
      "Drama"
@@ -7342,15 +7342,15 @@
     ]
    },
    {
-    "id": "tt0122688",
+    "id": "tt0173562",
     "type": "series",
-    "name": "Rodzina Połanieckich",
-    "year": "1979",
-    "poster": "https://image.tmdb.org/t/p/w342/yNh1UTEAqgFbSqZLvpk8xyhpCR6.jpg",
-    "tmdb": "68275",
+    "name": "Jan Serce",
+    "year": "1982",
+    "poster": "https://image.tmdb.org/t/p/w342/A9tQ0KG0dLb1oIWxCqutTUzs4ma.jpg",
+    "tmdb": "70324",
     "rating": "7.3",
     "votes": 3,
-    "pop": 1.6,
+    "pop": 4.2,
     "genres": [
      "Drama"
     ]

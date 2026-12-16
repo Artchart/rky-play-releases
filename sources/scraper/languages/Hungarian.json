@@ -3627,8 +3627,8 @@
     "year": "2015",
     "poster": "https://image.tmdb.org/t/p/w342/ioPvkki21jbjR1XYJlWIukqNVK2.jpg",
     "tmdb": "64379",
-    "rating": "7.9",
-    "votes": 44,
+    "rating": "8.0",
+    "votes": 45,
     "pop": 4.8,
     "genres": [
      "Crime",
@@ -3908,6 +3908,21 @@
     ]
    },
    {
+    "id": "tt8108134",
+    "type": "series",
+    "name": "The Teacher",
+    "year": "2018",
+    "poster": "https://image.tmdb.org/t/p/w342/cLtaxwhStM7I4qEogUasjcnSjar.jpg",
+    "tmdb": "78159",
+    "rating": "8.0",
+    "votes": 8,
+    "pop": 4.7,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   {
     "id": "tt0122824",
     "type": "series",
     "name": "Linda",
@@ -3978,6 +3993,20 @@
     "rating": "5.3",
     "votes": 7,
     "pop": 20.2,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   {
+    "id": "tt9055242",
+    "type": "series",
+    "name": "200 First Dates",
+    "year": "2018",
+    "poster": "https://image.tmdb.org/t/p/w342/orvgSm4L8xCwBfYKyOi5P4pqknh.jpg",
+    "tmdb": "83044",
+    "rating": "7.6",
+    "votes": 7,
+    "pop": 4.1,
     "genres": [
      "Comedy"
     ]
@@ -4135,35 +4164,6 @@
     "pop": 5,
     "genres": [
      "Comedy"
-    ]
-   },
-   {
-    "id": "tt9055242",
-    "type": "series",
-    "name": "200 First Dates",
-    "year": "2018",
-    "poster": "https://image.tmdb.org/t/p/w342/orvgSm4L8xCwBfYKyOi5P4pqknh.jpg",
-    "tmdb": "83044",
-    "rating": "7.6",
-    "votes": 7,
-    "pop": 4.1,
-    "genres": [
-     "Comedy"
-    ]
-   },
-   {
-    "id": "tt8108134",
-    "type": "series",
-    "name": "The Teacher",
-    "year": "2018",
-    "poster": "https://image.tmdb.org/t/p/w342/cLtaxwhStM7I4qEogUasjcnSjar.jpg",
-    "tmdb": "78159",
-    "rating": "8.0",
-    "votes": 8,
-    "pop": 4.7,
-    "genres": [
-     "Comedy",
-     "Drama"
     ]
    },
    {
@@ -4818,8 +4818,8 @@
     "year": "2020",
     "poster": "https://image.tmdb.org/t/p/w342/myboXDMh5GLHmhZalzFQfaW6AeI.jpg",
     "tmdb": "101549",
-    "rating": "7.3",
-    "votes": 3,
+    "rating": "8.0",
+    "votes": 4,
     "pop": 4.2,
     "genres": [
      "Comedy"
@@ -5106,8 +5106,8 @@
     "year": "2015",
     "poster": "https://image.tmdb.org/t/p/w342/ioPvkki21jbjR1XYJlWIukqNVK2.jpg",
     "tmdb": "64379",
-    "rating": "7.9",
-    "votes": 44,
+    "rating": "8.0",
+    "votes": 45,
     "pop": 4.8,
     "genres": [
      "Crime",

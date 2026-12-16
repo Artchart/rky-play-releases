@@ -162,7 +162,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/vIQqjcrSnyCqLpqwScnvFY1bpkL.jpg",
     "tmdb": "397538",
     "rating": "6.9",
-    "votes": 1257,
+    "votes": 1258,
     "pop": 1.8,
     "genres": [
      "Drama",
@@ -253,8 +253,8 @@
     "year": "1972",
     "poster": "https://image.tmdb.org/t/p/w342/a1bMgB09YDvvRN9SitCclUYragr.jpg",
     "tmdb": "10238",
-    "rating": "7.8",
-    "votes": 829,
+    "rating": "7.9",
+    "votes": 828,
     "pop": 2.5,
     "genres": [
      "Drama"
@@ -416,7 +416,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/pEpEJe8NTmwWL0hwYkZguTzEqzt.jpg",
     "tmdb": "496743",
     "rating": "6.1",
-    "votes": 480,
+    "votes": 482,
     "pop": 2.7,
     "genres": [
      "Science Fiction",
@@ -477,7 +477,7 @@
     "type": "movie",
     "name": "Evil",
     "year": "2003",
-    "poster": "https://image.tmdb.org/t/p/w342/1qqI4qh3VP7jUBRTGsIxh1miNKJ.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/pFY9I40hPMxjlyUKr6oT2hV50A8.jpg",
     "tmdb": "11197",
     "rating": "7.3",
     "votes": 434,
@@ -728,7 +728,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/uKHXQGqnr1pVfKWv8vGPgWusWuE.jpg",
     "tmdb": "9256",
     "rating": "6.4",
-    "votes": 256,
+    "votes": 257,
     "pop": 2.1,
     "genres": [
      "Action",
@@ -933,7 +933,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/fD4WnzQH0YrvqXXon9RDTnOVPUw.jpg",
     "tmdb": "48392",
     "rating": "7.1",
-    "votes": 195,
+    "votes": 196,
     "pop": 1.3,
     "genres": [
      "Comedy",
@@ -1174,7 +1174,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/nwx3W0NAv7OOgODBoYHh62yaKDs.jpg",
     "tmdb": "10978",
     "rating": "6.3",
-    "votes": 145,
+    "votes": 146,
     "pop": 1.4,
     "genres": [
      "Comedy",
@@ -1461,6 +1461,20 @@
     ]
    },
    {
+    "id": "tt0081590",
+    "type": "movie",
+    "name": "Package Tour",
+    "year": "1980",
+    "poster": "https://image.tmdb.org/t/p/w342/ebBdGB4CCSFbhw8M3fUG0kvYt4Z.jpg",
+    "tmdb": "16026",
+    "rating": "6.9",
+    "votes": 118,
+    "pop": 1,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   {
     "id": "tt1232826",
     "type": "movie",
     "name": "Involuntary",
@@ -1473,20 +1487,6 @@
     "genres": [
      "Comedy",
      "Drama"
-    ]
-   },
-   {
-    "id": "tt0081590",
-    "type": "movie",
-    "name": "Package Tour",
-    "year": "1980",
-    "poster": "https://image.tmdb.org/t/p/w342/ebBdGB4CCSFbhw8M3fUG0kvYt4Z.jpg",
-    "tmdb": "16026",
-    "rating": "6.9",
-    "votes": 118,
-    "pop": 1,
-    "genres": [
-     "Comedy"
     ]
    },
    {
@@ -1643,6 +1643,20 @@
     ]
    },
    {
+    "id": "tt0069467",
+    "type": "movie",
+    "name": "Cries and Whispers",
+    "year": "1972",
+    "poster": "https://image.tmdb.org/t/p/w342/a1bMgB09YDvvRN9SitCclUYragr.jpg",
+    "tmdb": "10238",
+    "rating": "7.9",
+    "votes": 828,
+    "pop": 2.5,
+    "genres": [
+     "Drama"
+    ]
+   },
+   {
     "id": "tt0053976",
     "type": "movie",
     "name": "The Virgin Spring",
@@ -1667,20 +1681,6 @@
     "rating": "7.9",
     "votes": 381,
     "pop": 1.5,
-    "genres": [
-     "Drama"
-    ]
-   },
-   {
-    "id": "tt0069467",
-    "type": "movie",
-    "name": "Cries and Whispers",
-    "year": "1972",
-    "poster": "https://image.tmdb.org/t/p/w342/a1bMgB09YDvvRN9SitCclUYragr.jpg",
-    "tmdb": "10238",
-    "rating": "7.8",
-    "votes": 829,
-    "pop": 2.5,
     "genres": [
      "Drama"
     ]
@@ -2014,7 +2014,7 @@
     "type": "movie",
     "name": "Evil",
     "year": "2003",
-    "poster": "https://image.tmdb.org/t/p/w342/1qqI4qh3VP7jUBRTGsIxh1miNKJ.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/pFY9I40hPMxjlyUKr6oT2hV50A8.jpg",
     "tmdb": "11197",
     "rating": "7.3",
     "votes": 434,
@@ -2270,21 +2270,6 @@
     ]
    },
    {
-    "id": "tt1278449",
-    "type": "movie",
-    "name": "Sound of Noise",
-    "year": "2010",
-    "poster": "https://image.tmdb.org/t/p/w342/fD4WnzQH0YrvqXXon9RDTnOVPUw.jpg",
-    "tmdb": "48392",
-    "rating": "7.1",
-    "votes": 195,
-    "pop": 1.3,
-    "genres": [
-     "Comedy",
-     "Crime"
-    ]
-   },
-   {
     "id": "tt0053772",
     "type": "movie",
     "name": "The Devil's Eye",
@@ -2298,6 +2283,21 @@
      "Comedy",
      "Fantasy",
      "Drama"
+    ]
+   },
+   {
+    "id": "tt1278449",
+    "type": "movie",
+    "name": "Sound of Noise",
+    "year": "2010",
+    "poster": "https://image.tmdb.org/t/p/w342/fD4WnzQH0YrvqXXon9RDTnOVPUw.jpg",
+    "tmdb": "48392",
+    "rating": "7.1",
+    "votes": 196,
+    "pop": 1.3,
+    "genres": [
+     "Comedy",
+     "Crime"
     ]
    },
    {
@@ -2524,8 +2524,8 @@
     "year": "1972",
     "poster": "https://image.tmdb.org/t/p/w342/a1bMgB09YDvvRN9SitCclUYragr.jpg",
     "tmdb": "10238",
-    "rating": "7.8",
-    "votes": 829,
+    "rating": "7.9",
+    "votes": 828,
     "pop": 2.5,
     "genres": [
      "Drama"
@@ -3382,8 +3382,8 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
     "tmdb": "1625106",
-    "rating": "6.7",
-    "votes": 38,
+    "rating": "6.6",
+    "votes": 39,
     "pop": 49,
     "genres": [
      "Action",
@@ -3629,7 +3629,7 @@
     "type": "movie",
     "name": "Adult Supervision",
     "year": "2026",
-    "poster": "https://image.tmdb.org/t/p/w342/rBR8DmaMqRcxv6Ewgg6rwczV8EY.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/aascLmGjC8blillSUl2C1Q5Kytg.jpg",
     "tmdb": "1461432",
     "rating": "6.5",
     "votes": 2,
@@ -4738,22 +4738,6 @@
     ]
    },
    {
-    "id": "tt0907702",
-    "type": "series",
-    "name": "Wallander",
-    "year": "2005",
-    "poster": "https://image.tmdb.org/t/p/w342/fTyD5mKW6Id4vb7qQN5D81s6waX.jpg",
-    "tmdb": "31766",
-    "rating": "6.9",
-    "votes": 75,
-    "pop": 22.6,
-    "genres": [
-     "Drama",
-     "Mystery",
-     "Crime"
-    ]
-   },
-   {
     "id": "tt38553367",
     "type": "series",
     "name": "Blood Sacrifice",
@@ -4767,6 +4751,22 @@
      "Drama",
      "Crime",
      "Mystery"
+    ]
+   },
+   {
+    "id": "tt0907702",
+    "type": "series",
+    "name": "Wallander",
+    "year": "2005",
+    "poster": "https://image.tmdb.org/t/p/w342/fTyD5mKW6Id4vb7qQN5D81s6waX.jpg",
+    "tmdb": "31766",
+    "rating": "6.9",
+    "votes": 75,
+    "pop": 22.6,
+    "genres": [
+     "Drama",
+     "Mystery",
+     "Crime"
     ]
    },
    {
@@ -5146,7 +5146,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/iqKS18KIHwoLpBVKgqqAPfAIat.jpg",
     "tmdb": "231738",
     "rating": "6.2",
-    "votes": 32,
+    "votes": 33,
     "pop": 2.9,
     "genres": [
      "Drama",
@@ -5325,8 +5325,8 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/1k8bldCgOvWk9IDaMqokUE78qaX.jpg",
     "tmdb": "336240",
-    "rating": "4.9",
-    "votes": 27,
+    "rating": "5.0",
+    "votes": 28,
     "pop": 4.2,
     "genres": [
      "Drama",
@@ -5400,7 +5400,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/982zd87J02Aq6mMR8EGg5hFuSMq.jpg",
     "tmdb": "262299",
     "rating": "6.6",
-    "votes": 26,
+    "votes": 27,
     "pop": 5.7,
     "genres": [
      "Drama"
@@ -5413,8 +5413,8 @@
     "year": "2021",
     "poster": "https://image.tmdb.org/t/p/w342/krYSzTqn8Jk7RHnOAjNAOp676qW.jpg",
     "tmdb": "128256",
-    "rating": "5.8",
-    "votes": 26,
+    "rating": "5.7",
+    "votes": 27,
     "pop": 4,
     "genres": [
      "Mystery",
@@ -6617,7 +6617,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/982zd87J02Aq6mMR8EGg5hFuSMq.jpg",
     "tmdb": "262299",
     "rating": "6.6",
-    "votes": 26,
+    "votes": 27,
     "pop": 5.7,
     "genres": [
      "Drama"
@@ -6802,7 +6802,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/iqKS18KIHwoLpBVKgqqAPfAIat.jpg",
     "tmdb": "231738",
     "rating": "6.2",
-    "votes": 32,
+    "votes": 33,
     "pop": 2.9,
     "genres": [
      "Drama",
@@ -6874,8 +6874,8 @@
     "year": "2021",
     "poster": "https://image.tmdb.org/t/p/w342/krYSzTqn8Jk7RHnOAjNAOp676qW.jpg",
     "tmdb": "128256",
-    "rating": "5.8",
-    "votes": 26,
+    "rating": "5.7",
+    "votes": 27,
     "pop": 4,
     "genres": [
      "Mystery",
@@ -7881,8 +7881,8 @@
     "year": "2026",
     "poster": "https://image.tmdb.org/t/p/w342/1k8bldCgOvWk9IDaMqokUE78qaX.jpg",
     "tmdb": "336240",
-    "rating": "4.9",
-    "votes": 27,
+    "rating": "5.0",
+    "votes": 28,
     "pop": 4.2,
     "genres": [
      "Drama",

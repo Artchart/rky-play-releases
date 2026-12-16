@@ -52,7 +52,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
     "tmdb": "1401459",
     "rating": "7.3",
-    "votes": 241,
+    "votes": 242,
     "pop": 21.7,
     "genres": [
      "Drama"
@@ -463,6 +463,22 @@
     ]
    },
    {
+    "id": "tt4796634",
+    "type": "movie",
+    "name": "#Selfie 69",
+    "year": "2016",
+    "poster": "https://image.tmdb.org/t/p/w342/aCpAQEC42FzNF0HoLIitFmpGVtu.jpg",
+    "tmdb": "432167",
+    "rating": "6.4",
+    "votes": 60,
+    "pop": 1,
+    "genres": [
+     "Romance",
+     "Comedy",
+     "Action"
+    ]
+   },
+   {
     "id": "tt6125690",
     "type": "movie",
     "name": "Ana, My Love",
@@ -504,22 +520,6 @@
     "genres": [
      "Comedy",
      "Drama"
-    ]
-   },
-   {
-    "id": "tt4796634",
-    "type": "movie",
-    "name": "#Selfie 69",
-    "year": "2016",
-    "poster": "https://image.tmdb.org/t/p/w342/aCpAQEC42FzNF0HoLIitFmpGVtu.jpg",
-    "tmdb": "432167",
-    "rating": "6.4",
-    "votes": 59,
-    "pop": 1,
-    "genres": [
-     "Romance",
-     "Comedy",
-     "Action"
     ]
    },
    {
@@ -970,6 +970,20 @@
     ]
    },
    {
+    "id": "tt29475628",
+    "type": "movie",
+    "name": "Wedding for Money",
+    "year": "2023",
+    "poster": "https://image.tmdb.org/t/p/w342/xyNUW7bUvc2KLy0IZUhOb18coVd.jpg",
+    "tmdb": "1189532",
+    "rating": "6.9",
+    "votes": 31,
+    "pop": 0.6,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   {
     "id": "tt21434882",
     "type": "movie",
     "name": "Taxi Drivers",
@@ -1011,20 +1025,6 @@
      "Thriller",
      "Crime",
      "Drama"
-    ]
-   },
-   {
-    "id": "tt29475628",
-    "type": "movie",
-    "name": "Wedding for Money",
-    "year": "2023",
-    "poster": "https://image.tmdb.org/t/p/w342/xyNUW7bUvc2KLy0IZUhOb18coVd.jpg",
-    "tmdb": "1189532",
-    "rating": "6.9",
-    "votes": 30,
-    "pop": 0.6,
-    "genres": [
-     "Comedy"
     ]
    },
    {
@@ -1343,6 +1343,20 @@
     ]
    },
    {
+    "id": "tt9063684",
+    "type": "movie",
+    "name": "U Get What U Kiss",
+    "year": "2018",
+    "poster": "https://image.tmdb.org/t/p/w342/B5nxEh2bfXD3EynTjZNAF133Ol.jpg",
+    "tmdb": "579023",
+    "rating": "7.1",
+    "votes": 26,
+    "pop": 0.1,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   {
     "id": "tt3065978",
     "type": "movie",
     "name": "Bucharest Non-Stop",
@@ -1371,20 +1385,6 @@
      "Science Fiction",
      "Comedy",
      "Horror"
-    ]
-   },
-   {
-    "id": "tt9063684",
-    "type": "movie",
-    "name": "U Get What U Kiss",
-    "year": "2018",
-    "poster": "https://image.tmdb.org/t/p/w342/B5nxEh2bfXD3EynTjZNAF133Ol.jpg",
-    "tmdb": "579023",
-    "rating": "7.1",
-    "votes": 25,
-    "pop": 0.1,
-    "genres": [
-     "Comedy"
     ]
    },
    {
@@ -1632,7 +1632,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
     "tmdb": "1401459",
     "rating": "7.3",
-    "votes": 241,
+    "votes": 242,
     "pop": 21.7,
     "genres": [
      "Drama"
@@ -1657,22 +1657,6 @@
     ]
    },
    {
-    "id": "tt1194620",
-    "type": "movie",
-    "name": "Silent Wedding",
-    "year": "2008",
-    "poster": "https://image.tmdb.org/t/p/w342/9lnJtOSbLtrYs7K0SRqCLUq3J6V.jpg",
-    "tmdb": "26752",
-    "rating": "7.1",
-    "votes": 95,
-    "pop": 1.4,
-    "genres": [
-     "Comedy",
-     "Drama",
-     "History"
-    ]
-   },
-   {
     "id": "tt12981538",
     "type": "movie",
     "name": "The Goat and Her Three Kids",
@@ -1686,6 +1670,22 @@
      "Drama",
      "Horror",
      "Thriller"
+    ]
+   },
+   {
+    "id": "tt1194620",
+    "type": "movie",
+    "name": "Silent Wedding",
+    "year": "2008",
+    "poster": "https://image.tmdb.org/t/p/w342/9lnJtOSbLtrYs7K0SRqCLUq3J6V.jpg",
+    "tmdb": "26752",
+    "rating": "7.1",
+    "votes": 95,
+    "pop": 1.4,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "History"
     ]
    },
    {
@@ -1748,21 +1748,6 @@
     ]
    },
    {
-    "id": "tt0809407",
-    "type": "movie",
-    "name": "12:08 East of Bucharest",
-    "year": "2006",
-    "poster": "https://image.tmdb.org/t/p/w342/a7bBUXKWzhtqaPDyksOebSHeD6N.jpg",
-    "tmdb": "24159",
-    "rating": "6.8",
-    "votes": 131,
-    "pop": 1,
-    "genres": [
-     "Comedy",
-     "Drama"
-    ]
-   },
-   {
     "id": "tt18162096",
     "type": "movie",
     "name": "Do Not Expect Too Much from the End of the World",
@@ -1772,6 +1757,21 @@
     "rating": "6.8",
     "votes": 133,
     "pop": 2,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   {
+    "id": "tt0809407",
+    "type": "movie",
+    "name": "12:08 East of Bucharest",
+    "year": "2006",
+    "poster": "https://image.tmdb.org/t/p/w342/a7bBUXKWzhtqaPDyksOebSHeD6N.jpg",
+    "tmdb": "24159",
+    "rating": "6.8",
+    "votes": 131,
+    "pop": 1,
     "genres": [
      "Comedy",
      "Drama"
@@ -1948,7 +1948,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/aCpAQEC42FzNF0HoLIitFmpGVtu.jpg",
     "tmdb": "432167",
     "rating": "6.4",
-    "votes": 59,
+    "votes": 60,
     "pop": 1,
     "genres": [
      "Romance",
@@ -3222,7 +3222,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
     "tmdb": "1401459",
     "rating": "7.3",
-    "votes": 241,
+    "votes": 242,
     "pop": 21.7,
     "genres": [
      "Drama"
@@ -3477,7 +3477,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/anYqLjFi1CuGQDIlsSuEfTEBjBz.jpg",
     "tmdb": "62111",
     "rating": "8.2",
-    "votes": 64,
+    "votes": 65,
     "pop": 6.2,
     "genres": [
      "Crime",
@@ -3605,6 +3605,20 @@
     ]
    },
    {
+    "id": "tt10701038",
+    "type": "series",
+    "name": "Tuff Money",
+    "year": "2020",
+    "poster": "https://image.tmdb.org/t/p/w342/x3Y5RJu9iVq25kH8Z8t6qbY7v94.jpg",
+    "tmdb": "109922",
+    "rating": "5.9",
+    "votes": 12,
+    "pop": 2.4,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   {
     "id": "tt7854216",
     "type": "series",
     "name": "Băieți de oraș",
@@ -3628,20 +3642,6 @@
     "rating": "8.2",
     "votes": 12,
     "pop": 5.8,
-    "genres": [
-     "Comedy"
-    ]
-   },
-   {
-    "id": "tt10701038",
-    "type": "series",
-    "name": "Tuff Money",
-    "year": "2020",
-    "poster": "https://image.tmdb.org/t/p/w342/x3Y5RJu9iVq25kH8Z8t6qbY7v94.jpg",
-    "tmdb": "109922",
-    "rating": "5.7",
-    "votes": 11,
-    "pop": 2.4,
     "genres": [
      "Comedy"
     ]
@@ -4911,7 +4911,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/anYqLjFi1CuGQDIlsSuEfTEBjBz.jpg",
     "tmdb": "62111",
     "rating": "8.2",
-    "votes": 64,
+    "votes": 65,
     "pop": 6.2,
     "genres": [
      "Crime",

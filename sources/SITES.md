@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-16 06:00 UTC by the Mirror sources job · 707 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-16 21:14 UTC by the Mirror sources job · 705 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,14 +11,9 @@ Updated 2026-12-16 06:00 UTC by the Mirror sources job · 707 sites in the tabs.
 
 ## New since the last copy
 
-- CMVTV
-- Cuebox
-- Cyneva
-- NontonFlix
-- Notflix
-- Vidbox
+- None
 
-## Movies (246)
+## Movies (245)
 
 - ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources, Popup + Redirect Free*
 - ⭐ **7Movies**: [7movies.mn](https://7movies.mn/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -102,7 +97,6 @@ Updated 2026-12-16 06:00 UTC by the Mirror sources job · 707 sites in the tabs.
 - **CineBros**: [cinebros.net](https://cinebros.net/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Popup + Redirect Free*
 - **CinebyTV**: [cinebytv.com](https://cinebytv.com) · Multi-Server · *16 Sources*
 - **Cinefork**: [cinefork.net](https://cinefork.net/) · P-Stream Forks · *1080p, Dual Audio, External Subs, Popup + Redirect Free*
-- **Cinema (BZ)**: [cinema.army](https://cinema.army/) · Stream Aggregators · *1080p, Dual Audio, Ad-Toggle*
 - **CinemaCity**: [cinemacity.cc](https://cinemacity.cc/) · Dedicated-Server · *480p, Dual Audio, Popup + Redirect Free, Signup Required*
 - **CinemaOS**: [cinemaos.live](https://cinemaos.live/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - **Cinemata**: [cinemata.org](https://cinemata.org/) · Film Archives · *Asia-Pacific Social Films*
@@ -267,7 +261,7 @@ Updated 2026-12-16 06:00 UTC by the Mirror sources job · 707 sites in the tabs.
 - **Zoryva X**: [zoryva.me](https://zoryva.me/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **ZXCSTREAM**: [zxcstream.com](https://zxcstream.com/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
 
-## TV shows (214)
+## TV shows (213)
 
 - ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources, Popup + Redirect Free*
 - ⭐ **7Movies**: [7movies.mn](https://7movies.mn/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -341,7 +335,6 @@ Updated 2026-12-16 06:00 UTC by the Mirror sources job · 707 sites in the tabs.
 - **CineBros**: [cinebros.net](https://cinebros.net/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Popup + Redirect Free*
 - **CinebyTV**: [cinebytv.com](https://cinebytv.com) · Multi-Server · *16 Sources*
 - **Cinefork**: [cinefork.net](https://cinefork.net/) · P-Stream Forks · *1080p, Dual Audio, External Subs, Popup + Redirect Free*
-- **Cinema (BZ)**: [cinema.army](https://cinema.army/) · Stream Aggregators · *1080p, Dual Audio, Ad-Toggle*
 - **CinemaCity**: [cinemacity.cc](https://cinemacity.cc/) · Dedicated-Server · *480p, Dual Audio, Popup + Redirect Free, Signup Required*
 - **CinemaOS**: [cinemaos.live](https://cinemaos.live/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - **CineNest**: [cine-nest-nine.vercel.app](https://cine-nest-nine.vercel.app/) · Multi-Server · *32 Sources, Popup + Redirect Free*
@@ -565,7 +558,7 @@ Updated 2026-12-16 06:00 UTC by the Mirror sources job · 707 sites in the tabs.
 
 - ⭐ **1Max**: [1max.top](https://1max.top/) · Sports Replays · *MMA, Wrestling, Boxing Replays*
 - ⭐ **720pier**: [720pier.ru](https://720pier.ru/) · Sports Replays · *Sports Replays, Torrents*
-- ⭐ **AuraSports**: [aurasports.biz](https://aurasports.biz/) · Live Sports
+- ⭐ **AuraSports**: [aurasports.live](https://aurasports.live/) · Live Sports
 - ⭐ **Basketball Video**: [basketball-video.com](https://basketball-video.com/) · Sports Replays · *Basketball Replays*
 - ⭐ **DaddyLive TV**: [thedaddy.li](https://thedaddy.li/) · Live TV · *TV, Sports*
 - ⭐ **EasyWebTV**: [zhangboheng.github.io](https://zhangboheng.github.io/Easy-Web-TV-M3u8/routes/tv.html) · Live TV · *TV, Sports*
