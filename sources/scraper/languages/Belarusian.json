@@ -10,7 +10,7 @@
     "tmdb": "405630",
     "rating": "5.9",
     "votes": 9,
-    "pop": 0.6,
+    "pop": 0.8,
     "genres": [
      "Romance",
      "War"
@@ -25,7 +25,7 @@
     "tmdb": "509533",
     "rating": "4.5",
     "votes": 6,
-    "pop": 1.2,
+    "pop": 1.6,
     "genres": [
      "War",
      "Action",
@@ -71,7 +71,7 @@
     "tmdb": "383581",
     "rating": "6.8",
     "votes": 4,
-    "pop": 0.4,
+    "pop": 0.5,
     "genres": [
      "Romance"
     ]
@@ -102,7 +102,7 @@
     "tmdb": "312591",
     "rating": "5.0",
     "votes": 3,
-    "pop": 0.3,
+    "pop": 0.4,
     "tags": [
      "documentary"
     ],
@@ -134,7 +134,7 @@
     "tmdb": "1422466",
     "rating": "6.5",
     "votes": 2,
-    "pop": 0.5,
+    "pop": 0.4,
     "genres": [
      "Drama",
      "History"
@@ -166,7 +166,7 @@
     "tmdb": "1261246",
     "rating": "7.5",
     "votes": 2,
-    "pop": 0.3,
+    "pop": 0.4,
     "tags": [
      "animation"
     ],
@@ -247,7 +247,7 @@
     "tmdb": "629143",
     "rating": "6.5",
     "votes": 2,
-    "pop": 0.7,
+    "pop": 0.8,
     "genres": [
      "Drama"
     ]
@@ -312,6 +312,20 @@
     ]
    },
    {
+    "id": "tt5255920",
+    "type": "movie",
+    "name": "Fresh with Fireworks",
+    "year": "2001",
+    "poster": "https://image.tmdb.org/t/p/w342/vvIwonLAEtZeuyJDNyaawGnZDB0.jpg",
+    "tmdb": "1058612",
+    "rating": "7.0",
+    "votes": 1,
+    "pop": 0.9,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   {
     "id": "tt2756602",
     "type": "movie",
     "name": "Adventures of Nesterka",
@@ -320,7 +334,7 @@
     "tmdb": "1030177",
     "rating": "6.0",
     "votes": 1,
-    "pop": 0.5,
+    "pop": 0.6,
     "tags": [
      "animation"
     ],
@@ -404,7 +418,7 @@
     "tmdb": "598285",
     "rating": "5.0",
     "votes": 1,
-    "pop": 0.1,
+    "pop": 0.2,
     "tags": [
      "documentary"
     ],
@@ -437,7 +451,7 @@
     "tmdb": "433333",
     "rating": "4.0",
     "votes": 1,
-    "pop": 0.4,
+    "pop": 0.5,
     "genres": [
      "History",
      "Drama"
@@ -495,7 +509,7 @@
     "year": "1968",
     "poster": "https://image.tmdb.org/t/p/w342/hryg26kqkqJdnEnUYqBJS9lIKBd.jpg",
     "tmdb": "1649211",
-    "pop": 0.3,
+    "pop": 0.4,
     "genres": [
      "Drama",
      "Family",
@@ -524,7 +538,7 @@
     "year": "2016",
     "poster": "https://image.tmdb.org/t/p/w342/oX6lL9OJSTpBdOw736T6HVZr0wt.jpg",
     "tmdb": "1538209",
-    "pop": 0.1,
+    "pop": 0,
     "tags": [
      "documentary"
     ],
@@ -568,7 +582,7 @@
     "year": "1989",
     "poster": "https://image.tmdb.org/t/p/w342/vaD9uYHtBLX9RgLOHa4tUcjBtLf.jpg",
     "tmdb": "1453827",
-    "pop": 0.7,
+    "pop": 0.9,
     "genres": [
      "Drama",
      "TV Movie"
@@ -596,7 +610,7 @@
     "year": "2006",
     "poster": "https://image.tmdb.org/t/p/w342/lyZmMJOiPbDJcRURySbuqIJu1zb.jpg",
     "tmdb": "1422529",
-    "pop": 0.7,
+    "pop": 0.8,
     "genres": [
      "Romance"
     ]
@@ -608,7 +622,7 @@
     "year": "2005",
     "poster": "https://image.tmdb.org/t/p/w342/bqMkaHOdfqpkarOHjwTZaQfKZoK.jpg",
     "tmdb": "1422507",
-    "pop": 0.5,
+    "pop": 0.4,
     "genres": [
      "War",
      "Drama"
@@ -621,7 +635,7 @@
     "year": "1996",
     "poster": "",
     "tmdb": "1403575",
-    "pop": 0.1,
+    "pop": 0.3,
     "tags": [
      "documentary"
     ],
@@ -681,7 +695,7 @@
     "year": "2024",
     "poster": "https://image.tmdb.org/t/p/w342/iyDEzr8YfNDORBWqEWnyLlMAd34.jpg",
     "tmdb": "1383929",
-    "pop": 0.1,
+    "pop": 0,
     "genres": [
      "Drama"
     ]
@@ -693,7 +707,7 @@
     "year": "2024",
     "poster": "https://image.tmdb.org/t/p/w342/zmx8ik1Ss6kALYrXUXYUOfbeIbR.jpg",
     "tmdb": "1383777",
-    "pop": 0.2,
+    "pop": 0.3,
     "genres": [
      "Drama"
     ]
@@ -720,7 +734,7 @@
     "year": "2012",
     "poster": "https://image.tmdb.org/t/p/w342/lEOK3AI2v1nmqYYLmEonqeqIwof.jpg",
     "tmdb": "1353725",
-    "pop": 0.2,
+    "pop": 0.1,
     "tags": [
      "documentary"
     ],
@@ -735,7 +749,7 @@
     "year": "1985",
     "poster": "https://image.tmdb.org/t/p/w342/qNNPmKVRiwYUwDLlgyfdbAiikdo.jpg",
     "tmdb": "1298584",
-    "pop": 0.6,
+    "pop": 0.5,
     "genres": [
      "War",
      "Drama"
@@ -748,7 +762,7 @@
     "year": "1998",
     "poster": "https://image.tmdb.org/t/p/w342/4zVX6r0F6pHvUZUjv9GxWH1w1DL.jpg",
     "tmdb": "1266215",
-    "pop": 0.3,
+    "pop": 0.4,
     "tags": [
      "documentary"
     ],
@@ -772,25 +786,13 @@
     ]
    },
    {
-    "id": "tt5255920",
-    "type": "movie",
-    "name": "Fresh with Fireworks",
-    "year": "2001",
-    "poster": "https://image.tmdb.org/t/p/w342/vvIwonLAEtZeuyJDNyaawGnZDB0.jpg",
-    "tmdb": "1058612",
-    "pop": 0.6,
-    "genres": [
-     "Comedy"
-    ]
-   },
-   {
     "id": "tt26491686",
     "type": "movie",
     "name": "Fostering",
     "year": "2022",
     "poster": "https://image.tmdb.org/t/p/w342/tsbykB9xfPIlWvtqfjfzYzPa0da.jpg",
     "tmdb": "1048985",
-    "pop": 0.3,
+    "pop": 0.4,
     "genres": [
      "Comedy",
      "Drama"
@@ -833,7 +835,7 @@
     "year": "2015",
     "poster": "https://image.tmdb.org/t/p/w342/kN5djQ8B6p1H3HzdU8VobswuUbd.jpg",
     "tmdb": "965162",
-    "pop": 0.1
+    "pop": 0.2
    },
    {
     "id": "tt19755462",
@@ -851,7 +853,7 @@
     "year": "2022",
     "poster": "https://image.tmdb.org/t/p/w342/f6heCtsXVsagi1XoA2EXDBNCXY4.jpg",
     "tmdb": "964700",
-    "pop": 0.1,
+    "pop": 0,
     "tags": [
      "animation"
     ],
@@ -892,7 +894,7 @@
     "year": "1968",
     "poster": "https://image.tmdb.org/t/p/w342/jHh8DZ2kZLRnko4czXTARRFlekb.jpg",
     "tmdb": "833760",
-    "pop": 0.7,
+    "pop": 0.8,
     "genres": [
      "History"
     ]
@@ -904,7 +906,7 @@
     "year": "1955",
     "poster": "https://image.tmdb.org/t/p/w342/qhzJS2HxmbvMqph3I24q9YKgPZg.jpg",
     "tmdb": "804684",
-    "pop": 0.4,
+    "pop": 0.5,
     "genres": [
      "Comedy"
     ]
@@ -931,7 +933,7 @@
     "year": "1975",
     "poster": "",
     "tmdb": "725541",
-    "pop": 0.4,
+    "pop": 0.5,
     "tags": [
      "documentary"
     ],
@@ -947,7 +949,7 @@
     "year": "1975",
     "poster": "",
     "tmdb": "725535",
-    "pop": 0.3,
+    "pop": 0.4,
     "tags": [
      "documentary"
     ],
@@ -962,7 +964,7 @@
     "year": "1975",
     "poster": "https://image.tmdb.org/t/p/w342/uCmfmBXjDVDcC73g6qSjMZmpsAD.jpg",
     "tmdb": "725520",
-    "pop": 0.3,
+    "pop": 0.5,
     "tags": [
      "documentary"
     ],
@@ -977,7 +979,7 @@
     "year": "1995",
     "poster": "https://image.tmdb.org/t/p/w342/yDNzeeiNhAux7CWArzQpm7XTCP9.jpg",
     "tmdb": "721468",
-    "pop": 0.6,
+    "pop": 0.7,
     "genres": [
      "Drama"
     ]
@@ -989,7 +991,7 @@
     "year": "1994",
     "poster": "https://image.tmdb.org/t/p/w342/tfDckKi09d3lrMoJwy1EdHNRRCT.jpg",
     "tmdb": "715641",
-    "pop": 1.6,
+    "pop": 1.8,
     "genres": [
      "Drama"
     ]
@@ -1001,7 +1003,7 @@
     "year": "2015",
     "poster": "https://image.tmdb.org/t/p/w342/r2Ea8YIeupb51yFge3kSbhS8cvM.jpg",
     "tmdb": "713989",
-    "pop": 0.1,
+    "pop": 0.2,
     "genres": [
      "Comedy",
      "Drama"
@@ -1014,7 +1016,7 @@
     "year": "2018",
     "poster": "https://image.tmdb.org/t/p/w342/2d4JeSy3kJTruKoWjRHuiBQivJP.jpg",
     "tmdb": "692713",
-    "pop": 0.1,
+    "pop": 0.2,
     "tags": [
      "documentary"
     ],
@@ -1029,7 +1031,7 @@
     "year": "2020",
     "poster": "",
     "tmdb": "692318",
-    "pop": 0.1,
+    "pop": 0,
     "tags": [
      "documentary"
     ],
@@ -1044,7 +1046,7 @@
     "year": "2017",
     "poster": "https://image.tmdb.org/t/p/w342/5DcKxmilAs4pj2E5jZFkh7s0xML.jpg",
     "tmdb": "691409",
-    "pop": 0.3,
+    "pop": 0.2,
     "tags": [
      "documentary"
     ],
@@ -1087,7 +1089,7 @@
     "year": "2009",
     "poster": "",
     "tmdb": "603430",
-    "pop": 0.3,
+    "pop": 0.2,
     "tags": [
      "documentary"
     ],
@@ -1102,7 +1104,7 @@
     "year": "2017",
     "poster": "https://image.tmdb.org/t/p/w342/c2TQCNtSHBYjuRMSr5FvDmw1mF1.jpg",
     "tmdb": "552890",
-    "pop": 0.2,
+    "pop": 0.1,
     "tags": [
      "documentary"
     ],
@@ -1117,7 +1119,7 @@
     "year": "2014",
     "poster": "https://image.tmdb.org/t/p/w342/agIamroFcJqhGUC4YnRpbkpY4PJ.jpg",
     "tmdb": "489294",
-    "pop": 0.3,
+    "pop": 0.4,
     "tags": [
      "documentary"
     ],
@@ -1132,7 +1134,7 @@
     "year": "2011",
     "poster": "https://image.tmdb.org/t/p/w342/xxkRZ6VwCwnij7vhBUpjgtz7BEY.jpg",
     "tmdb": "472519",
-    "pop": 0.1,
+    "pop": 0,
     "tags": [
      "documentary"
     ],
@@ -1176,7 +1178,7 @@
     "tmdb": "405630",
     "rating": "5.9",
     "votes": 9,
-    "pop": 0.6,
+    "pop": 0.8,
     "genres": [
      "Romance",
      "War"
@@ -1205,7 +1207,7 @@
     "tmdb": "383581",
     "rating": "6.8",
     "votes": 4,
-    "pop": 0.4,
+    "pop": 0.5,
     "genres": [
      "Romance"
     ]
@@ -1219,7 +1221,7 @@
     "tmdb": "1422466",
     "rating": "6.5",
     "votes": 2,
-    "pop": 0.5,
+    "pop": 0.4,
     "genres": [
      "Drama",
      "History"
@@ -1249,7 +1251,7 @@
     "tmdb": "433333",
     "rating": "4.0",
     "votes": 1,
-    "pop": 0.4,
+    "pop": 0.5,
     "genres": [
      "History",
      "Drama"
@@ -1277,7 +1279,7 @@
     "year": "1968",
     "poster": "https://image.tmdb.org/t/p/w342/hryg26kqkqJdnEnUYqBJS9lIKBd.jpg",
     "tmdb": "1649211",
-    "pop": 0.3,
+    "pop": 0.4,
     "genres": [
      "Drama",
      "Family",
@@ -1305,7 +1307,7 @@
     "year": "1989",
     "poster": "https://image.tmdb.org/t/p/w342/vaD9uYHtBLX9RgLOHa4tUcjBtLf.jpg",
     "tmdb": "1453827",
-    "pop": 0.7,
+    "pop": 0.9,
     "genres": [
      "Drama",
      "TV Movie"
@@ -1318,7 +1320,7 @@
     "year": "1996",
     "poster": "",
     "tmdb": "1403575",
-    "pop": 0.1,
+    "pop": 0.3,
     "tags": [
      "documentary"
     ],
@@ -1348,7 +1350,7 @@
     "year": "1985",
     "poster": "https://image.tmdb.org/t/p/w342/qNNPmKVRiwYUwDLlgyfdbAiikdo.jpg",
     "tmdb": "1298584",
-    "pop": 0.6,
+    "pop": 0.5,
     "genres": [
      "War",
      "Drama"
@@ -1361,7 +1363,7 @@
     "year": "1998",
     "poster": "https://image.tmdb.org/t/p/w342/4zVX6r0F6pHvUZUjv9GxWH1w1DL.jpg",
     "tmdb": "1266215",
-    "pop": 0.3,
+    "pop": 0.4,
     "tags": [
      "documentary"
     ],
@@ -1376,7 +1378,7 @@
     "year": "1968",
     "poster": "https://image.tmdb.org/t/p/w342/jHh8DZ2kZLRnko4czXTARRFlekb.jpg",
     "tmdb": "833760",
-    "pop": 0.7,
+    "pop": 0.8,
     "genres": [
      "History"
     ]
@@ -1388,7 +1390,7 @@
     "year": "1955",
     "poster": "https://image.tmdb.org/t/p/w342/qhzJS2HxmbvMqph3I24q9YKgPZg.jpg",
     "tmdb": "804684",
-    "pop": 0.4,
+    "pop": 0.5,
     "genres": [
      "Comedy"
     ]
@@ -1400,7 +1402,7 @@
     "year": "1975",
     "poster": "",
     "tmdb": "725541",
-    "pop": 0.4,
+    "pop": 0.5,
     "tags": [
      "documentary"
     ],
@@ -1416,7 +1418,7 @@
     "year": "1975",
     "poster": "",
     "tmdb": "725535",
-    "pop": 0.3,
+    "pop": 0.4,
     "tags": [
      "documentary"
     ],
@@ -1431,7 +1433,7 @@
     "year": "1975",
     "poster": "https://image.tmdb.org/t/p/w342/uCmfmBXjDVDcC73g6qSjMZmpsAD.jpg",
     "tmdb": "725520",
-    "pop": 0.3,
+    "pop": 0.5,
     "tags": [
      "documentary"
     ],
@@ -1446,7 +1448,7 @@
     "year": "1995",
     "poster": "https://image.tmdb.org/t/p/w342/yDNzeeiNhAux7CWArzQpm7XTCP9.jpg",
     "tmdb": "721468",
-    "pop": 0.6,
+    "pop": 0.7,
     "genres": [
      "Drama"
     ]
@@ -1458,7 +1460,7 @@
     "year": "1994",
     "poster": "https://image.tmdb.org/t/p/w342/tfDckKi09d3lrMoJwy1EdHNRRCT.jpg",
     "tmdb": "715641",
-    "pop": 1.6,
+    "pop": 1.8,
     "genres": [
      "Drama"
     ]
@@ -1489,7 +1491,7 @@
     "tmdb": "106067",
     "rating": "2.7",
     "votes": 3,
-    "pop": 3.8,
+    "pop": 3.5,
     "tags": [
      "animation"
     ],
@@ -1505,7 +1507,7 @@
     "year": "2009",
     "poster": "",
     "tmdb": "345549",
-    "pop": 0.1,
+    "pop": 0.2,
     "genres": [
      "Comedy"
     ]
