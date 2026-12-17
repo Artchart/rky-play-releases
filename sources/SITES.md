@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-17 06:07 UTC by the Mirror sources job · 710 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-17 17:57 UTC by the Mirror sources job · 710 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,11 +11,7 @@ Updated 2026-12-17 06:07 UTC by the Mirror sources job · 710 sites in the tabs.
 
 ## New since the last copy
 
-- Aniraku
-- Aniyan
-- Donkey
-- Nflix
-- offside.
+- None
 
 ## Movies (247)
 
