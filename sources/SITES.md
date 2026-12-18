@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-17 17:57 UTC by the Mirror sources job · 710 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-18 17:45 UTC by the Mirror sources job · 710 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -44,7 +44,7 @@ Updated 2026-12-17 17:57 UTC by the Mirror sources job · 710 sites in the tabs.
 - ⭐ **GoPlay**: [goplay.su](https://goplay.su/) · Drama Streaming · *TV, Movies*
 - ⭐ **Internet Archive**: [archive.org](https://archive.org/details/moviesandfilms) · Classics / Public Domain · *Classic, Silent Films*
 - ⭐ **LE MOVIE**: [lemovie.site](https://lemovie.site/) · Dedicated-Server · *4K, Dual Audio, Ad-Toggle*
-- ⭐ **MeowTV**: [meowtv.ru](https://meowtv.ru/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Ad-Toggle*
+- ⭐ **MeowTV**: [meowtv.ru](https://meowtv.ru/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **moanatv.**: [moanatv.lfmx.app](https://moanatv.lfmx.app/beta) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Movy**: [movy.sx](https://www.movy.sx/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **NEPU**: [nepu.io](https://nepu.io/) · Dedicated-Server · *4K*
@@ -62,7 +62,7 @@ Updated 2026-12-17 17:57 UTC by the Mirror sources job · 710 sites in the tabs.
 - ⭐ **SweetFox**: [sweetfox.st](https://sweetfox.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **The Library of Congress**: [loc.gov](https://www.loc.gov/film-and-videos/) · Film Archives · *Movies, Short Films*
 - ⭐ **Tubi**: [tubitv.com](https://tubitv.com) · Free w/ Ads · *Movies, TV, 720p*
-- ⭐ **TungTube**: [media.tung.download](https://media.tung.download/) · Dedicated-Server · *4K, Dual Audio, Pop up + Redirect Free*
+- ⭐ **TungTube**: [media.tung.download](https://media.tung.download/) · Dedicated-Server
 - ⭐ **USNationalArchives**: [youtube.com](https://www.youtube.com/@USNationalArchives) · Film Archives · *Movies, Short Films*
 - ⭐ **Video Search CSE**: [cse.google.com](https://cse.google.com/cse?cx=006516753008110874046:6v9mqdaai6q#gsc.tab=0) · Video Streaming · *Multi-Site Video Search*
 - ⭐ **Vivarium**: [vivarium.st](https://vivarium.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -291,7 +291,7 @@ Updated 2026-12-17 17:57 UTC by the Mirror sources job · 710 sites in the tabs.
 - ⭐ **Ghostflix**: [ghostflix.st](https://ghostflix.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **GoPlay**: [goplay.su](https://goplay.su/) · Drama Streaming · *TV, Movies*
 - ⭐ **LE MOVIE**: [lemovie.site](https://lemovie.site/) · Dedicated-Server · *4K, Dual Audio, Ad-Toggle*
-- ⭐ **MeowTV**: [meowtv.ru](https://meowtv.ru/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Ad-Toggle*
+- ⭐ **MeowTV**: [meowtv.ru](https://meowtv.ru/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **moanatv.**: [moanatv.lfmx.app](https://moanatv.lfmx.app/beta) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Movy**: [movy.sx](https://www.movy.sx/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **NEPU**: [nepu.io](https://nepu.io/) · Dedicated-Server · *4K*
@@ -307,7 +307,7 @@ Updated 2026-12-17 17:57 UTC by the Mirror sources job · 710 sites in the tabs.
 - ⭐ **Spacedom**: [spacedom.live](https://spacedom.live/) · Stream Aggregators · *4K, Dual Audio, Popup + Redirect Free*
 - ⭐ **SweetFox**: [sweetfox.st](https://sweetfox.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Tubi**: [tubitv.com](https://tubitv.com) · Free w/ Ads · *Movies, TV, 720p*
-- ⭐ **TungTube**: [media.tung.download](https://media.tung.download/) · Dedicated-Server · *4K, Dual Audio, Pop up + Redirect Free*
+- ⭐ **TungTube**: [media.tung.download](https://media.tung.download/) · Dedicated-Server
 - ⭐ **Vivarium**: [vivarium.st](https://vivarium.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Vumeto**: [vumeto.live](https://vumeto.live/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Way2Movies**: [way2movies.vip](https://way2movies.vip/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
