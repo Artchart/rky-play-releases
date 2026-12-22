@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-22 06:51 UTC by the Mirror sources job · 696 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,9 +11,9 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 
 ## New since the last copy
 
-- MMAFull
+- Phland
 
-## Movies (242)
+## Movies (239)
 
 - ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources, Popup + Redirect Free*
 - ⭐ **7Movies**: [7movies.mn](https://7movies.mn/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -46,7 +46,7 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - ⭐ **LE MOVIE**: [lemovie.site](https://lemovie.site/) · Dedicated-Server · *4K, Dual Audio*
 - ⭐ **MeowTV**: [meowtv.ru](https://meowtv.ru/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **moanatv.**: [moanatv.live](https://moanatv.live/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
-- ⭐ **Movy**: [movy.sx](https://www.movy.sx/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
+- ⭐ **Movy**: [movy.sc](http://movy.sc/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **NEPU**: [nepu.io](https://nepu.io/) · Dedicated-Server · *4K*
 - ⭐ **Nexa**: [nexa.mov](https://nexa.mov/) · Stream Aggregators · *4K, Popup + Redirect Free*
 - ⭐ **Nico Nico**: [nicovideo.jp](https://www.nicovideo.jp/) · Video Streaming
@@ -76,7 +76,6 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **3eyedraven**: [3eyedraven.watch](https://3eyedraven.watch/) · Stream Aggregators · *1080p, Ad-Toggle*
 - **4Movie**: [4movie.in](https://4movie.in/) · Stream Aggregators · *1080p, Dual Audio, Ad-Toggle, External Subs*
 - **7+**: [7plus.com.au](https://7plus.com.au/) · Free w/ Ads · *Movies, TV, US + AU Only*
-- **Abibli**: [abibli.com](https://abibli.com/) · Dedicated-Server · *720p, Dual Audio, Popup + Redirect Free*
 - **Aloso**: [aloso.vercel.app](https://aloso.vercel.app/) · Multi-Server · *46 Sources, Pop up + Redirect Free*
 - **ARTE**: [arte.tv](https://www.arte.tv/en) · Free w/ Ads · *Movies, TV, Auto-Next*
 - **Asiaflix**: [asiaflix.net](https://asiaflix.net/) · Drama Streaming · *TV, Movies*
@@ -136,7 +135,7 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **Flyflix**: [flyflix.app](https://flyflix.app/) · Multi-Server · *23 Sources, Popup + Redirect Free*
 - **FMFAU**: [fmfau.com](https://fmfau.com/) · P-Stream Forks · *1080p, External Subs, Dual Audio, Popup + Redirect Free*
 - **Found TV**: [watch.foundtv.com](https://watch.foundtv.com/) · Free w/ Ads · *Found Footage Movies, Requires Sign-Up*
-- **frameXTV**: [framextv.fun](https://framextv.fun/) · Stream Aggregators · *4K, External Subs*
+- **frameXTV**: [framextv.app](https://framextv.app/) · Stream Aggregators · *4K, External Subs*
 - **FshareTV**: [fsharetv.co](https://fsharetv.co/) · Dedicated-Server · *1080p*
 - **Fusion Movies**: [www4.fusionmovies.to](https://www4.fusionmovies.to/) · Dedicated-Server · *480p*
 - **GreyBox**: [greyboxtv.stream](https://www.greyboxtv.stream) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
@@ -175,14 +174,13 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **MovieBite**: [moviebite.org](https://moviebite.org/) · Stream Aggregators · *1080p, Ad-Toggle*
 - **MovieBox**: [movieboxonline.net](https://movieboxonline.net) · Dedicated-Server · *1080p, Popup + Redirect Free*
 - **MovieNerds**: [movienerds.site](https://movienerds.site/) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
-- **Moviepire**: [moviepire.ru](https://moviepire.ru/) · Multi-Server · *38 Sources*
 - **Movies To Watch**: [moviestowatch.top](https://www.moviestowatch.top/) · Multi-Server · *25 Sources, Popup + Redirect Free*
 - **MyAsianTV**: [myasiantv.com.bz](https://myasiantv.com.bz/) · Drama Streaming · *TV, Movies*
 - **National Film Archive of Japan**: [meiji.filmarchives.jp](https://meiji.filmarchives.jp/) · Film Archives · *Japanese Film Archive*
 - **National Film Preservation Foundation**: [filmpreservation.org](https://www.filmpreservation.org/preserved-films/screening-room) · Classics / Public Domain
 - **NetPlay**: [netplayz.icu](https://netplayz.icu/) · Stream Aggregators · *1080p, External Subs*
 - **nfb.ca**: [nfb.ca](https://www.nfb.ca/) · Film Archives · *Canadian Film Archive*
-- **Nflix**: [nflixtv.cc](https://nflixtv.cc/) · Stream Aggregators · *4K, External Subs, Pop up + Redirect Free*
+- **Nflix**: [nflixtv.eu](https://nflixtv.eu/) · Stream Aggregators · *4K, External Subs, Pop up + Redirect Free*
 - **NFSA**: [nfsa.gov.au](https://www.nfsa.gov.au/) · Film Archives · *Australian Film Archive*
 - **NGA Taonga**: [ngataonga.org.nz](https://www.ngataonga.org.nz/search-use-collection/search/) · Film Archives · *New Zealand's Audiovisual Archives*
 - **NLS**: [nls.uk](https://www.nls.uk/) · Film Archives · *Scottish Film & Video Archive*
@@ -196,6 +194,7 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **OnDemandChina**: [ondemandchina.com](https://www.ondemandchina.com/) · Drama Streaming · *TV, Movies*
 - **OnionPlay**: [onionplay.ae](https://onionplay.ae/) · Dedicated-Server · *1080p, Switch to Dedicated First Player*
 - **PeerTube**: [joinpeertube.org](https://joinpeertube.org/) · Video Streaming
+- **Phland**: [phland.org](https://phland.org/) · Multi-Server · *38 Sources*
 - **PirateXplay**: [piratexplay.cc](https://piratexplay.cc/home) · Cartoon Streaming · *TV, Movies, Anime*
 - **Platfo Filmo**: [filmo.platfo.es](https://filmo.platfo.es/pages/home) · Film Archives · *Spanish Film Archives*
 - **Play4u**: [play4u.org](https://play4u.org/) · Dedicated-Server · *1080p, Dual Audio, Popup + Redirect Free*
@@ -234,7 +233,6 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **The Travel Film Archive**: [travelfilmarchive.com](https://travelfilmarchive.com/) · Film Archives · *Archival Travel Footage*
 - **ThugTV**: [thugtv.cc](https://thugtv.cc) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle*
 - **TokyVideo**: [tokyvideo.com](https://www.tokyvideo.com/) · Video Streaming
-- **Tonitrus**: [tonitrus.online](https://tonitrus.online/) · Stream Aggregators · *4K, Popup + Redirect Free, External Subs*
 - **TVids**: [tvids.to](https://www.tvids.to/) · Multi-Server · *11 Sources*
 - **ultimedia**: [ultimedia.com](https://www.ultimedia.com/) · Video Streaming
 - **Vanillo**: [vanillo.tv](https://vanillo.tv/) · Video Streaming
@@ -254,11 +252,10 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **Youflex**: [youflex.top](https://youflex.top/) · Multi-Server · *30 Sources, Popup + Redirect Free*
 - **Youplex**: [youplex.site](https://youplex.site/) · Stream Aggregators · *1080p, Dual Audio*
 - **YOW.tv**: [yow.tv](https://yow.tv/) · Free w/ Ads · *Movies, TV, Indie*
-- **Zenox**: [zenox.lol](https://zenox.lol/) · Stream Aggregators · *4K, Dual Audio, External Subs, Popup + Redirect Free*
 - **Zoryva X**: [zoryva.me](https://zoryva.me/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **ZXCSTREAM**: [zxcstream.com](https://zxcstream.com/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
 
-## TV shows (211)
+## TV shows (208)
 
 - ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources, Popup + Redirect Free*
 - ⭐ **7Movies**: [7movies.mn](https://7movies.mn/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -288,7 +285,7 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - ⭐ **LE MOVIE**: [lemovie.site](https://lemovie.site/) · Dedicated-Server · *4K, Dual Audio*
 - ⭐ **MeowTV**: [meowtv.ru](https://meowtv.ru/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **moanatv.**: [moanatv.live](https://moanatv.live/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
-- ⭐ **Movy**: [movy.sx](https://www.movy.sx/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
+- ⭐ **Movy**: [movy.sc](http://movy.sc/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **NEPU**: [nepu.io](https://nepu.io/) · Dedicated-Server · *4K*
 - ⭐ **Nexa**: [nexa.mov](https://nexa.mov/) · Stream Aggregators · *4K, Popup + Redirect Free*
 - ⭐ **NOXX**: [noxx.gg](https://noxx.gg/) · TV Streaming · *TV, 3rd Party Hosts*
@@ -311,7 +308,6 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **3eyedraven**: [3eyedraven.watch](https://3eyedraven.watch/) · Stream Aggregators · *1080p, Ad-Toggle*
 - **4Movie**: [4movie.in](https://4movie.in/) · Stream Aggregators · *1080p, Dual Audio, Ad-Toggle, External Subs*
 - **7+**: [7plus.com.au](https://7plus.com.au/) · Free w/ Ads · *Movies, TV, US + AU Only*
-- **Abibli**: [abibli.com](https://abibli.com/) · Dedicated-Server · *720p, Dual Audio, Popup + Redirect Free*
 - **Adult Swim**: [adultswim.com](https://www.adultswim.com/videos/) · TV Streaming · *Full Adult Swim Episodes*
 - **Aloso**: [aloso.vercel.app](https://aloso.vercel.app/) · Multi-Server · *46 Sources, Pop up + Redirect Free*
 - **ARTE**: [arte.tv](https://www.arte.tv/en) · Free w/ Ads · *Movies, TV, Auto-Next*
@@ -366,7 +362,7 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **Flixvo**: [flixvo.pro](https://flixvo.pro/) · Multi-Server · *30 Sources, Popup + Redirect Free*
 - **Flyflix**: [flyflix.app](https://flyflix.app/) · Multi-Server · *23 Sources, Popup + Redirect Free*
 - **FMFAU**: [fmfau.com](https://fmfau.com/) · P-Stream Forks · *1080p, External Subs, Dual Audio, Popup + Redirect Free*
-- **frameXTV**: [framextv.fun](https://framextv.fun/) · Stream Aggregators · *4K, External Subs*
+- **frameXTV**: [framextv.app](https://framextv.app/) · Stream Aggregators · *4K, External Subs*
 - **FshareTV**: [fsharetv.co](https://fsharetv.co/) · Dedicated-Server · *1080p*
 - **FunnierMoments**: [funniermoments.net](https://www.funniermoments.net/) · Cartoon Streaming · *TV*
 - **Fusion Movies**: [www4.fusionmovies.to](https://www4.fusionmovies.to/) · Dedicated-Server · *480p*
@@ -405,12 +401,11 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **MovieBite**: [moviebite.org](https://moviebite.org/) · Stream Aggregators · *1080p, Ad-Toggle*
 - **MovieBox**: [movieboxonline.net](https://movieboxonline.net) · Dedicated-Server · *1080p, Popup + Redirect Free*
 - **MovieNerds**: [movienerds.site](https://movienerds.site/) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
-- **Moviepire**: [moviepire.ru](https://moviepire.ru/) · Multi-Server · *38 Sources*
 - **Movies To Watch**: [moviestowatch.top](https://www.moviestowatch.top/) · Multi-Server · *25 Sources, Popup + Redirect Free*
 - **MyAsianTV**: [myasiantv.com.bz](https://myasiantv.com.bz/) · Drama Streaming · *TV, Movies*
 - **MyRM**: [myrunningman.com](https://myrunningman.com/) · TV Streaming · *My Running Man Episodes*
 - **NetPlay**: [netplayz.icu](https://netplayz.icu/) · Stream Aggregators · *1080p, External Subs*
-- **Nflix**: [nflixtv.cc](https://nflixtv.cc/) · Stream Aggregators · *4K, External Subs, Pop up + Redirect Free*
+- **Nflix**: [nflixtv.eu](https://nflixtv.eu/) · Stream Aggregators · *4K, External Subs, Pop up + Redirect Free*
 - **No-Laughing Batsu Game List**: [redd.it](https://redd.it/2fgm9p) · TV Streaming
 - **NontonFlix**: [nontonflix.com](https://nontonflix.com/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Pop up + Redirect Free*
 - **NOVA**: [novahd.cc](https://novahd.cc/) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
@@ -419,6 +414,7 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **OnDemandChina**: [ondemandchina.com](https://www.ondemandchina.com/) · Drama Streaming · *TV, Movies*
 - **OnionPlay**: [onionplay.ae](https://onionplay.ae/) · Dedicated-Server · *1080p, Switch to Dedicated First Player*
 - **Parade TV**: [taylor.fyi](https://taylor.fyi/parade/) · TV Streaming · *Macy's Thanksgiving Day Parade Archive (1924 to Now)*
+- **Phland**: [phland.org](https://phland.org/) · Multi-Server · *38 Sources*
 - **PirateXplay**: [piratexplay.cc](https://piratexplay.cc/home) · Cartoon Streaming · *TV, Movies, Anime*
 - **Play4u**: [play4u.org](https://play4u.org/) · Dedicated-Server · *1080p, Dual Audio, Popup + Redirect Free*
 - **Playary**: [playary.com](https://www.playary.com/) · Free w/ Ads · *Movies, TV*
@@ -451,7 +447,6 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **Taskmaster**: [rentry.co](https://rentry.co/bbbr4cfr) · TV Streaming · *Full Taskmaster Episodes*
 - **The Silent Library**: [thesilentlibrary.com](https://thesilentlibrary.com/) · TV Streaming · *Japanese Game Shows*
 - **ThugTV**: [thugtv.cc](https://thugtv.cc) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle*
-- **Tonitrus**: [tonitrus.online](https://tonitrus.online/) · Stream Aggregators · *4K, Popup + Redirect Free, External Subs*
 - **ToonTales**: [toontales.net](https://www.toontales.net/) · Cartoon Streaming · *Classic, TV*
 - **TV Streaming CSE**: [cse.google.com](https://cse.google.com/cse?cx=006516753008110874046:hrhinud6efg) · TV Streaming
 - **TVids**: [tvids.to](https://www.tvids.to/) · Multi-Server · *11 Sources*
@@ -468,7 +463,6 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **Youflex**: [youflex.top](https://youflex.top/) · Multi-Server · *30 Sources, Popup + Redirect Free*
 - **Youplex**: [youplex.site](https://youplex.site/) · Stream Aggregators · *1080p, Dual Audio*
 - **YOW.tv**: [yow.tv](https://yow.tv/) · Free w/ Ads · *Movies, TV, Indie*
-- **Zenox**: [zenox.lol](https://zenox.lol/) · Stream Aggregators · *4K, Dual Audio, External Subs, Popup + Redirect Free*
 - **Zoryva X**: [zoryva.me](https://zoryva.me/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **ZXCSTREAM**: [zxcstream.com](https://zxcstream.com/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
 
@@ -525,7 +519,7 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **JustAnime**: [justanime.to](https://justanime.to/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **JustIndex**: [justindex.cc](https://justindex.cc/) · Anime Streaming · *Anime Site Index*
 - **Kawaii Anime**: [kawaiianime.cc](https://kawaiianime.cc/) · Anime Streaming · *Sub, Dub*
-- **KickAssAnime**: [kaa.lt](https://kaa.lt/) · Anime Streaming · *Sub, Dub, Auto-Next*
+- **KickAssAnime**: [kaa.al](https://kaa.al/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **KOIanime**: [koianime.lol](https://koianime.lol/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **KoToTV**: [kototv.to](https://kototv.to/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **Kuroiru**: [kuroiru.co](https://kuroiru.co/) · Anime Streaming · *Multi-Site Anime Search*
@@ -533,7 +527,7 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **Kyren**: [kyren.moe](https://kyren.moe/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **LMANIME**: [lmanime.com](https://lmanime.com/) · Anime Streaming · *Donghua, Sub*
 - **Lucifer Donghua**: [luciferdonghua.in](https://luciferdonghua.in/) · Anime Streaming · *Donghua, Sub*
-- **Lunar**: [lunarx.to](https://lunarx.to/) · Anime Streaming · *Sub, Dub*
+- **Lunar**: [lunarx.cz](https://lunarx.cz/) · Anime Streaming · *Sub, Dub*
 - **MeguAnimes**: [meguanime.com](https://meguanime.com/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **Pahenime**: [pahenime.com](https://pahenime.com/) · Anime Streaming · *Sub*
 - **PirateXplay**: [piratexplay.cc](https://piratexplay.cc/home) · Cartoon Streaming · *TV, Movies, Anime*
@@ -588,7 +582,7 @@ Updated 2026-12-21 21:10 UTC by the Mirror sources job · 702 sites in the tabs.
 - **FalconStreams**: [falconstreams.st](https://falconstreams.st/) · Live Sports
 - **Fantastic Soda**: [fantasticsoda.com](https://fantasticsoda.com/) · Live Sports
 - **FawaNews**: [fawanews.sc](http://www.fawanews.sc/) · Live Sports
-- **FCTV33**: [fctv33go.quest](https://www.fctv33go.quest/) · Live Sports
+- **FCTV33**: [fctv33go.rest](https://www.fctv33go.rest/) · Live Sports
 - **FootballOrigin**: [footballorgin.com](https://www.footballorgin.com/) · Sports Replays · *Football Replays*
 - **FreeF1**: [freef1.online](https://www.freef1.online/) · Live Sports · *Motorsports*
 - **FreeTVGarden**: [freetvgarden.com](https://freetvgarden.com/) · Live TV · *TV, Sports, Globe Style*
