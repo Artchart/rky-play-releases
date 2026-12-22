@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-22 06:51 UTC by the Mirror sources job · 696 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-22 19:28 UTC by the Mirror sources job · 695 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,9 +11,9 @@ Updated 2026-12-22 06:51 UTC by the Mirror sources job · 696 sites in the tabs.
 
 ## New since the last copy
 
-- Phland
+- Cinevid
 
-## Movies (239)
+## Movies (238)
 
 - ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources, Popup + Redirect Free*
 - ⭐ **7Movies**: [7movies.mn](https://7movies.mn/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -180,7 +180,6 @@ Updated 2026-12-22 06:51 UTC by the Mirror sources job · 696 sites in the tabs.
 - **National Film Preservation Foundation**: [filmpreservation.org](https://www.filmpreservation.org/preserved-films/screening-room) · Classics / Public Domain
 - **NetPlay**: [netplayz.icu](https://netplayz.icu/) · Stream Aggregators · *1080p, External Subs*
 - **nfb.ca**: [nfb.ca](https://www.nfb.ca/) · Film Archives · *Canadian Film Archive*
-- **Nflix**: [nflixtv.eu](https://nflixtv.eu/) · Stream Aggregators · *4K, External Subs, Pop up + Redirect Free*
 - **NFSA**: [nfsa.gov.au](https://www.nfsa.gov.au/) · Film Archives · *Australian Film Archive*
 - **NGA Taonga**: [ngataonga.org.nz](https://www.ngataonga.org.nz/search-use-collection/search/) · Film Archives · *New Zealand's Audiovisual Archives*
 - **NLS**: [nls.uk](https://www.nls.uk/) · Film Archives · *Scottish Film & Video Archive*
@@ -255,7 +254,7 @@ Updated 2026-12-22 06:51 UTC by the Mirror sources job · 696 sites in the tabs.
 - **Zoryva X**: [zoryva.me](https://zoryva.me/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **ZXCSTREAM**: [zxcstream.com](https://zxcstream.com/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
 
-## TV shows (208)
+## TV shows (207)
 
 - ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources, Popup + Redirect Free*
 - ⭐ **7Movies**: [7movies.mn](https://7movies.mn/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -405,7 +404,6 @@ Updated 2026-12-22 06:51 UTC by the Mirror sources job · 696 sites in the tabs.
 - **MyAsianTV**: [myasiantv.com.bz](https://myasiantv.com.bz/) · Drama Streaming · *TV, Movies*
 - **MyRM**: [myrunningman.com](https://myrunningman.com/) · TV Streaming · *My Running Man Episodes*
 - **NetPlay**: [netplayz.icu](https://netplayz.icu/) · Stream Aggregators · *1080p, External Subs*
-- **Nflix**: [nflixtv.eu](https://nflixtv.eu/) · Stream Aggregators · *4K, External Subs, Pop up + Redirect Free*
 - **No-Laughing Batsu Game List**: [redd.it](https://redd.it/2fgm9p) · TV Streaming
 - **NontonFlix**: [nontonflix.com](https://nontonflix.com/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Pop up + Redirect Free*
 - **NOVA**: [novahd.cc](https://novahd.cc/) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
@@ -544,7 +542,7 @@ Updated 2026-12-22 06:51 UTC by the Mirror sources job · 696 sites in the tabs.
 - **Zanix**: [zanix.tr](https://zanix.tr/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **Zenbu**: [zen-bu.cc](https://zen-bu.cc/) · Anime Streaming · *Sub, Dub, Auto-Next*
 
-## Sports (111)
+## Sports (112)
 
 - ⭐ **1Max**: [1max.top](https://1max.top/) · Sports Replays · *MMA, Wrestling, Boxing Replays*
 - ⭐ **720pier**: [720pier.ru](https://720pier.ru/) · Sports Replays · *Sports Replays, Torrents*
@@ -573,6 +571,7 @@ Updated 2026-12-22 06:51 UTC by the Mirror sources job · 696 sites in the tabs.
 - **Baked.live**: [baked.live](https://baked.live/) · Live Sports · *MMA, Wrestling*
 - **BasketballReplays**: [basketballreplays.net](https://basketballreplays.net/) · Sports Replays · *Basketball Replays*
 - **BINTV**: [bintv.app](https://www.bintv.app) · Live Sports
+- **Cinevid**: [cinevid.link](https://cinevid.link/) · Live Sports
 - **Classic Sports Fanatic**: [youtube.com](https://www.youtube.com/@classicsportsfanatic7183/playlists) · Sports Replays · *Full Classic Sports Replays*
 - **CMVTV**: [cmv-tv.pages.dev](https://cmv-tv.pages.dev/) · Live Sports
 - **CricHD**: [crichd.es](https://crichd.es/) · Live Sports
