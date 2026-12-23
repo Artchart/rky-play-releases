@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-23 06:16 UTC by the Mirror sources job · 695 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-23 19:08 UTC by the Mirror sources job · 695 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,7 +11,7 @@ Updated 2026-12-23 06:16 UTC by the Mirror sources job · 695 sites in the tabs.
 
 ## New since the last copy
 
-- None
+- StreamlyFun
 
 ## Movies (238)
 
@@ -114,7 +114,6 @@ Updated 2026-12-23 06:16 UTC by the Mirror sources job · 695 sites in the tabs.
 - **Downloads-Anymovies**: [downloads-anymovies.co](https://www.downloads-anymovies.co/) · Dedicated-Server · *1080p*
 - **Dramahood**: [dramahood.mom](https://dramahood.mom/) · Drama Streaming · *TV, Movies*
 - **DramaHQ**: [dramahq.tv](https://dramahq.tv/) · Drama Streaming · *TV, Movies*
-- **DramaNice**: [dramanice.boo](https://dramanice.boo/) · Drama Streaming · *TV, Movies*
 - **DuaFile**: [download.duafile.com](https://download.duafile.com/) · Multi-Server · *57 Sources*
 - **DVIDS**: [dvidshub.net](https://www.dvidshub.net/) · Film Archives · *Military Video Archives*
 - **Eastern European Movies**: [easterneuropeanmovies.com](https://easterneuropeanmovies.com/) · Film Archives · *Eastern European Film Archive*
@@ -166,7 +165,7 @@ Updated 2026-12-23 06:16 UTC by the Mirror sources job · 695 sites in the tabs.
 - **Mapple**: [mapple.fun](https://mapple.fun/) · Stream Aggregators · *4K, External Subs*
 - **Meowly**: [meowly.qzz.io](https://meowly.qzz.io/) · Multi-Server · *12 Sources*
 - **MilkBox**: [milkbox.fyi](https://milkbox.fyi/) · Multi-Server · *40 Sources, Popup + Redirect Free*
-- **Moonflix**: [moonflix.website](https://moonflix.website/) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
+- **Moonflix**: [moonflix.website](https://moonflix.website/) · Stream Aggregators · *1080p, Dual Audio, Ad-Toggle*
 - **moonflix**: [moonflix.com](https://moonflix.com/) · Classics / Public Domain · *Restored, Colorized Classic Films, Shows*
 - **MotionBox**: [omega.gg](https://omega.gg/MotionBox/) · Video Streaming · *Online Video Aggregation App*
 - **Movi47**: [movi47.site](https://movi47.site/) · Stream Aggregators · *4K, Dual Audio*
@@ -207,7 +206,7 @@ Updated 2026-12-23 06:16 UTC by the Mirror sources job · 695 sites in the tabs.
 - **Reelby**: [reelby.st](https://reelby.st/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
 - **RetroFlix**: [retroflix.org](https://retroflix.org/) · Classics / Public Domain · *Classic Films*
 - **RidoMovies**: [ridomovie.to](https://ridomovie.to/) · Dedicated-Server · *1080p, External Subs*
-- **RIVO**: [rivo.st](https://rivo.st/) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
+- **RIVO**: [rivo.st](https://rivo.st/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle*
 - **Roku**: [therokuchannel.roku.com](https://therokuchannel.roku.com/) · Free w/ Ads · *Movies, TV, US Only*
 - **Rumble**: [rumble.com](https://rumble.com/) · Video Streaming · *Requires VPN in Some Countries*
 - **RussianFilmHub**: [russianfilmhub.com](https://russianfilmhub.com/) · Film Archives · *Russian Films*
@@ -223,6 +222,7 @@ Updated 2026-12-23 06:16 UTC by the Mirror sources job · 695 sites in the tabs.
 - **StreameX**: [streamex.hn](https://streamex.hn/) · Multi-Server · *15 Sources, Popup + Redirect Free*
 - **Streaming CSE**: [cse.google.com](https://cse.google.com/cse?cx=006516753008110874046:cfdhwy9o57g##gsc.tab=0) · Multi-Server · *Multi-Site Search*
 - **StreamingUnity**: [streamingunity.day](https://streamingunity.day/) · Dedicated-Server · *720p, Dual Audio, Popup + Redirect Free*
+- **StreamlyFun**: [streamlyfun.nl](https://streamlyfun.nl/) · Stream Aggregators · *4K, Popup + Redirect Free*
 - **StreamWatch**: [streamwatch.online](https://streamwatch.online/) · P-Stream Forks · *1080p, External Subs*
 - **SubSL**: [subsl.top](https://subsl.top/) · Dedicated-Server · *1080p*
 - **SvStream**: [svstream.cc](https://svstream.cc/) · Stream Aggregators · *4K, External Subs, Ad-Toggle*
@@ -344,7 +344,6 @@ Updated 2026-12-23 06:16 UTC by the Mirror sources job · 695 sites in the tabs.
 - **DramaFren**: [dramafren.org](https://dramafren.org/) · Drama Streaming · *Vertical Dramas, Mini-Series*
 - **Dramahood**: [dramahood.mom](https://dramahood.mom/) · Drama Streaming · *TV, Movies*
 - **DramaHQ**: [dramahq.tv](https://dramahq.tv/) · Drama Streaming · *TV, Movies*
-- **DramaNice**: [dramanice.boo](https://dramanice.boo/) · Drama Streaming · *TV, Movies*
 - **DuaFile**: [download.duafile.com](https://download.duafile.com/) · Multi-Server · *57 Sources*
 - **Eddvault**: [eddvault.notion.site](https://eddvault.notion.site/Eddvault-3b7700da57bd4d429b927c1733ccb772) · Cartoon Streaming · *Eddsworld Content Archive*
 - **Einthusan**: [einthusan.tv](https://einthusan.tv/intro/) · Drama Streaming · *Movies, VPN May Be Required*
@@ -393,7 +392,7 @@ Updated 2026-12-23 06:16 UTC by the Mirror sources job · 695 sites in the tabs.
 - **MegaCartoons**: [megacartoons.net](https://www.megacartoons.net/) · Cartoon Streaming · *TV*
 - **Meowly**: [meowly.qzz.io](https://meowly.qzz.io/) · Multi-Server · *12 Sources*
 - **MilkBox**: [milkbox.fyi](https://milkbox.fyi/) · Multi-Server · *40 Sources, Popup + Redirect Free*
-- **Moonflix**: [moonflix.website](https://moonflix.website/) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
+- **Moonflix**: [moonflix.website](https://moonflix.website/) · Stream Aggregators · *1080p, Dual Audio, Ad-Toggle*
 - **moonflix**: [moonflix.com](https://moonflix.com/) · Classics / Public Domain · *Restored, Colorized Classic Films, Shows*
 - **Movi47**: [movi47.site](https://movi47.site/) · Stream Aggregators · *4K, Dual Audio*
 - **Movie Night**: [movienig.ht](https://movienig.ht/) · Stream Aggregators · *1080p, Ad-Toggle*
@@ -424,7 +423,7 @@ Updated 2026-12-23 06:16 UTC by the Mirror sources job · 695 sites in the tabs.
 - **Reeflix**: [reeflix.st](https://reeflix.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - **Reelby**: [reelby.st](https://reelby.st/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
 - **RidoMovies**: [ridomovie.to](https://ridomovie.to/) · Dedicated-Server · *1080p, External Subs*
-- **RIVO**: [rivo.st](https://rivo.st/) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
+- **RIVO**: [rivo.st](https://rivo.st/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle*
 - **Roku**: [therokuchannel.roku.com](https://therokuchannel.roku.com/) · Free w/ Ads · *Movies, TV, US Only*
 - **Screenscape**: [screenscape.me](https://screenscape.me/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **SFBTV**: [diva.sfsu.edu](https://diva.sfsu.edu/collections/sfbatv) · TV Streaming · *San Francisco TV Archive*
@@ -437,6 +436,7 @@ Updated 2026-12-23 06:16 UTC by the Mirror sources job · 695 sites in the tabs.
 - **StreameX**: [streamex.hn](https://streamex.hn/) · Multi-Server · *15 Sources, Popup + Redirect Free*
 - **Streaming CSE**: [cse.google.com](https://cse.google.com/cse?cx=006516753008110874046:cfdhwy9o57g##gsc.tab=0) · Multi-Server · *Multi-Site Search*
 - **StreamingUnity**: [streamingunity.day](https://streamingunity.day/) · Dedicated-Server · *720p, Dual Audio, Popup + Redirect Free*
+- **StreamlyFun**: [streamlyfun.nl](https://streamlyfun.nl/) · Stream Aggregators · *4K, Popup + Redirect Free*
 - **StreamWatch**: [streamwatch.online](https://streamwatch.online/) · P-Stream Forks · *1080p, External Subs*
 - **SubSL**: [subsl.top](https://subsl.top/) · Dedicated-Server · *1080p*
 - **SuperCartoons**: [supercartoons.net](https://www.supercartoons.net/) · Cartoon Streaming · *Classic, TV*
