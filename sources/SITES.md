@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-26 17:44 UTC by the Mirror sources job · 697 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,7 +11,8 @@ Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs.
 
 ## New since the last copy
 
-- None
+- HideScore
+- Pomfy
 
 ## Movies (238)
 
@@ -140,7 +141,7 @@ Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs.
 - **Fusion Movies**: [www4.fusionmovies.to](https://www4.fusionmovies.to/) · Dedicated-Server · *480p*
 - **GreyBox**: [greyboxtv.stream](https://www.greyboxtv.stream) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
 - **HDToday**: [hdtoday.com.tr](https://hdtoday.com.tr/) · Multi-Server · *38 Sources, Pop up + Redirect Free*
-- **Heartive**: [heartives.pages.dev](https://heartives.pages.dev/) · Multi-Server · *12 Sources, Ad-Toggle*
+- **Heartive**: [heartive.watch](https://heartive.watch/) · Multi-Server · *12 Sources, Ad-Toggle*
 - **Historic Films**: [historicfilms.com](https://www.historicfilms.com/) · Classics / Public Domain · *Historic, Preserved Films*
 - **HiveX**: [hivex.stream](https://hivex.stream/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - **HollyMovieHD**: [hollymoviehd.cc](https://hollymoviehd.cc/) · Dedicated-Server · *1080p*
@@ -191,7 +192,7 @@ Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs.
 - **odysee**: [odysee.com](https://odysee.com/) · Video Streaming
 - **Old Timey Computer Show**: [otcs.minuspoint.com](https://otcs.minuspoint.com/schedule.html) · Classics / Public Domain · *Live Retro Computer, Game Media Streams*
 - **OnDemandChina**: [ondemandchina.com](https://www.ondemandchina.com/) · Drama Streaming · *TV, Movies*
-- **OnionPlay**: [onionplay.ae](https://onionplay.ae/) · Dedicated-Server · *1080p, Switch to Dedicated First Player*
+- **OnionPlay**: [onionplay.media](https://onionplay.media/) · Dedicated-Server · *1080p, Switch to Dedicated First Player*
 - **PeerTube**: [joinpeertube.org](https://joinpeertube.org/) · Video Streaming
 - **Phland**: [phland.org](https://phland.org/) · Multi-Server · *38 Sources*
 - **PirateXplay**: [piratexplay.cc](https://piratexplay.cc/home) · Cartoon Streaming · *TV, Movies, Anime*
@@ -368,7 +369,7 @@ Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs.
 - **GreyBox**: [greyboxtv.stream](https://www.greyboxtv.stream) · Stream Aggregators · *1080p, Dual Audio, Popup + Redirect Free*
 - **HDclump**: [hdclump.com](https://hdclump.com/) · TV Streaming · *Documentaries, Cooking, Gardening*
 - **HDToday**: [hdtoday.com.tr](https://hdtoday.com.tr/) · Multi-Server · *38 Sources, Pop up + Redirect Free*
-- **Heartive**: [heartives.pages.dev](https://heartives.pages.dev/) · Multi-Server · *12 Sources, Ad-Toggle*
+- **Heartive**: [heartive.watch](https://heartive.watch/) · Multi-Server · *12 Sources, Ad-Toggle*
 - **HISTORY**: [play.history.com](https://play.history.com/) · TV Streaming · *Full History, A+E Episodes*
 - **HiveX**: [hivex.stream](https://hivex.stream/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - **HollyMovieHD**: [hollymoviehd.cc](https://hollymoviehd.cc/) · Dedicated-Server · *1080p*
@@ -410,7 +411,7 @@ Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs.
 - **NUUH**: [nuuh.lat](https://nuuh.lat/) · Stream Aggregators · *4K, Dual Audio, Popup + Redirect Free*
 - **Nxsha**: [web.nxsha.app](https://web.nxsha.app/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **OnDemandChina**: [ondemandchina.com](https://www.ondemandchina.com/) · Drama Streaming · *TV, Movies*
-- **OnionPlay**: [onionplay.ae](https://onionplay.ae/) · Dedicated-Server · *1080p, Switch to Dedicated First Player*
+- **OnionPlay**: [onionplay.media](https://onionplay.media/) · Dedicated-Server · *1080p, Switch to Dedicated First Player*
 - **Parade TV**: [taylor.fyi](https://taylor.fyi/parade/) · TV Streaming · *Macy's Thanksgiving Day Parade Archive (1924 to Now)*
 - **Phland**: [phland.org](https://phland.org/) · Multi-Server · *38 Sources*
 - **PirateXplay**: [piratexplay.cc](https://piratexplay.cc/home) · Cartoon Streaming · *TV, Movies, Anime*
@@ -464,9 +465,10 @@ Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs.
 - **Zoryva X**: [zoryva.me](https://zoryva.me/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **ZXCSTREAM**: [zxcstream.com](https://zxcstream.com/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
 
-## Anime (76)
+## Anime (75)
 
 - ⭐ **Ani.pm**: [anipm.pk](https://anipm.pk/) · Anime Streaming · *Sub, Dub*
+- ⭐ **AniChan**: [anichan.to](https://anichan.to/) · Anime Streaming · *Sub, Dub*
 - ⭐ **Anidap**: [anidap.lol](https://anidap.lol) · Anime Streaming · *Sub, Dub, Auto-Next*
 - ⭐ **AniLight**: [anilight.live](https://anilight.live/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - ⭐ **animepahe**: [animepahe.pw](https://animepahe.pw/) · Anime Streaming · *Hard Sub, Dub, Some NSFW*
@@ -486,7 +488,6 @@ Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs.
 - ⭐ **WeebTube**: [weebtube.cc](https://weebtube.cc/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **2Dhive**: [2dhive.com](https://2dhive.com/) · Anime Streaming · *Sub, Dub*
 - **9anime**: [9animstv.to](https://9animstv.to/) · Anime Streaming · *Sub, Dub*
-- **AniChan**: [anichan.to](https://anichan.to/) · Anime Streaming · *Sub, Dub*
 - **Aniclover**: [aniclover.cc](https://aniclover.cc/) · Anime Streaming · *Sub, Dub*
 - **Anify**: [anify.to](https://anify.to/) · Anime Streaming · *Sub, Dub*
 - **AniGato**: [anigato.lol](https://anigato.lol/) · Anime Streaming · *Sub, Dub, Auto-Next*
@@ -498,7 +499,6 @@ Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs.
 - **AnimeHeaven**: [animeheaven.me](https://animeheaven.me/) · Anime Streaming · *Sub*
 - **AnimeKhor**: [animekhor.org](https://animekhor.org/) · Anime Streaming · *Donghua, Sub*
 - **AnimeOnsen**: [animeonsen.xyz](https://animeonsen.xyz/) · Anime Streaming · *Sub, 720p*
-- **AnimeParadise**: [animeparadise.moe](https://www.animeparadise.moe/) · Anime Streaming · *Sub, Dub*
 - **AnimeStream**: [anime.uniquestream.net](https://anime.uniquestream.net/) · Anime Streaming · *Sub*
 - **animeTVplus**: [animetvplus.xyz](https://animetvplus.xyz/) · Anime Streaming · *Sub, Dub*
 - **AnimeXin**: [animexin.dev](https://animexin.dev/) · Anime Streaming · *Donghua, Sub*
@@ -543,7 +543,7 @@ Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs.
 - **Zanix**: [zanix.tr](https://zanix.tr/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **Zenbu**: [zen-bu.cc](https://zen-bu.cc/) · Anime Streaming · *Sub, Dub, Auto-Next*
 
-## Sports (113)
+## Sports (114)
 
 - ⭐ **1Max**: [1max.top](https://1max.top/) · Sports Replays · *MMA, Wrestling, Boxing Replays*
 - ⭐ **720pier**: [720pier.ru](https://720pier.ru/) · Sports Replays · *Sports Replays, Torrents*
@@ -582,7 +582,7 @@ Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs.
 - **FalconStreams**: [falconstreams.st](https://falconstreams.st/) · Live Sports
 - **Fantastic Soda**: [fantasticsoda.com](https://fantasticsoda.com/) · Live Sports
 - **FawaNews**: [fawanews.sc](http://www.fawanews.sc/) · Live Sports
-- **FCTV33**: [fctv33go.rest](https://www.fctv33go.rest/) · Live Sports
+- **FCTV33**: [fctv33go.casa](https://www.fctv33go.casa/) · Live Sports
 - **FootballOrigin**: [footballorgin.com](https://www.footballorgin.com/) · Sports Replays · *Football Replays*
 - **FreeF1**: [freef1.online](https://www.freef1.online/) · Live Sports · *Motorsports*
 - **FreeTVGarden**: [freetvgarden.com](https://freetvgarden.com/) · Live TV · *TV, Sports, Globe Style*
@@ -592,6 +592,7 @@ Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs.
 - **Futbol-X**: [futbol-x.xyz](https://www.futbol-x.xyz/) · Live Sports · *Live Events*
 - **Guide TV**: [guidetv.live](https://guidetv.live/) · Live Sports · *Football*
 - **GuruXsports**: [gurux.sportsguru.st](https://gurux.sportsguru.st/) · Live Sports
+- **HideScore**: [hidescore.com](https://hidescore.com/) · Sports Replays · *Spoiler-Free Sports Highlights, Ratings, Schedule*
 - **HooFoot**: [hoofoot.net](https://hoofoot.net/) · Sports Replays · *Football Highlights*
 - **kool.to**: [kool.ws](https://kool.ws/) · Live TV · *TV, Sports, European*
 - **Live Snooker Guide**: [redd.it](https://redd.it/1ibz2yz) · Live Sports · *Snooker*
@@ -644,7 +645,7 @@ Updated 2026-12-26 06:13 UTC by the Mirror sources job · 697 sites in the tabs.
 - **Strumyk**: [strumyk.pk](https://strumyk.pk/) · Live Sports
 - **Tap4Sport**: [tap4sport.st](https://tap4sport.st/) · Live Sports
 - **TheTVApp**: [thetvapp.plus](https://thetvapp.plus/) · Live Sports
-- **Time Soccer TV**: [timesoccertv.com](https://timesoccertv.com/) · Sports Replays · *Football Replays*
+- **Time Soccer TV**: [timesoccer.tv](https://timesoccer.tv/) · Sports Replays · *Football Replays*
 - **Tiz-Cycling**: [tiz-cycling.tv](https://tiz-cycling.tv/) · Live Sports · *Cycling*
 - **TNA / Impact Replays**: [youtube.com](https://www.youtube.com/playlist?list=PLSadBNbijyoGV44wd96Fda7-GDYh9UktC) · Sports Replays · *TNA, Impact Wrestling Replays*
 - **TotalSportek**: [totalsport-ek.st](https://totalsport-ek.st/) · Live Sports
