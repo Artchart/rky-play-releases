@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-26 17:44 UTC by the Mirror sources job · 697 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-27 06:00 UTC by the Mirror sources job · 697 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,8 +11,7 @@ Updated 2026-12-26 17:44 UTC by the Mirror sources job · 697 sites in the tabs.
 
 ## New since the last copy
 
-- HideScore
-- Pomfy
+- None
 
 ## Movies (238)
 
