@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-29 07:24 UTC by the Mirror sources job · 708 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-29 20:09 UTC by the Mirror sources job · 708 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -41,7 +41,6 @@ Updated 2026-12-29 07:24 UTC by the Mirror sources job · 708 sites in the tabs.
 - ⭐ **dulo**: [dulo.foo](https://dulo.foo/) · Stream Aggregators · *4K, External Subs, Ad-Toggle*
 - ⭐ **EE3**: [ee3.me](https://ee3.me/) · Dedicated-Server · *1080p, Pop up + Redirect Free, Invite Codes: mpgh or 1hack, Requires Sign-Up*
 - ⭐ **Fireflix**: [fireflix4.pages.dev](https://fireflix4.pages.dev/) · Multi-Server · *7 Sources*
-- ⭐ **Flixer**: [flixer.gd](https://flixer.gd) · Stream Aggregators · *1080p, Ad-Toggle*
 - ⭐ **FlyStream**: [flystream.net](https://flystream.net/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Ghostflix**: [ghostflix.st](https://ghostflix.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **GoPlay**: [goplay.su](https://goplay.su/) · Drama Streaming · *TV, Movies*
@@ -130,6 +129,7 @@ Updated 2026-12-29 07:24 UTC by the Mirror sources job · 708 sites in the tabs.
 - **FilmsByTheYear**: [youtube.com](https://www.youtube.com/@FilmsbyTheYear/playlists) · Classics / Public Domain · *Classic Films Playlists, YouTube*
 - **Filmzie**: [filmzie.com](https://filmzie.com/) · Free w/ Ads · *Movies, TV*
 - **FishyStream**: [fishystream-app.pages.dev](https://fishystream-app.pages.dev/) · Multi-Server · *24 Sources, Popup + Redirect Free*
+- **Flixer**: [flixer.gd](https://flixer.gd) · Stream Aggregators · *720p, Ad-Toggle*
 - **FlixFusion**: [flixfusion.cyou](https://flixfusion.cyou/) · Multi-Server · *40 Sources*
 - **FlixHeaven**: [flixheaven.com](https://flixheaven.com/) · Stream Aggregators · *1080p, Dual Audio, Ad-Toggle*
 - **FlixHouse**: [flixhouse.com](https://flixhouse.com/) · Free w/ Ads · *Indie Movies*
@@ -162,7 +162,7 @@ Updated 2026-12-29 07:24 UTC by the Mirror sources job · 708 sites in the tabs.
 - **Kofi**: [kofi.mov](https://kofi.mov/) · Stream Aggregators · *720p*
 - **kstream**: [kdesa.stream](https://kdesa.stream/) · P-Stream Forks · *1080p, Dual Audio, External Subs*
 - **Levidia**: [levidia.ch](https://www.levidia.ch/) · Dedicated-Server · *720p*
-- **Lightflix**: [lightflix.app](https://lightflix.app/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
+- **Lightflix**: [lightflix.app](https://lightflix.app/) · Stream Aggregators · *4K, Dual Audio, External Subs*
 - **LookMovie**: [lookmovie2.to](https://lookmovie2.to/) · Dedicated-Server · *480p, External Subs, Popup + Redirect Free*
 - **M-Zone**: [m-zone.cc](https://m-zone.cc/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Popup + Redirect Free*
 - **M4uHD**: [m4uhd.vip](https://m4uhd.vip) · Dedicated-Server · *1080p, Popup + Redirect Free*
@@ -284,7 +284,6 @@ Updated 2026-12-29 07:24 UTC by the Mirror sources job · 708 sites in the tabs.
 - ⭐ **dulo**: [dulo.foo](https://dulo.foo/) · Stream Aggregators · *4K, External Subs, Ad-Toggle*
 - ⭐ **EE3**: [ee3.me](https://ee3.me/) · Dedicated-Server · *1080p, Pop up + Redirect Free, Invite Codes: mpgh or 1hack, Requires Sign-Up*
 - ⭐ **Fireflix**: [fireflix4.pages.dev](https://fireflix4.pages.dev/) · Multi-Server · *7 Sources*
-- ⭐ **Flixer**: [flixer.gd](https://flixer.gd) · Stream Aggregators · *1080p, Ad-Toggle*
 - ⭐ **FlyStream**: [flystream.net](https://flystream.net/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Ghostflix**: [ghostflix.st](https://ghostflix.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **GoPlay**: [goplay.su](https://goplay.su/) · Drama Streaming · *TV, Movies*
@@ -362,6 +361,7 @@ Updated 2026-12-29 07:24 UTC by the Mirror sources job · 708 sites in the tabs.
 - **Filmo**: [filmo.to](https://filmo.to/) · Dedicated-Server · *720p, Dual Audio, Popup + Redirect Free*
 - **Filmzie**: [filmzie.com](https://filmzie.com/) · Free w/ Ads · *Movies, TV*
 - **FishyStream**: [fishystream-app.pages.dev](https://fishystream-app.pages.dev/) · Multi-Server · *24 Sources, Popup + Redirect Free*
+- **Flixer**: [flixer.gd](https://flixer.gd) · Stream Aggregators · *720p, Ad-Toggle*
 - **FlixFusion**: [flixfusion.cyou](https://flixfusion.cyou/) · Multi-Server · *40 Sources*
 - **FlixHeaven**: [flixheaven.com](https://flixheaven.com/) · Stream Aggregators · *1080p, Dual Audio, Ad-Toggle*
 - **Flixtrz**: [flixtrz.com](https://flixtrz.com/) · Dedicated-Server · *720p, Dual Audio, Ad-Toggle*
@@ -392,7 +392,7 @@ Updated 2026-12-29 07:24 UTC by the Mirror sources job · 708 sites in the tabs.
 - **Kofi**: [kofi.mov](https://kofi.mov/) · Stream Aggregators · *720p*
 - **kstream**: [kdesa.stream](https://kdesa.stream/) · P-Stream Forks · *1080p, Dual Audio, External Subs*
 - **Levidia**: [levidia.ch](https://www.levidia.ch/) · Dedicated-Server · *720p*
-- **Lightflix**: [lightflix.app](https://lightflix.app/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
+- **Lightflix**: [lightflix.app](https://lightflix.app/) · Stream Aggregators · *4K, Dual Audio, External Subs*
 - **LookMovie**: [lookmovie2.to](https://lookmovie2.to/) · Dedicated-Server · *480p, External Subs, Popup + Redirect Free*
 - **M-Zone**: [m-zone.cc](https://m-zone.cc/) · Stream Aggregators · *1080p, Dual Audio, External Subs, Popup + Redirect Free*
 - **M4uHD**: [m4uhd.vip](https://m4uhd.vip) · Dedicated-Server · *1080p, Popup + Redirect Free*
