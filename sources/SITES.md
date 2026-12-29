@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-28 22:42 UTC by the Mirror sources job · 708 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-29 07:24 UTC by the Mirror sources job · 708 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,15 +11,7 @@ Updated 2026-12-28 22:42 UTC by the Mirror sources job · 708 sites in the tabs.
 
 ## New since the last copy
 
-- 7Stream
-- [offside.
-- AniVault
-- baktov
-- histream
-- Moviepire
-- MoviGato
-- PitSport
-- Xanime
+- None
 
 ## Movies (242)
 
