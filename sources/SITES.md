@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-29 20:09 UTC by the Mirror sources job · 708 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2026-12-31 19:59 UTC by the Mirror sources job · 709 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -16,7 +16,7 @@ Updated 2026-12-29 20:09 UTC by the Mirror sources job · 708 sites in the tabs.
 ## Movies (242)
 
 - ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources, Popup + Redirect Free*
-- ⭐ **4movie**: [4movie.in](https://4movie.in/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle, External Subs*
+- ⭐ **4movie**: [4movie.sbs](https://4movie.sbs/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle, External Subs*
 - ⭐ **7Movies**: [7movies.la](https://7movies.la/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Aether**: [aether.st](https://aether.st/) · P-Stream Forks · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **AniCine**: [anicine.live](https://anicine.live/) · Multi-Server · *11 Sources, Popup + Redirect Free*
@@ -261,7 +261,7 @@ Updated 2026-12-29 20:09 UTC by the Mirror sources job · 708 sites in the tabs.
 ## TV shows (211)
 
 - ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources, Popup + Redirect Free*
-- ⭐ **4movie**: [4movie.in](https://4movie.in/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle, External Subs*
+- ⭐ **4movie**: [4movie.sbs](https://4movie.sbs/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle, External Subs*
 - ⭐ **7Movies**: [7movies.la](https://7movies.la/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Aether**: [aether.st](https://aether.st/) · P-Stream Forks · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **AniCine**: [anicine.live](https://anicine.live/) · Multi-Server · *11 Sources, Popup + Redirect Free*
@@ -584,7 +584,7 @@ Updated 2026-12-29 20:09 UTC by the Mirror sources job · 708 sites in the tabs.
 - **BINTV**: [bintv.app](https://www.bintv.app) · Live Sports
 - **Cinevid**: [cinevid.link](https://cinevid.link/) · Live Sports
 - **Classic Sports Fanatic**: [youtube.com](https://www.youtube.com/@classicsportsfanatic7183/playlists) · Sports Replays · *Full Classic Sports Replays*
-- **CMVTV**: [cmv-tv.pages.dev](https://cmv-tv.pages.dev/) · Live Sports
+- **CMVTV**: [cmvhw.pages.dev](http://cmvhw.pages.dev/) · Live Sports
 - **CricHD**: [crichd.es](https://crichd.es/) · Live Sports
 - **CXtv**: [cxtvlive.com](https://www.cxtvlive.com/) · Live TV · *TV, Sports*
 - **DaddyLiveHD**: [daddylive.mov](https://daddylive.mov/) · Live Sports
@@ -607,7 +607,7 @@ Updated 2026-12-29 20:09 UTC by the Mirror sources job · 708 sites in the tabs.
 - **kool.to**: [kool.ws](https://kool.ws/) · Live TV · *TV, Sports, European*
 - **Live Snooker Guide**: [redd.it](https://redd.it/1ibz2yz) · Live Sports · *Snooker*
 - **Live24**: [hesgoal.team](https://hesgoal.team/) · Live TV · *TV, Sports*
-- **Live24**: [livelive24.com](https://livelive24.com/) · Live Sports
+- **Live24**: [livelive24.st](https://livelive24.st/) · Live Sports
 - **LiveTV**: [livetv.sx](https://livetv.sx/enx/) · Live Sports
 - **LiveXTV**: [livextv.hybrows.workers.dev](https://livextv.hybrows.workers.dev/replays) · Sports Replays · *Sports Replays*
 - **Matchora**: [matchora.st](https://matchora.st/channels) · Live TV · *TV, Sports*
@@ -670,7 +670,7 @@ Updated 2026-12-29 20:09 UTC by the Mirror sources job · 708 sites in the tabs.
 - **XWD**: [xtreme-wrestling-downloads.com](https://xtreme-wrestling-downloads.com/) · Sports Replays · *Wrestling, Boxing Replays, Signup Required, Use*
 - **xyzstreams**: [xyzstreams.space](https://xyzstreams.space/) · Live Sports
 
-## Live TV (30)
+## Live TV (31)
 
 - ⭐ **DaddyLive TV**: [thedaddy.li](https://thedaddy.li/) · Live TV · *TV, Sports*
 - ⭐ **EasyWebTV**: [zhangboheng.github.io](https://zhangboheng.github.io/Easy-Web-TV-M3u8/routes/tv.html) · Live TV · *TV, Sports*
@@ -678,6 +678,7 @@ Updated 2026-12-29 20:09 UTC by the Mirror sources job · 708 sites in the tabs.
 - ⭐ **NTV**: [ntv.st](https://ntv.st/) · Live TV · *TV, Sports, Aggregator*
 - **1TUbe**: [1tube.org](https://www.1tube.org/live-tv) · Live TV · *TV, Sports*
 - **AwardStreams**: [awardstreams.pages.dev](https://awardstreams.pages.dev/) · Live TV · *Live Award Shows*
+- **Cinevid**: [cinevid.sbs](https://cinevid.sbs/channels) · Live TV
 - **CXtv**: [cxtvlive.com](https://www.cxtvlive.com/) · Live TV · *TV, Sports*
 - **election.run**: [election.run](https://election.run/) · Live TV · *Multi-Stream Election Streams, News*
 - **FreeTVGarden**: [freetvgarden.com](https://freetvgarden.com/) · Live TV · *TV, Sports, Globe Style*
