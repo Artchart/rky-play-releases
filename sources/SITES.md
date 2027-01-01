@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2026-12-31 19:59 UTC by the Mirror sources job · 709 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2027-01-01 07:15 UTC by the Mirror sources job · 709 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,11 +11,11 @@ Updated 2026-12-31 19:59 UTC by the Mirror sources job · 709 sites in the tabs.
 
 ## New since the last copy
 
-- None
+- offside.
 
 ## Movies (242)
 
-- ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources, Popup + Redirect Free*
+- ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources*
 - ⭐ **4movie**: [4movie.sbs](https://4movie.sbs/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle, External Subs*
 - ⭐ **7Movies**: [7movies.la](https://7movies.la/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Aether**: [aether.st](https://aether.st/) · P-Stream Forks · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -260,7 +260,7 @@ Updated 2026-12-31 19:59 UTC by the Mirror sources job · 709 sites in the tabs.
 
 ## TV shows (211)
 
-- ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources, Popup + Redirect Free*
+- ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources*
 - ⭐ **4movie**: [4movie.sbs](https://4movie.sbs/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle, External Subs*
 - ⭐ **7Movies**: [7movies.la](https://7movies.la/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **Aether**: [aether.st](https://aether.st/) · P-Stream Forks · *4K, Dual Audio, External Subs, Ad-Toggle*
@@ -556,7 +556,6 @@ Updated 2026-12-31 19:59 UTC by the Mirror sources job · 709 sites in the tabs.
 
 - ⭐ **1Max**: [1max.top](https://1max.top/) · Sports Replays · *MMA, Wrestling, Boxing Replays*
 - ⭐ **720pier**: [720pier.ru](https://720pier.ru/) · Sports Replays · *Sports Replays, Torrents*
-- ⭐ **[offside.**: [offside.st](https://offside.st/) · Live Sports
 - ⭐ **AuraSports**: [aurasports.live](https://aurasports.live/) · Live Sports
 - ⭐ **Basketball Video**: [basketball-video.com](https://basketball-video.com/) · Sports Replays · *Basketball Replays*
 - ⭐ **DaddyLive TV**: [thedaddy.li](https://thedaddy.li/) · Live TV · *TV, Sports*
@@ -566,6 +565,7 @@ Updated 2026-12-31 19:59 UTC by the Mirror sources job · 709 sites in the tabs.
 - ⭐ **FullRaces**: [fullraces.com](https://fullraces.com/) · Sports Replays · *Motorsport Replays*
 - ⭐ **Nascar Classics**: [classics.nascar.com](https://classics.nascar.com/) · Sports Replays · *Nascar Replays*
 - ⭐ **NTV**: [ntv.st](https://ntv.st/) · Live TV · *TV, Sports, Aggregator*
+- ⭐ **offside.**: [offside.st](https://offside.st/) · Live Sports
 - ⭐ **PPV.ST**: [ppv.st](https://ppv.st/) · Live Sports · *Live Events*
 - ⭐ **sports4u**: [sports4u.st](https://sports4u.st/) · Live Sports
 - ⭐ **SportsBite**: [sportsbite.org](https://sportsbite.org/) · Live Sports
