@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2027-01-01 07:15 UTC by the Mirror sources job · 709 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2027-01-01 20:00 UTC by the Mirror sources job · 714 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,9 +11,11 @@ Updated 2027-01-01 07:15 UTC by the Mirror sources job · 709 sites in the tabs.
 
 ## New since the last copy
 
-- offside.
+- Moovie
+- SlamVision
+- Watchly
 
-## Movies (242)
+## Movies (244)
 
 - ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources*
 - ⭐ **4movie**: [4movie.sbs](https://4movie.sbs/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle, External Subs*
@@ -49,6 +51,7 @@ Updated 2027-01-01 07:15 UTC by the Mirror sources job · 709 sites in the tabs.
 - ⭐ **LE MOVIE**: [lemovie.site](https://lemovie.site/) · Dedicated-Server · *4K, Dual Audio*
 - ⭐ **MeowTV**: [meowtv.ru](https://meowtv.ru/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **moanatv.**: [moana.st](https://moana.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
+- ⭐ **Moovie**: [moovie.fun](https://moovie.fun/) · Dedicated-Server · *Dual Audio, External Subtitles, Pop up + Redirect Free*
 - ⭐ **Movy**: [movy.sc](http://movy.sc/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **NEPU**: [nepu.io](https://nepu.io/) · Dedicated-Server · *4K*
 - ⭐ **Nexa**: [nexa.mov](https://nexa.mov/) · Stream Aggregators · *4K, Popup + Redirect Free*
@@ -246,6 +249,7 @@ Updated 2027-01-01 07:15 UTC by the Mirror sources job · 709 sites in the tabs.
 - **VidPlay**: [vidplay.to](https://vidplay.to/) · Stream Aggregators · *1080p, External Subs, Popup + Redirect Free*
 - **VylaTube**: [yt.vyla.cc](https://yt.vyla.cc/) · Multi-Server · *66 Sources, Popup + Redirect Free*
 - **watched**: [watched.cx](https://watched.cx/) · Stream Aggregators · *4K, Dual Audio, External Subs, Popup + Redirect Free*
+- **Watchly**: [watchly.bz](https://watchly.bz/) · Stream Aggregators · *4K, Dual Audio, External Subtitles, Pop up + Redirect Free*
 - **WatchOrbit**: [watchorbit.me](https://watchorbit.me/) · Multi-Server · *51 Sources*
 - **WatchSeries**: [watchseries.bar](https://watchseries.bar/) · Multi-Server · *8 Sources, Ad-Toggle*
 - **Willow**: [willowmovies.com](https://willowmovies.com/) · Stream Aggregators · *1080p*
@@ -258,7 +262,7 @@ Updated 2027-01-01 07:15 UTC by the Mirror sources job · 709 sites in the tabs.
 - **Zoryva X**: [zoryva.me](https://zoryva.me/) · Stream Aggregators · *1080p, Dual Audio, External Subs*
 - **ZXCSTREAM**: [zxcstream.com](https://zxcstream.com/) · Stream Aggregators · *4K, External Subs, Popup + Redirect Free*
 
-## TV shows (211)
+## TV shows (213)
 
 - ⭐ **1Waves**: [1waves.gd](http://1waves.gd/) · Multi-Server · *8 Sources*
 - ⭐ **4movie**: [4movie.sbs](https://4movie.sbs/) · Stream Aggregators · *4K, Dual Audio, Ad-Toggle, External Subs*
@@ -291,6 +295,7 @@ Updated 2027-01-01 07:15 UTC by the Mirror sources job · 709 sites in the tabs.
 - ⭐ **LE MOVIE**: [lemovie.site](https://lemovie.site/) · Dedicated-Server · *4K, Dual Audio*
 - ⭐ **MeowTV**: [meowtv.ru](https://meowtv.ru/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **moanatv.**: [moana.st](https://moana.st/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
+- ⭐ **Moovie**: [moovie.fun](https://moovie.fun/) · Dedicated-Server · *Dual Audio, External Subtitles, Pop up + Redirect Free*
 - ⭐ **Movy**: [movy.sc](http://movy.sc/) · Stream Aggregators · *4K, Dual Audio, External Subs, Ad-Toggle*
 - ⭐ **NEPU**: [nepu.io](https://nepu.io/) · Dedicated-Server · *4K*
 - ⭐ **Nexa**: [nexa.mov](https://nexa.mov/) · Stream Aggregators · *4K, Popup + Redirect Free*
@@ -462,6 +467,7 @@ Updated 2027-01-01 07:15 UTC by the Mirror sources job · 709 sites in the tabs.
 - **VidPlay**: [vidplay.to](https://vidplay.to/) · Stream Aggregators · *1080p, External Subs, Popup + Redirect Free*
 - **VylaTube**: [yt.vyla.cc](https://yt.vyla.cc/) · Multi-Server · *66 Sources, Popup + Redirect Free*
 - **watched**: [watched.cx](https://watched.cx/) · Stream Aggregators · *4K, Dual Audio, External Subs, Popup + Redirect Free*
+- **Watchly**: [watchly.bz](https://watchly.bz/) · Stream Aggregators · *4K, Dual Audio, External Subtitles, Pop up + Redirect Free*
 - **WatchOrbit**: [watchorbit.me](https://watchorbit.me/) · Multi-Server · *51 Sources*
 - **WatchSeries**: [watchseries.bar](https://watchseries.bar/) · Multi-Server · *8 Sources, Ad-Toggle*
 - **Willow**: [willowmovies.com](https://willowmovies.com/) · Stream Aggregators · *1080p*
@@ -552,7 +558,7 @@ Updated 2027-01-01 07:15 UTC by the Mirror sources job · 709 sites in the tabs.
 - **Zanix**: [zanix.tr](https://zanix.tr/) · Anime Streaming · *Sub, Dub, Auto-Next*
 - **Zenbu**: [zen-bu.cc](https://zen-bu.cc/) · Anime Streaming · *Sub, Dub, Auto-Next*
 
-## Sports (115)
+## Sports (116)
 
 - ⭐ **1Max**: [1max.top](https://1max.top/) · Sports Replays · *MMA, Wrestling, Boxing Replays*
 - ⭐ **720pier**: [720pier.ru](https://720pier.ru/) · Sports Replays · *Sports Replays, Torrents*
@@ -641,6 +647,7 @@ Updated 2027-01-01 07:15 UTC by the Mirror sources job · 709 sites in the tabs.
 - **Rugby24**: [rugby24.net](https://rugby24.net/) · Sports Replays · *Rugby Replays*
 - **RuTracker Sports**: [rutracker.org](https://rutracker.org/forum/index.php?c=28) · Sports Replays · *Sports Replays, Torrents*
 - **ScoreZone TV**: [scorezonetv.cv](https://scorezonetv.cv/) · Live Sports
+- **SlamVision**: [ring-channel-tv.emergent.host](https://ring-channel-tv.emergent.host/) · Live Sports · *Retro Wrestling*
 - **SoccerFull**: [soccerfull.net](https://soccerfull.net/) · Sports Replays · *Football Replays*
 - **Sport Video**: [sport-video.org.ua](https://www.sport-video.org.ua/) · Sports Replays · *Sports Replays, Torrents*
 - **Sport Video Archive**: [sport-video-archive.pages.dev](https://sport-video-archive.pages.dev/) · Sports Replays · *Sports Replays, Download, Torrent*
