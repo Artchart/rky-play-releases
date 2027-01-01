@@ -1,6 +1,6 @@
 # RKY Play sites
 
-Updated 2027-01-01 20:00 UTC by the Mirror sources job · 714 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
+Updated 2027-01-01 20:03 UTC by the Mirror sources job · 714 sites in the tabs. ⭐ = a Pick (recommended by the lists). This page is made automatically; don't edit it.
 
 ## Sources (Settings → Sources)
 
@@ -11,9 +11,7 @@ Updated 2027-01-01 20:00 UTC by the Mirror sources job · 714 sites in the tabs.
 
 ## New since the last copy
 
-- Moovie
-- SlamVision
-- Watchly
+- None
 
 ## Movies (244)
 
